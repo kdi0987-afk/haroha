@@ -532,7 +532,7 @@ table.tbl tfoot td{background:var(--paper);font-weight:800;border-top:1.5px soli
     var targets = [30000000, 40000000, 50000000, 60000000, 80000000, 100000000];
     var rows = targets.map(function (a) {
       var x = salaryCore({ annual: a, nontax: inp.nontax, deps: inp.deps, includeSeverance: inp.includeSeverance });
-      var label = a >= 100000000 ? (a / 100000000).toFixed(a % 100000000 === 0 ? 0 : 1) + '억' : (a / 10000) + '만';
+      var label = a >= 100000000 ? (a / 100000000).toFixed(a % 100000000 === 0 ? 0 : 1) + '억' : (a / 10000).toLocaleString('ko-KR') + '만';
       return '<tr><td>' + label + ' 원</td><td>' + won(x.monthlyBase) + '</td><td><b>' + won(x.netMonthly) + '</b></td><td>' + won(x.netAnnual) + '</td></tr>';
     });
     $('cmpBody').innerHTML = rows.join('');
