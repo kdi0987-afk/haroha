@@ -7,15 +7,15 @@
 <meta name="google-site-verification" content="lYgCGZfiaIOv0V4HuaJ-5FvDCjOPNpDJMG3eLB77DM0" />
 <meta name="naver-site-verification" content="badabd0d2382ff455877fc1efe81e4b629bf1829" />
 <title>매일툴 — 설치 없이 바로 쓰는 무료 생활 계산기</title>
-<meta name="description" content="연봉 실수령액, 난방비, N빵 정산, 평수 변환, 연말정산까지. 가입 없이 바로 쓰는 무료 생활 계산기.">
-<meta name="keywords" content="무료 계산기, 연말정산 계산기, 연봉 실수령액 계산기, 4대보험 계산기, 난방비 계산기, N빵 계산기, 더치페이, 평수 계산, 제곱미터 변환, AI 요금제 비교, 웹툴">
+<meta name="description" content="연봉 실수령액, 주휴수당, 부가세·할인율, 난방비, N빵, 평수 변환까지. 가입 없이 바로 쓰는 무료 계산기.">
+<meta name="keywords" content="무료 계산기, 연말정산 계산기, 연봉 실수령액 계산기, 4대보험 계산기, 주휴수당 계산기, 최저시급, 퍼센트 계산기, 할인율 계산기, 부가세 계산기, 난방비 계산기, N빵 계산기, 더치페이, 평수 계산, 제곱미터 변환, AI 요금제 비교, 웹툴">
 <meta name="theme-color" content="#FBFAF6">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://maeiltool.kr/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="매일툴">
 <meta property="og:title" content="매일툴 — 설치 없이 바로 쓰는 무료 생활 계산기">
-<meta property="og:description" content="연말정산·연봉 실수령액·겨울 난방비·N빵·평수 변환·AI 요금제 비교까지. 로그인 없이 바로 쓰는 무료 웹툴 6종.">
+<meta property="og:description" content="연말정산·연봉 실수령액·주휴수당·부가세·할인율·난방비·N빵·평수 변환·AI 요금제 비교까지. 로그인 없이 바로 쓰는 무료 웹툴 8종.">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://maeiltool.kr/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -114,6 +114,8 @@
         <button type="button" data-quick="연봉 실수령">연봉 실수령액</button>
         <button type="button" data-quick="난방비">겨울 난방비</button>
         <button type="button" data-quick="연말정산">연말정산</button>
+        <button type="button" data-quick="주휴수당">주휴수당</button>
+        <button type="button" data-quick="부가세">부가세</button>
         <button type="button" data-quick="N빵">N빵 정산</button>
         <button type="button" data-quick="평수">평수 변환</button>
         <button type="button" data-quick="AI 요금제">AI 요금제</button>
@@ -172,13 +174,13 @@
       <div class="section-head">
         <h2>자주 찾는 계산기</h2>
         <p class="sub">생활 속 필요한 계산, 여기 다 있어요</p>
-        <p class="count" id="count"><b>6</b> / 6개 툴</p>
+        <p class="count" id="count"><b>8</b> / 8개 툴</p>
       </div>
 
       <div class="tabs" role="group" aria-label="카테고리 필터">
-        <button class="tab" type="button" data-cat="all" aria-pressed="true">전체 <span class="n">6</span></button>
-        <button class="tab" type="button" data-cat="finance" aria-pressed="false">금융·세금 <span class="n">2</span></button>
-        <button class="tab" type="button" data-cat="life" aria-pressed="false">생활·계산 <span class="n">3</span></button>
+        <button class="tab" type="button" data-cat="all" aria-pressed="true">전체 <span class="n">8</span></button>
+        <button class="tab" type="button" data-cat="finance" aria-pressed="false">금융·세금 <span class="n">3</span></button>
+        <button class="tab" type="button" data-cat="life" aria-pressed="false">생활·계산 <span class="n">4</span></button>
         <button class="tab" type="button" data-cat="ai" aria-pressed="false">AI·업무 <span class="n">1</span></button>
         <button class="tab" type="button" data-cat="fav" aria-pressed="false">즐겨찾기 <span class="n" id="favCount">0</span></button>
       </div>
@@ -202,7 +204,6 @@
         </article>
 
         <article class="tool wide c-mint" data-cat="finance" data-id="salary" data-keys="연봉 실수령액 세후 월급 4대보험 국민연금 건강보험 장기요양 고용보험 소득세 지방소득세 비과세 식대 부양가족 퇴직금 포함 세전 연봉 계산기">
-          <span class="badge-new" aria-hidden="true">NEW</span>
           <button class="tool-fav" type="button" data-fav="salary" aria-pressed="false" aria-label="연봉 실수령액 계산기 즐겨찾기">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></svg>
           </button>
@@ -219,7 +220,6 @@
         </article>
 
         <article class="tool c-peach" data-cat="life" data-id="heating" data-keys="난방비 겨울 도시가스 지역난방 전기난방 기름보일러 단열 뽁뽁이 방풍비닐 문풍지 난방텐트 절감 관리비 보일러">
-          <span class="badge-new" aria-hidden="true">NEW</span>
           <button class="tool-fav" type="button" data-fav="heating" aria-pressed="false" aria-label="난방비 계산기 즐겨찾기">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></svg>
           </button>
@@ -231,6 +231,40 @@
             <div class="tool-foot">
               <span class="tool-lb">계산하기 <span aria-hidden="true">→</span></span>
               <span class="tool-art" aria-hidden="true"><svg viewBox="0 0 120 100"><g filter="url(#soft)"><path d="M22 50 58 20l36 30v38a6 6 0 0 1-6 6H28a6 6 0 0 1-6-6z" fill="url(#gSand)"/><path d="M14 54 58 16l44 38" stroke="url(#gRed)" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="48" y="62" width="20" height="32" rx="5" fill="url(#gPeach)"/><rect x="30" y="56" width="12" height="12" rx="3" fill="#fff"/></g><g filter="url(#soft)"><path d="M92 96c-10 0-16-6-16-14 0-8 6-11 8-20 5 4 6 7 7 11 2-2 3-5 3-8 6 5 10 10 10 17 0 8-5 14-12 14z" fill="url(#gRed)"/><path d="M92 96c-4 0-7-3-7-6 0-4 3-5 7-9 4 4 6 5 6 9 0 3-2 6-6 6z" fill="#FFD36E"/></g></svg></span>
+            </div>
+          </a>
+        </article>
+
+        <article class="tool wide c-lav" data-cat="finance" data-id="percent" data-keys="퍼센트 계산기 할인율 할인가 부가세 VAT 10% 공급가액 합계 역산 세금계산서 몇프로 비율 프로모션 쿠폰">
+          <span class="badge-new" aria-hidden="true">NEW</span>
+          <button class="tool-fav" type="button" data-fav="percent" aria-pressed="false" aria-label="퍼센트·할인·부가세 계산기 즐겨찾기">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></svg>
+          </button>
+          <a class="tool-link" href="tools/percent-calc.html">
+            <div class="tool-top"><span class="tool-cat">금융·세금</span></div>
+            <h3 class="tool-title">퍼센트 · 할인율 · 부가세 계산기</h3>
+            <p class="tool-out">몇 % · 할인가 · 부가세를 한 화면에서</p>
+            <p class="tool-desc">금액과 숫자만 넣으면 1초. 할인율은 양방향, 부가세는 포함·별도 모두 역산.</p>
+            <div class="tool-foot">
+              <span class="tool-lb">계산하기 <span aria-hidden="true">→</span></span>
+              <span class="tool-art" aria-hidden="true"><svg viewBox="0 0 120 100"><g filter="url(#soft)"><circle cx="42" cy="40" r="28" fill="url(#gLav)"/><text x="42" y="51" text-anchor="middle" font-weight="800" font-size="30" fill="#fff" font-family="Pretendard Variable,sans-serif">%</text></g><g filter="url(#soft)"><rect x="56" y="46" width="52" height="46" rx="12" fill="url(#gWhite)" stroke="#E7E1F8" stroke-width="2"/><rect x="64" y="54" width="36" height="12" rx="4" fill="#EFEBFB"/><g fill="#C9C1F4"><rect x="64" y="72" width="10" height="9" rx="3"/><rect x="78" y="72" width="10" height="9" rx="3"/><rect x="92" y="72" width="8" height="9" rx="3"/></g></g><g filter="url(#soft)"><circle cx="22" cy="76" r="12" fill="url(#gSand)"/><text x="22" y="81" text-anchor="middle" font-weight="800" font-size="12" fill="#fff" font-family="Pretendard Variable,sans-serif">₩</text></g></svg></span>
+            </div>
+          </a>
+        </article>
+
+        <article class="tool wide c-mint" data-cat="life" data-id="parttime" data-keys="주휴수당 알바 아르바이트 시급 월급 실수령 2026 최저시급 10320 4대보험 3.3% 프리랜서 급여 계산기 주15시간">
+          <span class="badge-new" aria-hidden="true">NEW</span>
+          <button class="tool-fav" type="button" data-fav="parttime" aria-pressed="false" aria-label="주휴수당 계산기 즐겨찾기">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></svg>
+          </button>
+          <a class="tool-link" href="tools/parttime-calc.html">
+            <div class="tool-top"><span class="tool-cat">생활·계산</span></div>
+            <h3 class="tool-title">2026 주휴수당 · 알바 급여 계산기</h3>
+            <p class="tool-out">주휴수당까지 넣은 월 실수령액</p>
+            <p class="tool-desc">시급과 주 근무시간만 넣으면 주휴수당·4대보험·3.3%까지 계산.</p>
+            <div class="tool-foot">
+              <span class="tool-lb">계산하기 <span aria-hidden="true">→</span></span>
+              <span class="tool-art" aria-hidden="true"><svg viewBox="0 0 120 100"><g filter="url(#soft)"><circle cx="44" cy="44" r="28" fill="url(#gMint)"/><circle cx="44" cy="44" r="21" fill="#fff"/><path d="M44 30v14l10 6" stroke="#2C4B45" stroke-width="4" fill="none" stroke-linecap="round"/><circle cx="44" cy="46" r="3" fill="#2C4B45"/><rect x="37" y="9" width="14" height="9" rx="3" fill="#4FB898"/></g><g filter="url(#soft)"><rect x="58" y="14" width="38" height="28" rx="8" fill="url(#gWhite)" stroke="#E4EAF0" stroke-width="2"/><g stroke="#C4D2DE" stroke-width="3" stroke-linecap="round"><path d="M66 24h22M66 33h13"/></g></g><g filter="url(#soft)"><circle cx="88" cy="72" r="18" fill="url(#gSand)"/><text x="88" y="79" text-anchor="middle" font-weight="800" font-size="17" fill="#fff" font-family="Pretendard Variable,sans-serif">₩</text></g></svg></span>
             </div>
           </a>
         </article>
@@ -340,7 +374,7 @@
           </div>
         </div>
       </div>
-      <p class="sub" style="margin-top:14px;font-size:12.5px;color:var(--mut)">다음 업데이트 예정: 주휴수당 계산기 · 날짜·디데이 계산기</p>
+      <p class="sub" style="margin-top:14px;font-size:12.5px;color:var(--mut)">다음 업데이트 예정: 날짜·디데이 계산기 · 환율 계산기</p>
     </section>
 
     <aside class="ad-wrap" aria-label="광고">
@@ -376,12 +410,14 @@
     <nav aria-label="툴 목록">
       <h4>Tools</h4>
       <ul>
-        <li><a href="tools/yearend-card.html">연말정산 카드 소득공제</a></li>
-        <li><a href="tools/salary-calc.html">연봉 실수령액 계산기</a></li>
-        <li><a href="tools/heating-calc.html">겨울 난방비 계산기</a></li>
-        <li><a href="tools/split-bill.html">모임·회식 N빵 정산기</a></li>
-        <li><a href="tools/pyeong-calc.html">평수·단위 변환기</a></li>
-        <li><a href="tools/ai-plan.html">AI 요금제 추천기</a></li>
+        <li><a href="yearend-card.html">연말정산 카드 소득공제</a></li>
+        <li><a href="salary-calc.html">연봉 실수령액 계산기</a></li>
+        <li><a href="percent-calc.html">퍼센트·할인·부가세 계산기</a></li>
+        <li><a href="parttime-calc.html">주휴수당·알바 급여 계산기</a></li>
+        <li><a href="heating-calc.html">겨울 난방비 계산기</a></li>
+        <li><a href="split-bill.html">모임·회식 N빵 정산기</a></li>
+        <li><a href="pyeong-calc.html">평수·단위 변환기</a></li>
+        <li><a href="ai-plan.html">AI 요금제 추천기</a></li>
       </ul>
     </nav>
     <nav aria-label="안내">
