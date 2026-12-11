@@ -7,8 +7,8 @@
 <meta name="google-site-verification" content="lYgCGZfiaIOv0V4HuaJ-5FvDCjOPNpDJMG3eLB77DM0" />
 <meta name="naver-site-verification" content="badabd0d2382ff455877fc1efe81e4b629bf1829" />
 <title>매일툴 — 설치 없이 바로 쓰는 무료 생활 계산기</title>
-<meta name="description" content="연봉 실수령액, 주휴수당, 부가세·할인율, 난방비, N빵, 평수 변환까지. 가입 없이 바로 쓰는 무료 계산기.">
-<meta name="keywords" content="무료 계산기, 연말정산 계산기, 연봉 실수령액 계산기, 4대보험 계산기, 주휴수당 계산기, 최저시급, 퍼센트 계산기, 할인율 계산기, 부가세 계산기, 난방비 계산기, N빵 계산기, 더치페이, 평수 계산, 제곱미터 변환, AI 요금제 비교, 웹툴">
+<meta name="description" content="매일툴은 연봉 실수령액·주휴수당·부가세·난방비·N빵·평수 변환을 가입 없이 바로 계산하는 무료 생활 계산기.">
+<meta name="keywords" content="매일툴, 매일툴 계산기, maeiltool, 무료 계산기, 연말정산 계산기, 연봉 실수령액 계산기, 4대보험 계산기, 주휴수당 계산기, 최저시급, 퍼센트 계산기, 할인율 계산기, 부가세 계산기, 난방비 계산기, N빵 계산기, 더치페이, 평수 계산, 제곱미터 변환, AI 요금제 비교, 웹툴">
 <meta name="theme-color" content="#FBFAF6">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://maeiltool.kr/">
@@ -34,17 +34,37 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "url": "https://maeiltool.kr/",
-  "name": "매일툴",
-  "alternateName": "Maeil Tool",
-  "inLanguage": "ko-KR",
-  "description": "설치 없이 바로 쓰는 무료 생활 계산기 모음",
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": { "@type": "EntryPoint", "urlTemplate": "https://maeiltool.kr/?q={search_term_string}" },
-    "query-input": "required name=search_term_string"
-  }
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://maeiltool.kr/#website",
+      "url": "https://maeiltool.kr/",
+      "name": "매일툴",
+      "alternateName": ["매일툴 계산기", "maeiltool"],
+      "inLanguage": "ko-KR",
+      "description": "설치 없이 바로 쓰는 무료 생활 계산기 모음",
+      "publisher": { "@id": "https://maeiltool.kr/#organization" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": { "@type": "EntryPoint", "urlTemplate": "https://maeiltool.kr/?q={search_term_string}" },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://maeiltool.kr/#organization",
+      "name": "매일툴",
+      "alternateName": ["매일툴 계산기", "maeiltool", "Maeil Tool"],
+      "url": "https://maeiltool.kr/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://maeiltool.kr/assets/icon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "sameAs": ["https://github.com/kdi0987-afk/haroha"]
+    }
+  ]
 }
 </script>
 </head>
