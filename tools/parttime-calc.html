@@ -486,9 +486,16 @@ table.tbl tfoot td{background:var(--paper);font-weight:600;border-top:1.5px soli
     return r;
   }
 
-  MT.bindComma(elWage, render);
+  function clearPressed(sel) {
+    Array.prototype.forEach.call(document.querySelectorAll(sel + ' .chip'), function (c) {
+      c.setAttribute('aria-pressed', 'false');
+    });
+  }
+
+  MT.bindComma(elWage, function () { clearPressed('#wagePresets'); render(); });
   elHours.addEventListener('input', function () {
     elHours.value = elHours.value.replace(/[^0-9]/g, '');
+    clearPressed('#hoursPresets');
     render();
   });
   elHours.addEventListener('blur', function () {

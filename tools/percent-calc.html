@@ -77,7 +77,7 @@
 .pc .cell.total .v{color:var(--mint-d)}
 .pc .acts{margin-top:18px}
 @media (max-width:520px){
-  .pc .grid2,.pc .grid3{grid-template-columns:1fr 1fr}
+  .pc .grid2,.pc .grid3{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -451,7 +451,7 @@
   /* 비율 표시: 소수 둘째 자리까지, 뒤 0은 버림 */
   function pctText(v) {
     var r = Math.round(v * 100) / 100;
-    return (Math.abs(r - Math.round(r)) < 0.0001 ? String(Math.round(r)) : r.toFixed(2)) + '%';
+    return (Math.abs(r - Math.round(r)) < 0.0001 ? String(Math.round(r)) : String(parseFloat(r.toFixed(2)))) + '%';
   }
 
   /* ==== CORE:START ==== */
@@ -541,6 +541,9 @@
   MT.bindComma(elWhole, renderPct);
   elRate.addEventListener('input', function () {
     elRate.value = elRate.value.replace(/[^0-9.]/g, '');
+    Array.prototype.forEach.call(document.querySelectorAll('#rateChips .chip'), function (c) {
+      c.setAttribute('aria-pressed', 'false');
+    });
     renderPct();
   });
 
@@ -592,6 +595,9 @@
   MT.bindComma(elDSale, renderDisc);
   elDRate.addEventListener('input', function () {
     elDRate.value = elDRate.value.replace(/[^0-9.]/g, '');
+    Array.prototype.forEach.call(document.querySelectorAll('#discChips .chip'), function (c) {
+      c.setAttribute('aria-pressed', 'false');
+    });
     renderDisc();
   });
 
