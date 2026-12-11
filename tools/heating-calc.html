@@ -9,7 +9,7 @@
 <title>겨울 난방비 &amp; 절감템 계산기 — 월 난방비·회수 기간 | 매일툴</title>
 <meta name="description" content="전용면적·난방 방식·단열 상태만 넣으면 예상 월 난방비가 바로 나오는 무료 계산기. 난방텐트·방풍비닐·문풍지·단열 뽁뽁이 4종의 월 절감액, 겨울철 절감액, 투자 회수 기간까지 표로 비교합니다.">
 <meta name="keywords" content="난방비 계산기, 겨울 난방비, 도시가스 요금 계산, 단열 뽁뽁이 효과, 난방텐트 절감, 방풍비닐, 문풍지, 전기난방 비용, 지역난방 요금">
-<meta name="theme-color" content="#F8F9FA">
+<meta name="theme-color" content="#FBFAF6">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://maeiltool.kr/tools/heating-calc.html">
 <meta property="og:type" content="website">
@@ -19,6 +19,9 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://maeiltool.kr/tools/heating-calc.html">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Pen+Script&display=swap">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/site.css">
@@ -43,8 +46,8 @@
 <style>
 /* 난방비 계산기 전용 */
 .ht .ibox input.txt{text-align:left;font-family:var(--font);font-size:15px;font-weight:600;letter-spacing:0}
-.ht-result .stat.lead{background:#FFF7EF;border-color:#FBE3CE}
-.ht-result .stat.lead .big{color:#9A4A00}
+.ht-result .stat.lead{background:#FFF1E8;border-color:#F8DCC8}
+.ht-result .stat.lead .big{color:#96561A}
 .area-row{display:flex;gap:8px;align-items:stretch}
 .area-row .ibox{flex:1 1 auto}
 .area-row .seg{flex:0 0 auto;align-self:stretch}
@@ -69,14 +72,14 @@ details.adv .fld .help{font-size:11px}
 .ded-head .sum b{font-family:var(--font-num);color:var(--ink)}
 table.tbl td.item b{font-weight:700}
 table.tbl td.item .r{display:block;font-size:11px;font-weight:700;color:var(--mut);margin-top:1px}
-table.tbl td.good{color:#07805B;font-weight:600}
+table.tbl td.good{color:#2E8E76;font-weight:600}
 table.tbl td.mid{color:var(--brand-ink);font-weight:600}
 .bars{margin-top:14px;display:grid;gap:9px}
 .bar{display:grid;grid-template-columns:96px 1fr 92px;gap:9px;align-items:center;font-size:12px;color:var(--ink-2)}
 .bar .n{font-weight:600;white-space:nowrap}
 .bar .v{font-family:var(--font-num);font-weight:600;color:var(--ink);text-align:right;white-space:nowrap}
 .bar .track{display:block;height:10px;border-radius:999px;background:var(--paper-2);border:1px solid var(--line);overflow:hidden}
-.bar .fill{display:block;height:100%;border-radius:999px;background:#F08C4B;width:0;transition:width .18s}
+.bar .fill{display:block;height:100%;border-radius:999px;background:#EF9A63;width:0;transition:width .18s}
 .ratebox{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 4px}
 .ratebox .r{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 11px}
 .ratebox .r .k{font-size:11px;font-weight:600;color:var(--mut)}
@@ -101,7 +104,7 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:600}
     <a class="brand" href="../index.html" aria-label="매일툴 홈">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
-          <rect width="28" height="28" rx="8" fill="#191F28"/>
+          <rect width="28" height="28" rx="8" fill="#1F2A2A"/>
           <circle cx="10" cy="10" r="2.3" fill="#ffffff"/>
           <circle cx="18" cy="10" r="2.3" fill="#FFFFFF"/>
           <circle cx="10" cy="18" r="2.3" fill="#FFFFFF"/>
@@ -354,7 +357,7 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:600}
       <a class="brand" href="../index.html" aria-label="매일툴 홈">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
-            <rect width="28" height="28" rx="9" fill="#3182F6"/>
+            <rect width="28" height="28" rx="9" fill="#3AA88A"/>
             <circle cx="10.5" cy="10.5" r="2.2" fill="#ffffff"/>
             <circle cx="17.5" cy="10.5" r="2.2" fill="#ffffff"/>
             <circle cx="10.5" cy="17.5" r="2.2" fill="#ffffff"/>

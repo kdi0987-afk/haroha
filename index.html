@@ -9,7 +9,7 @@
 <title>매일툴 — 설치 없이 바로 쓰는 무료 생활 계산기</title>
 <meta name="description" content="연말정산 카드 소득공제, 연봉 실수령액, 겨울 난방비, 회식 N빵 정산, 평수·㎡ 변환, AI 요금제 비교까지. 회원가입과 설치 없이 3초 만에 쓰는 무료 웹툴 6종입니다. 입력한 값은 서버로 전송되지 않습니다.">
 <meta name="keywords" content="무료 계산기, 연말정산 계산기, 연봉 실수령액 계산기, 4대보험 계산기, 난방비 계산기, N빵 계산기, 더치페이, 평수 계산, 제곱미터 변환, AI 요금제 비교, 웹툴">
-<meta name="theme-color" content="#F8F9FA">
+<meta name="theme-color" content="#FBFAF6">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://maeiltool.kr/">
 <meta property="og:type" content="website">
@@ -19,7 +19,10 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://maeiltool.kr/">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Pen+Script&display=swap">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="assets/site.css">
 <link rel="manifest" href="manifest.webmanifest">
@@ -48,61 +51,114 @@
 <body>
 <a class="skip" href="#main">본문 바로가기</a>
 
+<!-- 클레이 질감 그라디언트 (카드 일러스트용) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <linearGradient id="gMint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FE3CF"/><stop offset="1" stop-color="#4FB898"/></linearGradient>
+  <linearGradient id="gMintL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E3F4EE"/></linearGradient>
+  <linearGradient id="gOrange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC18F"/><stop offset="1" stop-color="#F08A4E"/></linearGradient>
+  <linearGradient id="gPeach" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD2BB"/><stop offset="1" stop-color="#F29C79"/></linearGradient>
+  <linearGradient id="gLav" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9C1F4"/><stop offset="1" stop-color="#8F83D8"/></linearGradient>
+  <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BCD7F6"/><stop offset="1" stop-color="#6F9FDA"/></linearGradient>
+  <linearGradient id="gSand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE9C6"/><stop offset="1" stop-color="#E0BF80"/></linearGradient>
+  <linearGradient id="gWhite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E9ECEF"/></linearGradient>
+  <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFB37A"/><stop offset="1" stop-color="#F0602E"/></linearGradient>
+  <filter id="soft" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#2B4A44" flood-opacity=".18"/></filter>
+</defs></svg>
+
 <header class="hdr">
   <div class="hdr-in">
     <a class="brand" href="index.html" aria-label="매일툴 홈">
       <span class="brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 28 28" width="30" height="30" role="presentation">
-          <rect width="28" height="28" rx="9" fill="#3182F6"/>
+        <svg viewBox="0 0 28 28" width="40" height="40" role="presentation">
+          <rect width="28" height="28" rx="9" fill="#3AA88A"/>
           <circle cx="10.5" cy="10.5" r="2.2" fill="#ffffff"/>
           <circle cx="17.5" cy="10.5" r="2.2" fill="#ffffff"/>
           <circle cx="10.5" cy="17.5" r="2.2" fill="#ffffff"/>
           <circle cx="17.5" cy="17.5" r="2.2" fill="#ffffff"/>
         </svg>
       </span>
-      <span class="brand-name">매일툴</span>
-      <span class="brand-sub">무료 생활 계산기</span>
+      <span>
+        <span class="brand-name">매일툴</span>
+        <span class="brand-sub">매일을 더 쉽게</span>
+      </span>
     </a>
     <nav class="hdr-nav" aria-label="주요 메뉴">
-      <a href="#tools">툴 모아보기</a>
+      <a href="#tools">계산기 도구</a>
       <a href="about.html">소개</a>
-      <a class="hdr-cta" href="#tools">무료로 쓰기</a>
+      <a class="hdr-cta" href="about.html#contact">툴 제안</a>
     </nav>
   </div>
 </header>
 
-<main id="main">
-  <section class="hero">
-    <div class="wrap">
-      <div class="hero-inner">
-        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>회원가입·설치 없이 바로 쓰는 무료 계산기 6가지</p>
-        <h1>매일 쓰는 계산, 3초면 끝.</h1>
-        <p class="hero-lead">연말정산 환급액부터 연봉 실수령액, 겨울 난방비, 회식 N빵, 평수 변환까지. 브라우저에서 바로 계산하고 끝냅니다. <b>입력한 값은 서버로 전송되거나 저장되지 않습니다.</b></p>
+<section class="hero">
+  <div class="hero-in">
+    <div class="hero-copy">
+      <span class="badge"><i aria-hidden="true">✓</i>복잡한 계산, 이제 쉽게!</span>
+      <h1>매일의 계산을,<br><span class="hl">더 쉽고 똑똑하게</span></h1>
+      <p class="hero-lead">연말정산부터 연봉 실수령액, 난방비, 회식 N빵까지 한곳에. <b>입력한 값은 내 기기 안에서만</b> 계산돼요.</p>
 
-        <div class="searchbar">
+      <div class="searchbar">
+        <form id="searchForm" role="search" action="index.html" method="get">
           <span class="ico" aria-hidden="true">
             <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
               <circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4.2-4.2"></path>
             </svg>
           </span>
           <label class="sr" for="q">툴 검색</label>
-          <input id="q" type="search" placeholder="계산기 검색 — 연봉, 난방비, N빵, 평수" autocomplete="off">
-          <span class="kbd" aria-hidden="true">/</span>
-        </div>
-        <div class="quick">
-          <span class="lbl">인기</span>
-          <button type="button" data-quick="연봉 실수령">연봉 실수령액</button>
-          <button type="button" data-quick="난방비">겨울 난방비</button>
-          <button type="button" data-quick="연말정산">연말정산</button>
-          <button type="button" data-quick="N빵">N빵 정산</button>
-          <button type="button" data-quick="평수">평수 변환</button>
-          <button type="button" data-quick="AI 요금제">AI 요금제</button>
-        </div>
-        <p class="sr" id="searchStatus" role="status" aria-live="polite"></p>
+          <input id="q" type="search" name="q" placeholder="어떤 계산기가 필요하세요?" autocomplete="off">
+          <button class="sbtn" type="submit">검색</button>
+        </form>
       </div>
+      <div class="quick">
+        <span class="lbl" aria-hidden="true">인기</span>
+        <button type="button" data-quick="연봉 실수령">연봉 실수령액</button>
+        <button type="button" data-quick="난방비">겨울 난방비</button>
+        <button type="button" data-quick="연말정산">연말정산</button>
+        <button type="button" data-quick="N빵">N빵 정산</button>
+        <button type="button" data-quick="평수">평수 변환</button>
+        <button type="button" data-quick="AI 요금제">AI 요금제</button>
+      </div>
+      <p class="sr" id="searchStatus" role="status" aria-live="polite"></p>
     </div>
-  </section>
 
+    <div class="hero-art" aria-hidden="true">
+      <svg viewBox="0 0 520 420">
+        <path d="M380 -10c90 10 160 70 150 150s-60 90-120 80-80-60-90-110 0-130 60-120z" fill="#DFF3EA"/>
+        <path d="M120 300c60-60 200-40 260 10s40 120-60 120-260-60-200-130z" fill="#FDE9DC"/>
+        <circle cx="70" cy="150" r="9" fill="#BFE8DA"/><circle cx="470" cy="300" r="6" fill="#F7C9B0"/>
+        <path d="M60 90q10-12 22-4" stroke="#7FD0B7" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path d="M200 60l10-16M214 70l16-8" stroke="#F3B98F" stroke-width="4" stroke-linecap="round"/>
+        <path d="M430 230l18-10M434 246l20 0" stroke="#F3B98F" stroke-width="4" stroke-linecap="round"/>
+        <g class="float d3" filter="url(#soft)"><path d="M400 100a22 22 0 0 1 40-12 18 18 0 0 1 28 16 14 14 0 0 1-4 28h-58a16 16 0 0 1-6-32z" fill="url(#gWhite)"/></g>
+        <g class="float" filter="url(#soft)" transform="rotate(-10 320 230)">
+          <rect x="230" y="110" width="190" height="240" rx="34" fill="url(#gMintL)"/>
+          <rect x="230" y="110" width="190" height="240" rx="34" fill="none" stroke="#CFEEE3" stroke-width="3"/>
+          <rect x="256" y="136" width="138" height="56" rx="14" fill="url(#gMint)"/>
+          <rect x="262" y="142" width="126" height="44" rx="10" fill="#E8F8F2"/>
+          <text x="374" y="174" text-anchor="end" font-family="Pretendard Variable,sans-serif" font-weight="700" font-size="26" fill="#2C4B45">123</text>
+          <g fill="url(#gMint)">
+            <rect x="256" y="210" width="38" height="34" rx="11"/><rect x="306" y="210" width="38" height="34" rx="11"/><rect x="356" y="210" width="38" height="34" rx="11"/>
+            <rect x="256" y="256" width="38" height="34" rx="11"/><rect x="306" y="256" width="38" height="34" rx="11"/><rect x="356" y="256" width="38" height="80" rx="13"/>
+            <rect x="256" y="302" width="88" height="34" rx="11"/>
+          </g>
+          <g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M268 227h14M275 220v14M318 221l14 12M332 221l-14 12M368 227h14M268 273h14M318 268h14M318 278h14M366 296h18M375 287v18"/></g>
+        </g>
+        <g class="float d2" filter="url(#soft)">
+          <circle cx="200" cy="120" r="46" fill="url(#gOrange)"/><circle cx="200" cy="120" r="34" fill="none" stroke="#FFE0C4" stroke-width="4"/>
+          <text x="200" y="135" text-anchor="middle" font-family="Pretendard Variable,sans-serif" font-weight="800" font-size="40" fill="#fff">₩</text>
+        </g>
+        <g class="float d3" filter="url(#soft)">
+          <circle cx="170" cy="290" r="46" fill="url(#gMint)"/><circle cx="170" cy="290" r="35" fill="#fff"/>
+          <path d="M170 268v24l14 8" stroke="#2C4B45" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="170" cy="292" r="4" fill="#2C4B45"/>
+          <rect x="162" y="236" width="16" height="10" rx="3" fill="#4FB898"/>
+        </g>
+        <g class="float d2" filter="url(#soft)"><path d="M465 330s-46-28-46-58a24 24 0 0 1 46-9 24 24 0 0 1 46 9c0 30-46 58-46 58z" fill="url(#gPeach)"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<main id="main">
   <div class="wrap">
     <aside class="ad-wrap" aria-label="광고">
       <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
@@ -111,15 +167,11 @@
         <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
       </div>
     </aside>
-  </div>
 
-  <section class="section" id="tools">
-    <div class="wrap">
+    <section class="section" id="tools">
       <div class="section-head">
-        <div>
-          <h2>오늘 필요한 계산, 여기서 끝</h2>
-          <p class="sub">6개 툴 · 모두 무료 · 로그인 없이 바로 사용</p>
-        </div>
+        <h2>자주 찾는 계산기</h2>
+        <p class="sub">생활 속 필요한 계산, 여기 다 있어요</p>
         <p class="count" id="count"><b>6</b> / 6개 툴</p>
       </div>
 
@@ -128,149 +180,167 @@
         <button class="tab" type="button" data-cat="finance" aria-pressed="false">금융·세금 <span class="n">2</span></button>
         <button class="tab" type="button" data-cat="life" aria-pressed="false">생활·계산 <span class="n">3</span></button>
         <button class="tab" type="button" data-cat="ai" aria-pressed="false">AI·업무 <span class="n">1</span></button>
+        <button class="tab" type="button" data-cat="fav" aria-pressed="false">즐겨찾기 <span class="n" id="favCount">0</span></button>
       </div>
 
       <div class="grid" id="toolGrid">
 
-        <article class="tool" data-cat="finance" data-keys="연말정산 소득공제 카드 신용카드 체크카드 현금영수증 절세 환급 13월의 월급 총급여 문턱 25%">
+        <article class="tool c-sky" data-cat="finance" data-id="yearend" data-keys="연말정산 소득공제 카드 신용카드 체크카드 현금영수증 절세 환급 13월의 월급 총급여 문턱 25%">
+          <button class="tool-fav" type="button" data-fav="yearend" aria-pressed="false" aria-label="연말정산 계산기 즐겨찾기">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></svg>
+          </button>
           <a class="tool-link" href="tools/yearend-card.html">
-            <div class="tool-top">
-              <span class="tool-ico" data-tone="blue" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.6" y="4.8" width="18.8" height="14.4" rx="3.2"/><path d="M2.6 9.5h18.8"/><path d="M6.4 15.1h3.8"/></svg>
-              </span>
-              <span class="tool-cat">금융·세금</span>
+            <div class="tool-top"><span class="tool-cat">금융·세금</span></div>
+            <h3 class="tool-title">연말정산 카드 소득공제</h3>
+            <p class="tool-out">예상 환급액 · 남은 12월 카드 선택</p>
+            <p class="tool-desc">총급여 25% 문턱과 예상 환급액, 남은 기간에 어떤 카드가 유리한지까지.</p>
+            <div class="tool-foot">
+              <span class="tool-lb">계산하기 <span aria-hidden="true">→</span></span>
+              <span class="tool-art" aria-hidden="true"><svg viewBox="0 0 120 100"><g filter="url(#soft)"><path d="M26 8h58v84l-10-6-10 6-9-6-10 6-9-6-10 6z" fill="url(#gWhite)" stroke="#E2E8EE" stroke-width="2"/><g stroke="#B9C9D8" stroke-width="5" stroke-linecap="round"><path d="M38 28h34M38 42h34M38 56h20"/></g></g><g filter="url(#soft)"><circle cx="88" cy="74" r="18" fill="url(#gSky)"/><path d="m80 74 6 6 10-12" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></svg></span>
             </div>
-            <h3 class="tool-title">연말정산 카드 소득공제 계산기</h3>
-            <p class="tool-out">예상 환급액 · 남은 12월 카드 선택까지</p>
-            <p class="tool-desc">총급여 25% 문턱을 넘었는지, 예상 환급액이 얼마인지, 남은 12월에 신용카드와 체크카드 중 무엇을 써야 유리한지 한 번에 확인하세요.</p>
-            <span class="tool-go">계산하기 <span class="arw" aria-hidden="true">→</span></span>
           </a>
         </article>
 
-        <article class="tool" data-cat="finance" data-keys="연봉 실수령액 세후 월급 4대보험 국민연금 건강보험 장기요양 고용보험 소득세 지방소득세 비과세 식대 부양가족 퇴직금 포함 세전 연봉 계산기">
+        <article class="tool wide c-mint" data-cat="finance" data-id="salary" data-keys="연봉 실수령액 세후 월급 4대보험 국민연금 건강보험 장기요양 고용보험 소득세 지방소득세 비과세 식대 부양가족 퇴직금 포함 세전 연봉 계산기">
           <span class="badge-new" aria-hidden="true">NEW</span>
+          <button class="tool-fav" type="button" data-fav="salary" aria-pressed="false" aria-label="연봉 실수령액 계산기 즐겨찾기">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></svg>
+          </button>
           <a class="tool-link" href="tools/salary-calc.html">
-            <div class="tool-top">
-              <span class="tool-ico" data-tone="blue" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.3A2.3 2.3 0 0 1 5.5 6h13A2.3 2.3 0 0 1 20.8 8.3v9.4a2.3 2.3 0 0 1-2.3 2.3h-13a2.3 2.3 0 0 1-2.3-2.3z"/><path d="M3.2 10.2h17.6"/><circle cx="16.6" cy="15" r="1.15"/></svg>
-              </span>
-              <span class="tool-cat">금융·세금</span>
-            </div>
+            <div class="tool-top"><span class="tool-cat">금융·세금</span></div>
             <h3 class="tool-title">2026 연봉 실수령액 계산기</h3>
             <p class="tool-out">월 실수령액 · 4대보험 항목별 공제</p>
-            <p class="tool-desc">연봉만 넣으면 4대보험과 소득세를 뺀 월 실수령액이 바로 나옵니다. 2026년 요율 반영, 비과세 식대·부양가족·퇴직금 포함 여부까지.</p>
-            <span class="tool-go">계산하기 <span class="arw" aria-hidden="true">→</span></span>
-          </a>
-        </article>
-
-        <article class="tool" data-cat="life" data-keys="N빵 더치페이 회식 모임 정산 계산기 차수 총액 인원수 나눠내기 카톡 공유">
-          <a class="tool-link" href="tools/split-bill.html">
-            <div class="tool-top">
-              <span class="tool-ico" data-tone="orange" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8.3" r="3.1"/><path d="M3 19.4c.7-3.1 3.1-4.9 6-4.9s5.3 1.8 6 4.9"/><path d="M16.2 5.6a3.1 3.1 0 0 1 0 6"/><path d="M17.6 14.7c2.1.4 3.5 1.9 4 4.2"/></svg>
-              </span>
-              <span class="tool-cat">생활·계산</span>
+            <p class="tool-desc">연봉만 넣으면 4대보험과 소득세를 뺀 월 실수령액이 바로. 2026년 요율 반영.</p>
+            <div class="tool-foot">
+              <span class="tool-lb">계산하기 <span aria-hidden="true">→</span></span>
+              <span class="tool-art" aria-hidden="true"><svg viewBox="0 0 120 100"><g filter="url(#soft)"><rect x="18" y="8" width="62" height="80" rx="14" fill="url(#gMintL)" stroke="#CFEEE3" stroke-width="2"/><rect x="27" y="17" width="44" height="18" rx="5" fill="url(#gMint)"/><g fill="#9FDCC8"><rect x="27" y="42" width="12" height="11" rx="4"/><rect x="43" y="42" width="12" height="11" rx="4"/><rect x="59" y="42" width="12" height="11" rx="4"/><rect x="27" y="58" width="12" height="11" rx="4"/><rect x="43" y="58" width="12" height="11" rx="4"/><rect x="59" y="58" width="12" height="11" rx="4"/></g></g><g filter="url(#soft)"><circle cx="84" cy="66" r="22" fill="url(#gMint)"/><circle cx="84" cy="66" r="16" fill="none" stroke="#D6F3EA" stroke-width="2.5"/><text x="84" y="74" text-anchor="middle" font-weight="800" font-size="21" fill="#fff" font-family="Pretendard Variable,sans-serif">₩</text></g></svg></span>
             </div>
-            <h3 class="tool-title">모임·회식 N빵 정산기</h3>
-            <p class="tool-out">1·2차 합산 금액을 1원까지 정확히</p>
-            <p class="tool-desc">1차·2차로 나눠 쓴 금액을 합쳐 인원수로 나눕니다. 1원 올림·10원 절사까지 맞추고, 결과는 카카오톡에 붙여넣기만 하면 끝.</p>
-            <span class="tool-go">정산하기 <span class="arw" aria-hidden="true">→</span></span>
           </a>
         </article>
 
-        <article class="tool" data-cat="life" data-keys="평수 제곱미터 ㎡ 변환 아파트 원룸 전용면적 길이 무게 인치 파운드 근 단위변환">
-          <a class="tool-link" href="tools/pyeong-calc.html">
-            <div class="tool-top">
-              <span class="tool-ico" data-tone="green" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9.4 3.6H4.6a1 1 0 0 0-1 1v4.8"/><path d="M14.6 3.6h4.8a1 1 0 0 1 1 1v4.8"/><path d="M9.4 20.4H4.6a1 1 0 0 1-1-1v-4.8"/><path d="M14.6 20.4h4.8a1 1 0 0 0 1-1v-4.8"/><path d="M4.2 12h15.6"/></svg>
-              </span>
-              <span class="tool-cat">생활·계산</span>
-            </div>
-            <h3 class="tool-title">평수·단위 변환기</h3>
-            <p class="tool-out">평 ↔ ㎡, 실시간 양방향 변환</p>
-            <p class="tool-desc">평 ↔ ㎡를 실시간 양방향으로 바꾸고, 자주 보는 24평·34평·84㎡는 버튼 한 번에. 길이와 무게 변환도 함께.</p>
-            <span class="tool-go">변환하기 <span class="arw" aria-hidden="true">→</span></span>
-          </a>
-        </article>
-
-        <article class="tool" data-cat="life" data-keys="난방비 겨울 도시가스 지역난방 전기난방 기름보일러 단열 뽁뽁이 방풍비닐 문풍지 난방텐트 절감 관리비 보일러">
+        <article class="tool c-peach" data-cat="life" data-id="heating" data-keys="난방비 겨울 도시가스 지역난방 전기난방 기름보일러 단열 뽁뽁이 방풍비닐 문풍지 난방텐트 절감 관리비 보일러">
           <span class="badge-new" aria-hidden="true">NEW</span>
+          <button class="tool-fav" type="button" data-fav="heating" aria-pressed="false" aria-label="난방비 계산기 즐겨찾기">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></svg>
+          </button>
           <a class="tool-link" href="tools/heating-calc.html">
-            <div class="tool-top">
-              <span class="tool-ico" data-tone="orange" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.6c3.5 0 6-2.3 6-5.5 0-3.8-3.3-5.4-4.4-9.3-.2-.8-1.2-1-1.6-.3-1.5 2.8-2.5 4.6-4.1 6.2-.9 1-1.8 2.2-1.8 3.8 0 3 2.4 5.1 5.9 5.1z"/><path d="M12 17.4c1.2 0 2.1-.9 2.1-2 0-1.3-1.2-1.9-1.6-3.2-.1-.3-.5-.3-.6 0-.4 1.3-1.8 1.9-1.8 3.2 0 1.1.8 2 1.9 2z"/></svg>
-              </span>
-              <span class="tool-cat">생활·계산</span>
-            </div>
-            <h3 class="tool-title">겨울 난방비 &amp; 절감템 계산기</h3>
+            <div class="tool-top"><span class="tool-cat">생활·계산</span></div>
+            <h3 class="tool-title">겨울 난방비 &amp; 절감템</h3>
             <p class="tool-out">겨울 난방비 · 절감템 회수 기간</p>
-            <p class="tool-desc">면적·난방 방식·단열 상태로 겨울 월 난방비를 추정하고, 난방텐트·방풍비닐·문풍지·뽁뽁이 4종의 절감액과 투자 회수 기간을 비교합니다.</p>
-            <span class="tool-go">계산하기 <span class="arw" aria-hidden="true">→</span></span>
+            <p class="tool-desc">면적·난방 방식·단열로 월 난방비와 절감템 4종 회수 기간을 비교.</p>
+            <div class="tool-foot">
+              <span class="tool-lb">계산하기 <span aria-hidden="true">→</span></span>
+              <span class="tool-art" aria-hidden="true"><svg viewBox="0 0 120 100"><g filter="url(#soft)"><path d="M22 50 58 20l36 30v38a6 6 0 0 1-6 6H28a6 6 0 0 1-6-6z" fill="url(#gSand)"/><path d="M14 54 58 16l44 38" stroke="url(#gRed)" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="48" y="62" width="20" height="32" rx="5" fill="url(#gPeach)"/><rect x="30" y="56" width="12" height="12" rx="3" fill="#fff"/></g><g filter="url(#soft)"><path d="M92 96c-10 0-16-6-16-14 0-8 6-11 8-20 5 4 6 7 7 11 2-2 3-5 3-8 6 5 10 10 10 17 0 8-5 14-12 14z" fill="url(#gRed)"/><path d="M92 96c-4 0-7-3-7-6 0-4 3-5 7-9 4 4 6 5 6 9 0 3-2 6-6 6z" fill="#FFD36E"/></g></svg></span>
+            </div>
           </a>
         </article>
 
-        <article class="tool" data-cat="ai" data-keys="AI 요금제 추천 ChatGPT 챗지피티 클로드 Claude 제미나이 Gemini 무료 플러스 프로 구독 비교">
-          <a class="tool-link" href="tools/ai-plan.html">
-            <div class="tool-top">
-              <span class="tool-ico" data-tone="violet" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10.4 3.6l1.3 3.6 3.6 1.3-3.6 1.3-1.3 3.6-1.3-3.6L5.5 8.5l3.6-1.3z"/><path d="M17.4 13.6l.9 2.4 2.4.9-2.4.9-.9 2.4-.9-2.4-2.4-.9 2.4-.9z"/><path d="M6.2 15.4l.6 1.6 1.6.6-1.6.6-.6 1.6-.6-1.6-1.6-.6 1.6-.6z"/></svg>
-              </span>
-              <span class="tool-cat">AI·업무</span>
+        <article class="tool c-lav" data-cat="life" data-id="split" data-keys="N빵 더치페이 회식 모임 정산 계산기 차수 총액 인원수 나눠내기 카톡 공유">
+          <button class="tool-fav" type="button" data-fav="split" aria-pressed="false" aria-label="N빵 정산기 즐겨찾기">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></svg>
+          </button>
+          <a class="tool-link" href="tools/split-bill.html">
+            <div class="tool-top"><span class="tool-cat">생활·계산</span></div>
+            <h3 class="tool-title">모임·회식 N빵 정산기</h3>
+            <p class="tool-out">1·2차 합산 금액을 1원까지</p>
+            <p class="tool-desc">차수별 금액을 합쳐 인원수로. 카카오톡 붙여넣기용 문구까지.</p>
+            <div class="tool-foot">
+              <span class="tool-lb">정산하기 <span aria-hidden="true">→</span></span>
+              <span class="tool-art" aria-hidden="true"><svg viewBox="0 0 120 100"><g filter="url(#soft)"><circle cx="40" cy="34" r="13" fill="url(#gLav)"/><path d="M18 86c0-16 10-28 22-28s22 12 22 28z" fill="url(#gLav)"/><circle cx="62" cy="26" r="14" fill="url(#gMint)"/><path d="M38 86c0-18 11-32 24-32s24 14 24 32z" fill="url(#gMint)"/><circle cx="84" cy="36" r="12" fill="url(#gSand)"/><path d="M64 86c0-15 9-26 20-26s20 11 20 26z" fill="url(#gSand)"/></g><g filter="url(#soft)"><circle cx="96" cy="78" r="14" fill="url(#gLav)"/><text x="96" y="84" text-anchor="middle" font-weight="800" font-size="15" fill="#fff" font-family="Pretendard Variable,sans-serif">₩</text></g></svg></span>
             </div>
+          </a>
+        </article>
+
+        <article class="tool c-sand" data-cat="life" data-id="pyeong" data-keys="평수 제곱미터 ㎡ 변환 아파트 원룸 전용면적 길이 무게 인치 파운드 근 단위변환">
+          <button class="tool-fav" type="button" data-fav="pyeong" aria-pressed="false" aria-label="평수 변환기 즐겨찾기">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></svg>
+          </button>
+          <a class="tool-link" href="tools/pyeong-calc.html">
+            <div class="tool-top"><span class="tool-cat">생활·계산</span></div>
+            <h3 class="tool-title">평수·단위 변환기</h3>
+            <p class="tool-out">평 ↔ ㎡, 실시간 양방향</p>
+            <p class="tool-desc">24평·34평·84㎡는 버튼 한 번에. 길이·무게 변환도 함께.</p>
+            <div class="tool-foot">
+              <span class="tool-lb">변환하기 <span aria-hidden="true">→</span></span>
+              <span class="tool-art" aria-hidden="true"><svg viewBox="0 0 120 100"><g filter="url(#soft)"><rect x="46" y="14" width="56" height="56" rx="6" fill="none" stroke="url(#gSky)" stroke-width="9"/></g><g filter="url(#soft)" transform="rotate(-35 50 66)"><rect x="6" y="54" width="96" height="24" rx="6" fill="url(#gMint)"/><g stroke="#E8F8F2" stroke-width="3" stroke-linecap="round"><path d="M20 56v9M32 56v6M44 56v9M56 56v6M68 56v9M80 56v6M92 56v9"/></g></g></svg></span>
+            </div>
+          </a>
+        </article>
+
+        <article class="tool wide c-sky" data-cat="ai" data-id="aiplan" data-keys="AI 요금제 추천 ChatGPT 챗지피티 클로드 Claude 제미나이 Gemini 무료 플러스 프로 구독 비교">
+          <button class="tool-fav" type="button" data-fav="aiplan" aria-pressed="false" aria-label="AI 요금제 추천기 즐겨찾기">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></svg>
+          </button>
+          <a class="tool-link" href="tools/ai-plan.html">
+            <div class="tool-top"><span class="tool-cat">AI·업무</span></div>
             <h3 class="tool-title">AI 요금제 10초 추천기</h3>
             <p class="tool-out">내 사용 패턴에 맞는 요금제 한 번에</p>
-            <p class="tool-desc">질문 4개만 고르면 내 사용 패턴에 맞는 ChatGPT·클로드·제미나이 요금제와 대안 하나를 바로 찾아 드립니다.</p>
-            <span class="tool-go">추천받기 <span class="arw" aria-hidden="true">→</span></span>
+            <p class="tool-desc">질문 4개만 고르면 ChatGPT·클로드·제미나이 중 맞는 요금제와 대안 하나를.</p>
+            <div class="tool-foot">
+              <span class="tool-lb">추천받기 <span aria-hidden="true">→</span></span>
+              <span class="tool-art" aria-hidden="true"><svg viewBox="0 0 120 100"><g filter="url(#soft)"><path d="M14 26a14 14 0 0 1 14-14h54a14 14 0 0 1 14 14v30a14 14 0 0 1-14 14H44l-18 16v-16h0a12 12 0 0 1-12-12z" fill="url(#gSand)"/><g fill="#fff"><circle cx="38" cy="41" r="5"/><circle cx="55" cy="41" r="5"/><circle cx="72" cy="41" r="5"/></g></g><g filter="url(#soft)"><path d="M96 54c1.5 8 4.5 11 12 12-7.5 1.5-10.5 4.5-12 12-1.5-7.5-4.5-10.5-12-12 7.5-1 10.5-4 12-12z" fill="url(#gOrange)"/></g></svg></span>
+            </div>
           </a>
         </article>
 
         <div class="empty" id="empty">
           <div class="em" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4.2-4.2"></path></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><path d="M12 20s-8-5-8-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 8 2.5C20 15 12 20 12 20z"/></svg>
           </div>
-          <h3>검색 결과가 없어요</h3>
-          <p>지금은 6개 툴이 준비되어 있습니다. 다른 단어로 찾아보시거나 전체 목록을 확인해 보세요.</p>
+          <h3 id="emptyTitle">찾는 계산기가 아직 없어요</h3>
+          <p id="emptyText">다른 단어로 찾아보거나, 전체 목록을 확인해 보세요.</p>
           <button type="button" id="emptyReset">전체 툴 보기</button>
         </div>
 
       </div>
-    </div>
-  </section>
+    </section>
 
-  <div class="wrap">
-    <aside class="ad-wrap" aria-label="광고">
-      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
-        <span class="ad-tag">AD</span>
-        <span class="ad-note">광고 영역</span>
-        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+    <div class="banner">
+      <span class="h" aria-hidden="true">
+        <svg viewBox="0 0 26 26" width="26" height="26"><path d="M13 23S3 16.5 3 9.6A5.1 5.1 0 0 1 13 7a5.1 5.1 0 0 1 10 2.6C23 16.5 13 23 13 23z" fill="none" stroke="currentColor" stroke-width="2.2"/></svg>
+      </span>
+      <div>
+        <b>작은 습관이, 더 나은 하루를 만들어요</b>
+        <span class="tx">입력한 숫자는 서버로 보내지 않고, 내 기기 안에서만 계산해요.</span>
       </div>
-    </aside>
+      <span class="hand">오늘도, 당신의 하루를 응원합니다 ♡</span>
+    </div>
 
     <section class="section" aria-labelledby="why">
       <div class="section-head">
-        <div>
-          <h2 id="why">왜 매일툴일까요?</h2>
-          <p class="sub">가입도, 앱 설치도, 결제도 없습니다.</p>
-        </div>
+        <h2 id="why">왜 매일툴일까요?</h2>
+        <p class="sub">가입도, 앱 설치도, 결제도 없습니다.</p>
       </div>
       <div class="values">
         <div class="value">
-          <span class="no">01</span>
-          <h3>링크만 열면 바로</h3>
-          <p>계정을 만들거나 앱을 깔 필요가 없습니다. 필요한 순간에 검색해서 쓰고 바로 닫으면 됩니다.</p>
+          <span class="no" aria-hidden="true">
+            <svg viewBox="0 0 26 26" width="24" height="24"><path d="M13 2 4 5.5v6.2c0 5.6 3.8 10.4 9 12.3 5.2-1.9 9-6.7 9-12.3V5.5z" fill="none" stroke="#C4632F" stroke-width="2"/><path d="m9 13 3 3 5-6" stroke="#C4632F" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <div>
+            <h3>링크만 열면 바로</h3>
+            <p>계정도, 앱 설치도 필요 없어요.</p>
+          </div>
         </div>
         <div class="value">
-          <span class="no">02</span>
-          <h3>입력값은 내 브라우저 안에서만</h3>
-          <p>급여·카드 사용액 같은 숫자는 서버로 보내지 않습니다. 계산은 전부 사용 중인 기기에서 이루어집니다.</p>
+          <span class="no" aria-hidden="true">
+            <svg viewBox="0 0 26 26" width="24" height="24"><path d="M13 23S3 16.5 3 9.6A5.1 5.1 0 0 1 13 7a5.1 5.1 0 0 1 10 2.6C23 16.5 13 23 13 23z" fill="none" stroke="#6F50DB" stroke-width="2"/></svg>
+          </span>
+          <div>
+            <h3>입력값은 기기 안에만</h3>
+            <p>급여·카드 사용액은 서버로 보내지 않아요.</p>
+          </div>
         </div>
         <div class="value">
-          <span class="no">03</span>
-          <h3>광고로 운영, 이용은 무료</h3>
-          <p>별도 회원제 없이 광고 수익으로 서버와 개발 비용을 충당합니다. 광고는 콘텐츠를 가리지 않는 자리에만 둡니다.</p>
+          <span class="no" aria-hidden="true">
+            <svg viewBox="0 0 26 26" width="24" height="24"><path d="M13 2c1 6 4 9 10 11-6 1-9 4-10 11-1-7-4-10-10-11 6-2 9-5 10-11z" fill="none" stroke="#A87428" stroke-width="2" stroke-linejoin="round"/></svg>
+          </span>
+          <div>
+            <h3>광고로 운영, 이용은 무료</h3>
+            <p>회원제 없이 광고 수익으로 운영해요.</p>
+          </div>
         </div>
       </div>
-      <p class="sub" style="margin-top:16px;font-size:12.5px;color:var(--mut)">다음 업데이트 예정: 주휴수당 계산기 · 날짜·디데이 계산기</p>
+      <p class="sub" style="margin-top:14px;font-size:12.5px;color:var(--mut)">다음 업데이트 예정: 주휴수당 계산기 · 날짜·디데이 계산기</p>
     </section>
 
     <aside class="ad-wrap" aria-label="광고">
@@ -288,16 +358,18 @@
     <div class="ftr-brand">
       <a class="brand" href="index.html" aria-label="매일툴 홈">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 28 28" width="30" height="30" role="presentation">
-            <rect width="28" height="28" rx="9" fill="#3182F6"/>
+          <svg viewBox="0 0 28 28" width="34" height="34" role="presentation">
+            <rect width="28" height="28" rx="9" fill="#3AA88A"/>
             <circle cx="10.5" cy="10.5" r="2.2" fill="#ffffff"/>
             <circle cx="17.5" cy="10.5" r="2.2" fill="#ffffff"/>
             <circle cx="10.5" cy="17.5" r="2.2" fill="#ffffff"/>
             <circle cx="17.5" cy="17.5" r="2.2" fill="#ffffff"/>
           </svg>
         </span>
-        <span class="brand-name">매일툴</span>
-        <span class="brand-sub">무료 생활 계산기</span>
+        <span>
+          <span class="brand-name">매일툴</span>
+          <span class="brand-sub">매일을 더 쉽게</span>
+        </span>
       </a>
       <p class="ftr-about">매일 쓰는 계산기와 변환기를 한곳에 모았습니다. 설치 없이 브라우저에서 바로 쓰고, 입력한 값은 어디에도 남지 않습니다. 광고 수익으로 운영됩니다.</p>
     </div>

@@ -9,7 +9,7 @@
 <title>연말정산 카드 소득공제 계산기 — 25% 문턱·예상 환급액 — 매일툴</title>
 <meta name="description" content="총급여와 카드 사용액만 넣으면 연말정산 카드 소득공제 25% 문턱 달성률, 예상 소득공제액과 절세액, 남은 12월에 신용카드와 체크카드 중 무엇을 써야 유리한지 바로 계산합니다.">
 <meta name="keywords" content="연말정산 계산기, 카드 소득공제, 신용카드 공제, 체크카드 공제, 25% 문턱, 13월의 월급, 절세">
-<meta name="theme-color" content="#F8F9FA">
+<meta name="theme-color" content="#FBFAF6">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://maeiltool.kr/tools/yearend-card.html">
 <meta property="og:type" content="website">
@@ -19,6 +19,9 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://maeiltool.kr/tools/yearend-card.html">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Pen+Script&display=swap">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/site.css">
@@ -43,8 +46,8 @@
 <style>
 /* 연말정산 계산기 (라이트 테마) */
 .yc{
-  --acc:#0DA678; --acc2:#3182F6; --warn:#B26A00; --bad:#E0515C;
-  --card:#ffffff; --card2:#F2F4F6; --line:#EAECEF; --tx:#191F28; --mut:#6B7684; --dim:#8B95A1;
+  --acc:#3AA88A; --acc2:#3AA88A; --warn:#A87428; --bad:#E2577B;
+  --card:#ffffff; --card2:#F5F0E6; --line:#ECE6D9; --tx:#1F2A2A; --mut:#7B8583; --dim:#96A09E;
   color:var(--tx);font-size:15px;line-height:1.7;letter-spacing:-0.01em;word-break:keep-all;
 }
 .yc *{box-sizing:border-box}
@@ -52,7 +55,7 @@
 .yc h2{font-size:20px;line-height:1.4;margin:32px 0 10px;padding-left:11px;border-left:0;font-weight:700;letter-spacing:-0.04em}
 .yc h3{font-size:16px;margin:0 0 10px;font-weight:700;letter-spacing:-0.03em}
 .yc .yc-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;margin:0 0 14px;box-shadow:0 1px 2px rgba(20,26,38,.03),0 12px 30px -20px rgba(20,26,38,.25)}
-.yc .yc-eyebrow{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;color:#07805B;background:#E6F8F1;border:1px solid #D6F0E4;border-radius:999px;padding:3px 9px;margin-bottom:10px}
+.yc .yc-eyebrow{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;color:#2E8E76;background:#E6F6F0;border:1px solid #CBEADF;border-radius:999px;padding:3px 9px;margin-bottom:10px}
 .yc .yc-hint{font-size:12.5px;color:var(--mut);margin:8px 0 0;line-height:1.6}
 .yc .yc-hint b{color:var(--tx)}
 
@@ -62,28 +65,28 @@
 .yc .yc-field.yc-wide{grid-column:1/-1}
 .yc .yc-field label{font-size:12.5px;font-weight:600;color:var(--tx);letter-spacing:0}
 .yc .yc-field label span{font-weight:600;color:var(--dim);font-size:11.5px}
-.yc .yc-inwrap{display:flex;align-items:center;background:#FFFFFF;border:1px solid #E5E8EB;border-radius:11px;padding:0 13px;transition:border-color .15s,box-shadow .15s}
+.yc .yc-inwrap{display:flex;align-items:center;background:#FFFFFF;border:1px solid #E3DBC9;border-radius:11px;padding:0 13px;transition:border-color .15s,box-shadow .15s}
 .yc .yc-inwrap:focus-within{border-color:var(--acc2);box-shadow:0 0 0 3px rgba(36,86,216,.1);background:#fff}
 .yc .yc-inwrap input{flex:1;min-width:0;width:100%;background:transparent;border:0;outline:0;color:var(--tx);font-size:17px;font-weight:700;font-family:ui-monospace,"SFMono-Regular","D2Coding",Menlo,monospace;padding:12px 0;text-align:right}
 .yc .yc-inwrap .yc-unit{font-size:12px;color:var(--dim);margin-left:8px;flex:0 0 auto;font-weight:700}
-.yc .yc-sel{width:100%;background:#FFFFFF url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236c7587' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 13px center;border:1px solid #E5E8EB;border-radius:11px;color:var(--tx);font-family:inherit;font-size:14px;font-weight:700;padding:12px 36px 12px 13px;outline:0;appearance:none;-webkit-appearance:none;transition:border-color .15s,box-shadow .15s}
+.yc .yc-sel{width:100%;background:#FFFFFF url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%236c7587' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat right 13px center;border:1px solid #E3DBC9;border-radius:11px;color:var(--tx);font-family:inherit;font-size:14px;font-weight:700;padding:12px 36px 12px 13px;outline:0;appearance:none;-webkit-appearance:none;transition:border-color .15s,box-shadow .15s}
 .yc .yc-sel:focus{border-color:var(--acc2);box-shadow:0 0 0 3px rgba(36,86,216,.1)}
 .yc .yc-acts{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
 .yc .yc-btn{flex:1 1 auto;min-width:130px;border:0;border-radius:11px;padding:14px 18px;font-family:inherit;font-size:15.5px;font-weight:700;cursor:pointer;background:var(--acc2);color:#fff;transition:filter .15s}
 .yc .yc-btn:hover{filter:brightness(1.07)}
-.yc .yc-btn.yc-ghost{background:#fff;color:var(--tx);border:1px solid #E5E8EB;flex:0 0 auto;min-width:88px}
+.yc .yc-btn.yc-ghost{background:#fff;color:var(--tx);border:1px solid #E3DBC9;flex:0 0 auto;min-width:88px}
 .yc .yc-presets{display:flex;gap:6px;flex-wrap:wrap;margin-top:11px}
-.yc .yc-chip{border:1px solid #E5E8EB;background:#fff;color:var(--ink-2);font-family:inherit;font-size:12px;font-weight:600;border-radius:999px;padding:6px 11px;cursor:pointer}
-.yc .yc-chip:hover{border-color:var(--acc2);color:var(--acc2);background:#E8F3FF}
+.yc .yc-chip{border:1px solid #E3DBC9;background:#fff;color:var(--ink-2);font-family:inherit;font-size:12px;font-weight:600;border-radius:999px;padding:6px 11px;cursor:pointer}
+.yc .yc-chip:hover{border-color:var(--acc2);color:var(--acc2);background:#E6F6F0}
 
 /* 게이지 */
 .yc .yc-gauge-head{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px;flex-wrap:wrap}
 .yc .yc-gauge-title{font-size:14px;font-weight:700;color:var(--tx)}
 .yc .yc-gauge-pct{font-size:24px;font-weight:700;color:var(--acc);letter-spacing:-0.03em;font-variant-numeric:tabular-nums}
 .yc .yc-gauge-pct.yc-low{color:var(--warn)}
-.yc .yc-bar{height:14px;border-radius:999px;background:#F2F4F6;border:1px solid #E5E8EB;overflow:hidden}
-.yc .yc-bar i{display:block;height:100%;width:0;border-radius:999px;background:#0DA678;transition:width .35s ease}
-.yc .yc-bar i.yc-low{background:#E0A33A}
+.yc .yc-bar{height:14px;border-radius:999px;background:#F5F0E6;border:1px solid #E3DBC9;overflow:hidden}
+.yc .yc-bar i{display:block;height:100%;width:0;border-radius:999px;background:#3AA88A;transition:width .35s ease}
+.yc .yc-bar i.yc-low{background:#E8B23C}
 .yc .yc-marks{display:flex;justify-content:space-between;font-size:11.5px;color:var(--dim);margin-top:6px;font-variant-numeric:tabular-nums}
 .yc .yc-note-line{font-size:13.5px;color:var(--ink-2);margin:12px 0 0}
 .yc .yc-note-line b{color:var(--tx)}
@@ -98,39 +101,39 @@
 .yc .yc-row:first-child{border-top:0;padding-top:0}
 .yc .yc-row b{color:var(--tx);font-weight:600;white-space:nowrap;text-align:right;font-variant-numeric:tabular-nums}
 .yc .yc-badges{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
-.yc .yc-badge{font-size:11.5px;font-weight:600;border-radius:999px;padding:4px 10px;border:1px solid #E5E8EB;color:var(--ink-2);background:#fff}
-.yc .yc-badge.yc-ok{border-color:#D6F0E4;background:#E6F8F1;color:#07805B}
-.yc .yc-badge.yc-warn{border-color:#F3DFB8;background:#FFF7E6;color:#8A5A00}
-.yc .yc-badge.yc-off{border-color:#E5E8EB;background:#F2F4F6;color:var(--mut)}
+.yc .yc-badge{font-size:11.5px;font-weight:600;border-radius:999px;padding:4px 10px;border:1px solid #E3DBC9;color:var(--ink-2);background:#fff}
+.yc .yc-badge.yc-ok{border-color:#CBEADF;background:#E6F6F0;color:#2E8E76}
+.yc .yc-badge.yc-warn{border-color:#EFDDB6;background:#FDF6E3;color:#8A6A16}
+.yc .yc-badge.yc-off{border-color:#E3DBC9;background:#F5F0E6;color:var(--mut)}
 
 /* 전략 카드 */
-.yc .yc-strategy{border-color:#D6F0E4;background:#F3FBF7}
-.yc .yc-strategy.yc-strategy-warn{border-color:#F3DFB8;background:#FFFCF4}
-.yc .yc-strategy.yc-strategy-off{border-color:#E5E8EB;background:#FAFBFC}
+.yc .yc-strategy{border-color:#CBEADF;background:#F1FAF6}
+.yc .yc-strategy.yc-strategy-warn{border-color:#EFDDB6;background:#FFFAF0}
+.yc .yc-strategy.yc-strategy-off{border-color:#E3DBC9;background:#FCFBF7}
 .yc .yc-str-head{display:flex;align-items:center;gap:9px;margin-bottom:8px}
-.yc .yc-str-icon{width:9px;height:9px;border-radius:50%;background:#0DA678;display:inline-block;flex:0 0 auto;font-size:0;line-height:0;overflow:hidden}
-.yc .yc-strategy-warn .yc-str-icon{background:#E0A33A}
-.yc .yc-strategy-off .yc-str-icon{background:#B0B8C1}
+.yc .yc-str-icon{width:9px;height:9px;border-radius:50%;background:#3AA88A;display:inline-block;flex:0 0 auto;font-size:0;line-height:0;overflow:hidden}
+.yc .yc-strategy-warn .yc-str-icon{background:#E8B23C}
+.yc .yc-strategy-off .yc-str-icon{background:#A9B1AE}
 .yc .yc-str-title{font-size:15.5px;font-weight:700;color:var(--tx);letter-spacing:-0.03em}
 .yc .yc-str-body{font-size:13.8px;color:var(--ink-2);margin:0 0 10px}
 .yc .yc-str-body b{color:var(--tx)}
 .yc .yc-list{margin:0;padding:0;list-style:none;display:grid;gap:8px}
 .yc .yc-list li{position:relative;padding-left:22px;font-size:13.5px;color:var(--ink-2);line-height:1.65}
 .yc .yc-list li:before{content:"";position:absolute;left:4px;top:9px;width:7px;height:7px;border-radius:2px;background:var(--acc)}
-.yc .yc-list.yc-list-warn li:before{background:#E0A33A}
-.yc .yc-list.yc-list-off li:before{background:#B0B8C1}
+.yc .yc-list.yc-list-warn li:before{background:#E8B23C}
+.yc .yc-list.yc-list-off li:before{background:#A9B1AE}
 .yc .yc-list li b{color:var(--tx)}
 
 /* 표 */
 .yc .yc-tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;margin-top:12px;background:#fff}
 .yc table.yc-tbl{width:100%;border-collapse:collapse;font-size:13px;min-width:430px}
-.yc table.yc-tbl th,.yc table.yc-tbl td{padding:10px 11px;text-align:right;border-bottom:1px solid #F2F4F6;color:var(--ink-2);white-space:nowrap;font-variant-numeric:tabular-nums}
-.yc table.yc-tbl th{background:#F2F4F6;color:var(--mut);font-size:11.5px;font-weight:600;letter-spacing:.02em}
+.yc table.yc-tbl th,.yc table.yc-tbl td{padding:10px 11px;text-align:right;border-bottom:1px solid #F5F0E6;color:var(--ink-2);white-space:nowrap;font-variant-numeric:tabular-nums}
+.yc table.yc-tbl th{background:#F5F0E6;color:var(--mut);font-size:11.5px;font-weight:600;letter-spacing:.02em}
 .yc table.yc-tbl th:first-child,.yc table.yc-tbl td:first-child{text-align:left;color:var(--tx);font-weight:700}
 .yc table.yc-tbl tr:last-child td{border-bottom:0}
-.yc table.yc-tbl td.yc-rate{color:#07805B;font-weight:600}
-.yc table.yc-tbl tr.yc-sum td{background:#F8F9FA;font-weight:600;color:var(--tx)}
-.yc table.yc-tbl tr.yc-final td{background:#E6F8F1;color:#07805B;font-weight:700}
+.yc table.yc-tbl td.yc-rate{color:#2E8E76;font-weight:600}
+.yc table.yc-tbl tr.yc-sum td{background:#FBFAF6;font-weight:600;color:var(--tx)}
+.yc table.yc-tbl tr.yc-final td{background:#E6F6F0;color:#2E8E76;font-weight:700}
 .yc .yc-tblnote{font-size:12px;color:var(--dim);margin:8px 0 0}
 
 /* FAQ */
@@ -164,7 +167,7 @@
     <a class="brand" href="../index.html" aria-label="매일툴 홈">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
-          <rect width="28" height="28" rx="8" fill="#191F28"/>
+          <rect width="28" height="28" rx="8" fill="#1F2A2A"/>
           <circle cx="10" cy="10" r="2.3" fill="#ffffff"/>
           <circle cx="18" cy="10" r="2.3" fill="#FFFFFF"/>
           <circle cx="10" cy="18" r="2.3" fill="#FFFFFF"/>
@@ -325,7 +328,7 @@
       <div class="yc-disc">
         <b>※ 안내</b><br>
         본 계산기는 2025~2026년 기본 공제율(신용 15%·체크/현금 30%)을 반영한 간편 모의계산이며, 실제 연말정산에서는 과세표준·인적공제·부양가족 등 개인 조건에 따라 달라질 수 있으므로 국세청 홈택스(연말정산 미리보기)에서 최종 확인하시기 바랍니다.<br>
-        <span style="color:#8B95A1">· 절세액은 한계세율 기준 추정치이며 지방소득세(10%)를 포함했습니다.<br>· 자동차 구입비, 사업 관련 비용, 국외 사용분은 공제 대상에서 제외됩니다.<br>· 계산 결과는 서버로 전송되지 않고 브라우저 안에서만 계산됩니다.</span>
+        <span style="color:#96A09E">· 절세액은 한계세율 기준 추정치이며 지방소득세(10%)를 포함했습니다.<br>· 자동차 구입비, 사업 관련 비용, 국외 사용분은 공제 대상에서 제외됩니다.<br>· 계산 결과는 서버로 전송되지 않고 브라우저 안에서만 계산됩니다.</span>
       </div>
 
       <p class="yc-src">근거: 조세특례제한법 제126조의2(신용카드 등 사용금액에 대한 소득공제), <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7794&amp;mi=2304" target="_blank" rel="noopener">국세청 연말정산 종합 안내</a> · 확인일 2026-12-11</p>
@@ -355,7 +358,7 @@
       <a class="brand" href="../index.html" aria-label="매일툴 홈">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
-            <rect width="28" height="28" rx="9" fill="#3182F6"/>
+            <rect width="28" height="28" rx="9" fill="#3AA88A"/>
             <circle cx="10.5" cy="10.5" r="2.2" fill="#ffffff"/>
             <circle cx="17.5" cy="10.5" r="2.2" fill="#ffffff"/>
             <circle cx="10.5" cy="17.5" r="2.2" fill="#ffffff"/>
