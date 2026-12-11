@@ -9,7 +9,7 @@
 <title>겨울 난방비 &amp; 절감템 계산기 — 월 난방비·회수 기간 | 매일툴</title>
 <meta name="description" content="전용면적·난방 방식·단열 상태만 넣으면 예상 월 난방비가 바로 나오는 무료 계산기. 난방텐트·방풍비닐·문풍지·단열 뽁뽁이 4종의 월 절감액, 겨울철 절감액, 투자 회수 기간까지 표로 비교합니다.">
 <meta name="keywords" content="난방비 계산기, 겨울 난방비, 도시가스 요금 계산, 단열 뽁뽁이 효과, 난방텐트 절감, 방풍비닐, 문풍지, 전기난방 비용, 지역난방 요금">
-<meta name="theme-color" content="#f7f7f3">
+<meta name="theme-color" content="#F8F9FA">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://maeiltool.kr/tools/heating-calc.html">
 <meta property="og:type" content="website">
@@ -19,6 +19,8 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://maeiltool.kr/tools/heating-calc.html">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" sizes="180x180">
@@ -41,19 +43,19 @@
 <style>
 /* 난방비 계산기 전용 */
 .ht .ibox input.txt{text-align:left;font-family:var(--font);font-size:15px;font-weight:600;letter-spacing:0}
-.ht-result .stat.lead{background:linear-gradient(165deg,#fff4ea,#ffffff);border-color:#ffe0c9}
-.ht-result .stat.lead .big{color:#8a3d00}
+.ht-result .stat.lead{background:#FFF7EF;border-color:#FBE3CE}
+.ht-result .stat.lead .big{color:#9A4A00}
 .area-row{display:flex;gap:8px;align-items:stretch}
 .area-row .ibox{flex:1 1 auto}
 .area-row .seg{flex:0 0 auto;align-self:stretch}
 .preset-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
-.preset-row .lbl{font-size:11.5px;font-weight:800;color:var(--mut-2);flex:0 0 100%;margin-bottom:1px}
+.preset-row .lbl{font-size:11.5px;font-weight:600;color:var(--mut-2);flex:0 0 100%;margin-bottom:1px}
 .preset-row .chip{padding:6px 11px;font-size:12px}
 .conv{font-size:11.5px;color:var(--mut);margin-top:5px;line-height:1.55}
 .conv b{color:var(--ink-2);font-family:var(--font-num)}
 details.adv{margin-top:18px;border-top:1px dashed var(--line);padding-top:14px}
 details.adv summary{
-  cursor:pointer;font-size:13px;font-weight:900;color:var(--ink-2);list-style:none;
+  cursor:pointer;font-size:13px;font-weight:700;color:var(--ink-2);list-style:none;
   display:flex;align-items:center;gap:6px;
 }
 details.adv summary::-webkit-details-marker{display:none}
@@ -62,23 +64,23 @@ details.adv[open] summary::after{content:"－"}
 details.adv .adv-body{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:12px}
 details.adv .fld .help{font-size:11px}
 .ded-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:20px 0 6px}
-.ded-head h3{font-size:14px;font-weight:900}
+.ded-head h3{font-size:14px;font-weight:700}
 .ded-head .sum{font-size:12.5px;color:var(--mut);font-weight:700}
 .ded-head .sum b{font-family:var(--font-num);color:var(--ink)}
-table.tbl td.item b{font-weight:900}
+table.tbl td.item b{font-weight:700}
 table.tbl td.item .r{display:block;font-size:11px;font-weight:700;color:var(--mut);margin-top:1px}
-table.tbl td.good{color:#0a5f48;font-weight:800}
-table.tbl td.mid{color:var(--brand-ink);font-weight:800}
+table.tbl td.good{color:#07805B;font-weight:600}
+table.tbl td.mid{color:var(--brand-ink);font-weight:600}
 .bars{margin-top:14px;display:grid;gap:9px}
 .bar{display:grid;grid-template-columns:96px 1fr 92px;gap:9px;align-items:center;font-size:12px;color:var(--ink-2)}
-.bar .n{font-weight:800;white-space:nowrap}
-.bar .v{font-family:var(--font-num);font-weight:800;color:var(--ink);text-align:right;white-space:nowrap}
+.bar .n{font-weight:600;white-space:nowrap}
+.bar .v{font-family:var(--font-num);font-weight:600;color:var(--ink);text-align:right;white-space:nowrap}
 .bar .track{display:block;height:10px;border-radius:999px;background:var(--paper-2);border:1px solid var(--line);overflow:hidden}
-.bar .fill{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#ffb27a,#e2701f);width:0;transition:width .18s}
+.bar .fill{display:block;height:100%;border-radius:999px;background:#F08C4B;width:0;transition:width .18s}
 .ratebox{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 4px}
 .ratebox .r{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 11px}
-.ratebox .r .k{font-size:11px;font-weight:800;color:var(--mut)}
-.ratebox .r .v{font-family:var(--font-num);font-size:14.5px;font-weight:800;color:var(--ink);margin-top:2px}
+.ratebox .r .k{font-size:11px;font-weight:600;color:var(--mut)}
+.ratebox .r .v{font-family:var(--font-num);font-size:14.5px;font-weight:600;color:var(--ink);margin-top:2px}
 @media (max-width:720px){
   .ratebox{grid-template-columns:1fr 1fr}
   details.adv .adv-body{grid-template-columns:1fr}
@@ -99,10 +101,10 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:800}
     <a class="brand" href="../index.html" aria-label="매일툴 홈">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
-          <rect width="28" height="28" rx="8" fill="#141a26"/>
+          <rect width="28" height="28" rx="8" fill="#191F28"/>
           <circle cx="10" cy="10" r="2.3" fill="#ffffff"/>
-          <circle cx="18" cy="10" r="2.3" fill="#7d9bff"/>
-          <circle cx="10" cy="18" r="2.3" fill="#7d9bff"/>
+          <circle cx="18" cy="10" r="2.3" fill="#FFFFFF"/>
+          <circle cx="10" cy="18" r="2.3" fill="#FFFFFF"/>
           <circle cx="18" cy="18" r="2.3" fill="#ffffff"/>
         </svg>
       </span>
@@ -125,7 +127,7 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:800}
         <a href="../index.html?cat=life">생활·계산</a><span class="sep" aria-hidden="true">/</span>
         <span class="here">겨울 난방비 계산기</span>
       </nav>
-      <h1 class="page-title"><span class="ico" aria-hidden="true">🔥</span>겨울 난방비 &amp; 절감템 계산기</h1>
+      <h1 class="page-title">겨울 난방비 &amp; 절감템 계산기</h1>
       <p class="page-lead">전용면적과 난방 방식, 단열 상태만 넣으면 <b>예상 월 난방비</b>가 나옵니다. 이어서 난방텐트·방풍비닐·문풍지·단열 뽁뽁이 4종의 절감액과 <b>투자 회수 기간</b>을 비교해, 올겨울에 무엇부터 사야 할지 바로 판단하세요.</p>
       <div class="page-meta">
         <span class="ok">무료</span>
@@ -225,7 +227,7 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:800}
         </div>
 
         <div class="pill-note" id="htNote">
-          <span class="ic" aria-hidden="true">💡</span>
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.6v.2"/></svg></span>
           <span id="htNoteText">면적을 입력하면 난방비와 절감템 효과를 계산합니다.</span>
         </div>
 
@@ -256,7 +258,6 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:800}
     </section>
 
     <aside class="ad-wrap" aria-label="광고">
-      <span class="ad-kicker">ADVERTISEMENT</span>
       <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
         <span class="ad-tag">AD</span>
         <span class="ad-note">광고 영역</span>
@@ -338,7 +339,6 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:800}
     </div>
 
     <aside class="ad-wrap" aria-label="광고">
-      <span class="ad-kicker">ADVERTISEMENT</span>
       <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
         <span class="ad-tag">AD</span>
         <span class="ad-note">광고 영역</span>
@@ -354,11 +354,11 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:800}
       <a class="brand" href="../index.html" aria-label="매일툴 홈">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
-            <rect width="28" height="28" rx="8" fill="#ffffff"/>
-            <circle cx="10" cy="10" r="2.3" fill="#141a26"/>
-            <circle cx="18" cy="10" r="2.3" fill="#2456d8"/>
-            <circle cx="10" cy="18" r="2.3" fill="#2456d8"/>
-            <circle cx="18" cy="18" r="2.3" fill="#141a26"/>
+            <rect width="28" height="28" rx="9" fill="#3182F6"/>
+            <circle cx="10.5" cy="10.5" r="2.2" fill="#ffffff"/>
+            <circle cx="17.5" cy="10.5" r="2.2" fill="#ffffff"/>
+            <circle cx="10.5" cy="17.5" r="2.2" fill="#ffffff"/>
+            <circle cx="17.5" cy="17.5" r="2.2" fill="#ffffff"/>
           </svg>
         </span>
         <span class="brand-name">매일툴</span>
@@ -617,7 +617,7 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:800}
     var r = render();
     if (!r.valid) { MT.toast('면적을 먼저 입력해 주세요.'); elArea.focus(); return; }
     var lines = [];
-    lines.push('🔥 겨울 난방비 계산 (참고용 추정)');
+    lines.push('겨울 난방비 계산 (참고용 추정)');
     lines.push((Math.round(r.pyeong * 10) / 10) + '평(' + Math.round(r.sqm) + '㎡) · ' + r.type + ' · 단열 ' + r.insul);
     lines.push('▶ 예상 월 난방비 ' + won(r.monthly));
     lines.push('▶ 겨울 ' + r.months + '개월 ' + won(r.season));

@@ -73,7 +73,7 @@
     btn.className = 'hdr-inst';
     btn.id = 'installApp';
     btn.setAttribute('aria-label', '매일툴을 앱으로 설치하기');
-    btn.innerHTML = '<span class="hdr-inst-ico" aria-hidden="true">📲</span><span class="hdr-inst-tx">앱 설치</span>';
+    btn.innerHTML = '<span class="hdr-inst-tx">앱 설치</span>';
     btn.addEventListener('click', onButtonClick);
 
     var cta = nav.querySelector('.hdr-cta');
@@ -83,7 +83,7 @@
   function setInstalledLook() {
     if (!btn) return;
     btn.classList.add('is-installed');
-    btn.innerHTML = '<span class="hdr-inst-ico" aria-hidden="true">✅</span><span class="hdr-inst-tx">설치됨</span>';
+    btn.innerHTML = '<span class="hdr-inst-tx">설치됨</span>';
     btn.setAttribute('aria-label', '매일툴이 이미 설치되어 있습니다');
   }
 
@@ -135,21 +135,21 @@
 
     ov.innerHTML =
       '<div class="pwa-modal" role="dialog" aria-modal="true" aria-labelledby="pwaTitle" aria-describedby="pwaLead">' +
-        '<button type="button" class="pwa-x" data-pwa-close aria-label="안내 닫기">✕</button>' +
+        '<button type="button" class="pwa-x" data-pwa-close aria-label="안내 닫기">×</button>' +
         '<p class="pwa-eyebrow">앱 설치</p>' +
         '<h2 class="pwa-title" id="pwaTitle">매일툴을 홈 화면에 추가하세요</h2>' +
         '<p class="pwa-lead" id="pwaLead">주소창 없이 전체 화면으로 열리고, 한 번 열면 인터넷이 느릴 때도 바로 뜹니다. 설치비도, 회원가입도 없습니다.</p>' +
         '<ul class="pwa-steps">' +
           '<li class="pwa-step" data-device="ios">' +
-            '<span class="pwa-dev">📱 아이폰·아이패드 <b>사파리</b>' + iosBadge + '</span>' +
+            '<span class="pwa-dev">아이폰·아이패드 <b>사파리</b>' + iosBadge + '</span>' +
             '<span class="pwa-how">하단 <b>공유(□↑)</b> → <b>홈 화면에 추가</b> → 오른쪽 위 <b>추가</b></span>' +
           '</li>' +
           '<li class="pwa-step" data-device="android">' +
-            '<span class="pwa-dev">🤖 안드로이드 <b>크롬</b>' + androidBadge + '</span>' +
+            '<span class="pwa-dev">안드로이드 <b>크롬</b>' + androidBadge + '</span>' +
             '<span class="pwa-how">오른쪽 위 <b>⋮</b> → <b>앱 설치</b>(또는 <b>홈 화면에 추가</b>)</span>' +
           '</li>' +
           '<li class="pwa-step" data-device="pc">' +
-            '<span class="pwa-dev">💻 PC <b>크롬·엣지</b></span>' +
+            '<span class="pwa-dev">PC <b>크롬·엣지</b></span>' +
             '<span class="pwa-how">주소창 오른쪽 <b>설치 아이콘</b> 클릭 → <b>설치</b></span>' +
           '</li>' +
         '</ul>' +

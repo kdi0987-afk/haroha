@@ -9,7 +9,7 @@
 <title>AI 요금제 10초 추천기 — ChatGPT·클로드·제미나이 비교 — 매일툴</title>
 <meta name="description" content="질문 4개만 고르면 내 사용 패턴에 맞는 ChatGPT·Claude·Gemini 요금제와 대안 하나를 10초 만에 추천합니다. 3사 요금제를 한눈에 비교하는 표도 함께 확인하세요.">
 <meta name="keywords" content="AI 요금제 비교, ChatGPT 요금제, 클로드 요금제, 제미나이 요금제, AI 구독 추천, 챗지피티 플러스">
-<meta name="theme-color" content="#f7f7f3">
+<meta name="theme-color" content="#F8F9FA">
 <meta name="color-scheme" content="light">
 <link rel="canonical" href="https://maeiltool.kr/tools/ai-plan.html">
 <meta property="og:type" content="website">
@@ -19,6 +19,8 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:url" content="https://maeiltool.kr/tools/ai-plan.html">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" sizes="180x180">
@@ -41,68 +43,68 @@
 <style>
 /* AI 요금제 추천기 */
 .aip{
-  --aip-ink:#141a26;--aip-mut:#6c7587;--aip-line:#e5e5db;--aip-soft:#f6f7f9;
-  --aip-acc:#2456d8;--aip-grn:#0d8f6b;--aip-org:#b06a00;
+  --aip-ink:#191F28;--aip-mut:#6B7684;--aip-line:#EAECEF;--aip-soft:#F2F4F6;
+  --aip-acc:#3182F6;--aip-grn:#0DA678;--aip-org:#B26A00;
   font-family:var(--font);color:var(--aip-ink);line-height:1.62;font-size:16px;
   letter-spacing:-0.01em;word-break:keep-all;
 }
 .aip *{box-sizing:border-box}
-.aip h3.aip-h3{margin:0 0 4px;font-size:17px;color:var(--aip-ink);font-weight:900;letter-spacing:-0.03em}
-.aip .aip-card{background:#fff;border:1.5px solid var(--aip-line);border-radius:18px;padding:22px;box-shadow:0 1px 2px rgba(20,26,38,.03),0 12px 30px -22px rgba(20,26,38,.25)}
-.aip .aip-quizcard{background:linear-gradient(180deg,#fbfcff,#fff)}
+.aip h3.aip-h3{margin:0 0 4px;font-size:17px;color:var(--aip-ink);font-weight:700;letter-spacing:-0.03em}
+.aip .aip-card{background:#fff;border:1px solid var(--aip-line);border-radius:18px;padding:22px;box-shadow:0 1px 2px rgba(20,26,38,.03),0 12px 30px -22px rgba(20,26,38,.25)}
+.aip .aip-quizcard{background:#fff}
 .aip .aip-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-.aip .aip-eyebrow{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--aip-acc);background:#eef2ff;border:1px solid #dbe3ff;border-radius:999px;padding:4px 10px}
-.aip .aip-step{font-size:12.5px;color:var(--aip-mut);font-weight:800;font-family:var(--font-num)}
-.aip .aip-bar{height:6px;background:#eceef3;border-radius:999px;overflow:hidden;margin:0 0 18px}
-.aip .aip-bar i{display:block;height:100%;width:25%;background:linear-gradient(90deg,var(--aip-acc),#6f5bff);border-radius:999px;transition:width .25s ease}
-.aip .aip-q{font-size:19px;line-height:1.45;margin:0 0 15px;font-weight:900;color:var(--aip-ink);letter-spacing:-0.035em}
+.aip .aip-eyebrow{font-size:11px;font-weight:600;letter-spacing:.08em;color:var(--aip-acc);background:#E8F3FF;border:1px solid #D6E4FF;border-radius:999px;padding:4px 10px}
+.aip .aip-step{font-size:12.5px;color:var(--aip-mut);font-weight:600;font-family:var(--font-num)}
+.aip .aip-bar{height:6px;background:#EDF0F3;border-radius:999px;overflow:hidden;margin:0 0 18px}
+.aip .aip-bar i{display:block;height:100%;width:25%;background:var(--aip-acc);border-radius:999px;transition:width .25s ease}
+.aip .aip-q{font-size:19px;line-height:1.45;margin:0 0 15px;font-weight:700;color:var(--aip-ink);letter-spacing:-0.035em}
 .aip button{font-family:inherit}
-.aip .aip-opt{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--aip-line);border-radius:13px;padding:13px 16px;margin:0 0 9px;cursor:pointer;color:var(--aip-ink);transition:border-color .15s,background .15s,transform .15s}
-.aip .aip-opt:hover,.aip .aip-opt:focus{border-color:var(--aip-acc);background:#f7f9ff;transform:translateY(-1px);outline:none}
-.aip .aip-opt b{display:block;font-size:15px;font-weight:800}
+.aip .aip-opt{display:block;width:100%;text-align:left;background:#fff;border:1px solid var(--aip-line);border-radius:13px;padding:13px 16px;margin:0 0 9px;cursor:pointer;color:var(--aip-ink);transition:border-color .15s,background .15s,transform .15s}
+.aip .aip-opt:hover,.aip .aip-opt:focus{border-color:var(--aip-acc);background:#F8FBFF;transform:translateY(-1px);outline:none}
+.aip .aip-opt b{display:block;font-size:15px;font-weight:600}
 .aip .aip-opt span{display:block;font-size:12.5px;color:var(--aip-mut);margin-top:1px}
 .aip .aip-mini{border:0;background:none;color:var(--aip-mut);font-size:12.5px;cursor:pointer;padding:8px 0 0;text-decoration:underline;text-underline-offset:3px}
 .aip .aip-res{margin-top:16px}
-.aip .aip-rescard{background:linear-gradient(135deg,#eef3ff 0%,#e9fbf4 100%);border:1px solid #d6e1fb}
-.aip .aip-rbadge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;color:#fff;background:var(--aip-acc);border-radius:999px;padding:4px 10px}
-.aip .aip-rname{font-size:26px;font-weight:900;margin:11px 0 2px;line-height:1.25;letter-spacing:-0.04em}
+.aip .aip-rescard{background:#F5F9FF;border:1px solid #DCE9FB}
+.aip .aip-rbadge{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;color:#fff;background:var(--aip-acc);border-radius:999px;padding:4px 10px}
+.aip .aip-rname{font-size:26px;font-weight:700;margin:11px 0 2px;line-height:1.25;letter-spacing:-0.04em}
 .aip .aip-rname em{font-style:normal;color:var(--aip-acc)}
-.aip .aip-rprice{font-size:17px;font-weight:900;color:var(--aip-grn);margin:0 0 13px;font-variant-numeric:tabular-nums}
+.aip .aip-rprice{font-size:17px;font-weight:700;color:var(--aip-grn);margin:0 0 13px;font-variant-numeric:tabular-nums}
 .aip .aip-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 15px}
 .aip .aip-chip{font-size:11.5px;font-weight:700;background:#fff;border:1px solid var(--aip-line);border-radius:999px;padding:3px 9px;color:var(--aip-mut)}
 .aip .aip-why{list-style:none;margin:0 0 14px;padding:0}
 .aip .aip-why li{position:relative;padding-left:19px;margin:0 0 8px;font-size:14px;color:var(--aip-ink-2)}
 .aip .aip-why li::before{content:"";position:absolute;left:3px;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--aip-grn)}
-.aip .aip-why li.aip-cau::before{background:#d99a12}
-.aip .aip-alt{background:#fff;border:1px dashed #c3cff0;border-radius:13px;padding:13px 15px;margin:0 0 15px;font-size:13.5px;color:var(--aip-ink-2)}
-.aip .aip-altlbl{display:inline-block;font-size:11px;font-weight:800;color:#5b3fd0;background:#f0ebff;border-radius:999px;padding:2px 8px;margin-bottom:6px}
-.aip .aip-alt b{font-weight:900;color:var(--aip-ink)}
+.aip .aip-why li.aip-cau::before{background:#E0A33A}
+.aip .aip-alt{background:#fff;border:1px dashed #D6E4FF;border-radius:13px;padding:13px 15px;margin:0 0 15px;font-size:13.5px;color:var(--aip-ink-2)}
+.aip .aip-altlbl{display:inline-block;font-size:11px;font-weight:600;color:#6E5BE8;background:#F0EEFF;border-radius:999px;padding:2px 8px;margin-bottom:6px}
+.aip .aip-alt b{font-weight:700;color:var(--aip-ink)}
 .aip .aip-alt span{color:var(--aip-mut)}
 .aip .aip-links{display:flex;flex-wrap:wrap;gap:8px}
-.aip .aip-links a{display:inline-block;font-size:13px;font-weight:800;text-decoration:none;color:#fff;background:var(--aip-ink);border-radius:10px;padding:10px 14px}
+.aip .aip-links a{display:inline-block;font-size:13px;font-weight:600;text-decoration:none;color:#fff;background:var(--aip-ink);border-radius:10px;padding:10px 14px}
 .aip .aip-links a:hover{background:#000;text-decoration:none}
-.aip .aip-links a.aip-ghost{background:#fff;color:var(--aip-ink);border:1.5px solid var(--aip-line)}
-.aip .aip-links a.aip-ghost:hover{background:#f7f9ff;border-color:var(--aip-acc);color:var(--aip-acc)}
+.aip .aip-links a.aip-ghost{background:#fff;color:var(--aip-ink);border:1px solid var(--aip-line)}
+.aip .aip-links a.aip-ghost:hover{background:#F8FBFF;border-color:var(--aip-acc);color:var(--aip-acc)}
 .aip .aip-again{margin-top:14px;border:0;background:none;color:var(--aip-mut);font-size:12.5px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .aip .aip-tablecard{margin-top:18px}
 .aip .aip-sub{font-size:12.5px;color:var(--aip-mut);margin:2px 0 14px}
 .aip .aip-tabs{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 13px}
-.aip .aip-tab{border:1.5px solid var(--aip-line);background:#fff;border-radius:999px;padding:7px 14px;font-size:12.5px;cursor:pointer;color:var(--aip-mut);font-weight:800}
+.aip .aip-tab{border:1px solid var(--aip-line);background:#fff;border-radius:999px;padding:7px 14px;font-size:12.5px;cursor:pointer;color:var(--aip-mut);font-weight:600}
 .aip .aip-tab:hover{border-color:var(--aip-ink);color:var(--aip-ink)}
 .aip .aip-tab.is-on{background:var(--aip-ink);border-color:var(--aip-ink);color:#fff}
 .aip .aip-tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--aip-line);border-radius:12px;background:#fff}
 .aip table.aip-tbl{width:100%;border-collapse:collapse;min-width:660px;font-size:12.5px}
-.aip .aip-tbl th{background:var(--aip-soft);text-align:left;padding:10px 12px;font-weight:800;white-space:nowrap;border-bottom:1px solid var(--aip-line);color:var(--aip-mut);font-size:11.5px;letter-spacing:.02em}
-.aip .aip-tbl td{padding:11px 12px;border-bottom:1px solid #f0f0e8;vertical-align:top;color:var(--aip-ink-2)}
+.aip .aip-tbl th{background:var(--aip-soft);text-align:left;padding:10px 12px;font-weight:600;white-space:nowrap;border-bottom:1px solid var(--aip-line);color:var(--aip-mut);font-size:11.5px;letter-spacing:.02em}
+.aip .aip-tbl td{padding:11px 12px;border-bottom:1px solid #F2F4F6;vertical-align:top;color:var(--aip-ink-2)}
 .aip .aip-tbl tr:last-child td{border-bottom:0}
-.aip .aip-tbl tbody tr:hover td{background:#fbfbf7}
-.aip .aip-tbl td.aip-svc{font-weight:900;white-space:nowrap;color:var(--aip-ink)}
-.aip .aip-tbl td.aip-price{white-space:nowrap;font-weight:800;color:#173a9c;font-variant-numeric:tabular-nums}
-.aip .aip-bd{display:inline-block;font-size:10.5px;font-weight:800;border-radius:999px;padding:2px 8px;white-space:nowrap}
-.aip .aip-bd-free{background:#eef0f4;color:#5b6577}
-.aip .aip-bd-value{background:#e4f8ef;color:#0a7a5b}
-.aip .aip-bd-standard{background:#e8edff;color:#2c48c9}
-.aip .aip-bd-high{background:#fff1e2;color:#a35f00}
+.aip .aip-tbl tbody tr:hover td{background:#FFFFFF}
+.aip .aip-tbl td.aip-svc{font-weight:700;white-space:nowrap;color:var(--aip-ink)}
+.aip .aip-tbl td.aip-price{white-space:nowrap;font-weight:600;color:#1B64DA;font-variant-numeric:tabular-nums}
+.aip .aip-bd{display:inline-block;font-size:10.5px;font-weight:600;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.aip .aip-bd-free{background:#F2F4F6;color:#6B7684}
+.aip .aip-bd-value{background:#E6F8F1;color:#07805B}
+.aip .aip-bd-standard{background:#E8F3FF;color:#1B64DA}
+.aip .aip-bd-high{background:#FFF3E8;color:#B26A00}
 .aip .aip-note{font-size:12px;color:var(--aip-mut);background:var(--aip-soft);border-radius:11px;padding:12px 14px;margin-top:12px;line-height:1.65}
 .aip .aip-note strong{color:var(--aip-ink)}
 @media (max-width:560px){
@@ -121,10 +123,10 @@
     <a class="brand" href="../index.html" aria-label="매일툴 홈">
       <span class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
-          <rect width="28" height="28" rx="8" fill="#141a26"/>
+          <rect width="28" height="28" rx="8" fill="#191F28"/>
           <circle cx="10" cy="10" r="2.3" fill="#ffffff"/>
-          <circle cx="18" cy="10" r="2.3" fill="#7d9bff"/>
-          <circle cx="10" cy="18" r="2.3" fill="#7d9bff"/>
+          <circle cx="18" cy="10" r="2.3" fill="#FFFFFF"/>
+          <circle cx="10" cy="18" r="2.3" fill="#FFFFFF"/>
           <circle cx="18" cy="18" r="2.3" fill="#ffffff"/>
         </svg>
       </span>
@@ -147,7 +149,7 @@
         <a href="../index.html?cat=ai">AI·업무</a><span class="sep" aria-hidden="true">/</span>
         <span class="here">AI 요금제 추천기</span>
       </nav>
-      <h1 class="page-title"><span class="ico" aria-hidden="true">🤖</span>AI 요금제 10초 추천기</h1>
+      <h1 class="page-title">AI 요금제 10초 추천기</h1>
       <p class="page-lead">ChatGPT, 클로드, 제미나이. 다 좋다고 하는데 내게 맞는 건 뭘까요? 질문 <b>4개</b>만 고르면 <b>10초</b> 만에 딱 맞는 요금제와 대안 하나를 찾아 드립니다. 가입은 필요 없고, 답은 어디에도 저장되지 않습니다.</p>
       <div class="page-meta">
         <span class="ok">무료</span>
@@ -197,7 +199,6 @@
     </div>
 
     <aside class="ad-wrap" aria-label="광고">
-      <span class="ad-kicker">ADVERTISEMENT</span>
       <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
         <span class="ad-tag">AD</span>
         <span class="ad-note">광고 영역</span>
@@ -254,7 +255,6 @@
     </div>
 
     <aside class="ad-wrap" aria-label="광고">
-      <span class="ad-kicker">ADVERTISEMENT</span>
       <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
         <span class="ad-tag">AD</span>
         <span class="ad-note">광고 영역</span>
@@ -270,11 +270,11 @@
       <a class="brand" href="../index.html" aria-label="매일툴 홈">
         <span class="brand-mark" aria-hidden="true">
           <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
-            <rect width="28" height="28" rx="8" fill="#ffffff"/>
-            <circle cx="10" cy="10" r="2.3" fill="#141a26"/>
-            <circle cx="18" cy="10" r="2.3" fill="#2456d8"/>
-            <circle cx="10" cy="18" r="2.3" fill="#2456d8"/>
-            <circle cx="18" cy="18" r="2.3" fill="#141a26"/>
+            <rect width="28" height="28" rx="9" fill="#3182F6"/>
+            <circle cx="10.5" cy="10.5" r="2.2" fill="#ffffff"/>
+            <circle cx="17.5" cy="10.5" r="2.2" fill="#ffffff"/>
+            <circle cx="10.5" cy="17.5" r="2.2" fill="#ffffff"/>
+            <circle cx="17.5" cy="17.5" r="2.2" fill="#ffffff"/>
           </svg>
         </span>
         <span class="brand-name">매일툴</span>
@@ -468,7 +468,7 @@
     elStep.textContent = '완료';
     elBar.style.width = '100%';
     elQ.textContent = '추천 결과가 나왔어요';
-    elOpts.innerHTML = '<p style="font-size:13.5px;color:#6c7587;margin:0 0 4px">아래 카드에서 1순위와 대안을 확인하세요. 답을 바꾸려면 <b>처음부터</b>를 누르면 됩니다.</p>';
+    elOpts.innerHTML = '<p style="font-size:13.5px;color:#6B7684;margin:0 0 4px">아래 카드에서 1순위와 대안을 확인하세요. 답을 바꾸려면 <b>처음부터</b>를 누르면 됩니다.</p>';
 
     var why = '';
     why += '<li>' + USE_REASON[answers.use] + '</li>';
