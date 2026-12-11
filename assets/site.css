@@ -171,7 +171,7 @@ button{font:inherit;color:inherit}
 .searchbar .sbtn:active{transform:translateY(1px)}
 .searchbar:focus-within form{border-color:var(--brand);box-shadow:0 0 0 4px rgba(58,168,138,.12),0 14px 30px -22px rgba(31,42,42,.4)}
 .quick{margin-top:16px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
-.quick .lbl{font-family:var(--hand);font-size:19px;line-height:1.45;color:var(--mint-d);margin-right:2px}
+.quick .lbl{font-size:12.5px;font-weight:700;color:var(--mut-2);letter-spacing:-0.01em;margin-right:4px}
 .quick button{
   background:#fff;border:1px solid var(--line);border-radius:999px;
   padding:8px 14px;font-size:13.5px;font-weight:600;color:var(--ink-2);cursor:pointer;
