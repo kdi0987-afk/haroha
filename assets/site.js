@@ -1,11 +1,11 @@
-/* 매일툴즈 — 포털 검색 · 카테고리 필터 · 즐겨찾기 (의존성 없음) */
+/* 하루툴 — 포털 검색 · 카테고리 필터 · 즐겨찾기 (의존성 없음) */
 (function () {
   'use strict';
 
   var grid = document.getElementById('toolGrid');
   if (!grid) return;
 
-  var FAV_KEY = 'maeiltool:favs';
+  var FAV_KEY = 'harutool:favs';
   var input = document.getElementById('q');
   var form = document.getElementById('searchForm');
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab[data-cat]'));

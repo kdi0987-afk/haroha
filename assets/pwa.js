@@ -1,4 +1,4 @@
-/* 매일툴즈 — PWA(앱 설치) 스크립트
+/* 하루툴 — PWA(앱 설치) 스크립트
    - 서비스 워커 등록
    - 헤더의 '앱 설치' 버튼 주입 + beforeinstallprompt 처리
    - 설치 프롬프트가 없는 브라우저(아이폰 사파리·인앱 브라우저 등)는 안내 모달 표시
@@ -24,14 +24,14 @@
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
     window.addEventListener('load', function () {
       navigator.serviceWorker.register(root + 'sw.js', { scope: root }).catch(function (err) {
-        if (window.console && console.warn) console.warn('[매일툴즈] 서비스 워커 등록 실패:', err);
+        if (window.console && console.warn) console.warn('[하루툴] 서비스 워커 등록 실패:', err);
       });
     });
   }
 
   /* ---------- 상태 ---------- */
   var deferredPrompt = null;
-  var INSTALLED_KEY = 'maeiltool:installed';
+  var INSTALLED_KEY = 'harutool:installed';
   var btn = null;
   var modal = null;
   var lastFocus = null;
@@ -72,7 +72,7 @@
     btn.type = 'button';
     btn.className = 'hdr-inst';
     btn.id = 'installApp';
-    btn.setAttribute('aria-label', '매일툴즈를 앱으로 설치하기');
+    btn.setAttribute('aria-label', '하루툴을 앱으로 설치하기');
     btn.innerHTML = '<span class="hdr-inst-tx">앱 설치</span>';
     btn.addEventListener('click', onButtonClick);
 
@@ -84,7 +84,7 @@
     if (!btn) return;
     btn.classList.add('is-installed');
     btn.innerHTML = '<span class="hdr-inst-tx">설치됨</span>';
-    btn.setAttribute('aria-label', '매일툴즈가 이미 설치되어 있습니다');
+    btn.setAttribute('aria-label', '하루툴이 이미 설치되어 있습니다');
   }
 
   function syncVisibility() {
@@ -107,7 +107,7 @@
           if (res && res.outcome === 'accepted') {
             rememberInstalled();
             setInstalledLook();
-            toast('매일툴즈가 홈 화면에 추가되었습니다. 앱처럼 열 수 있어요.');
+            toast('하루툴이 홈 화면에 추가되었습니다. 앱처럼 열 수 있어요.');
           }
         }).catch(function () {});
       }
@@ -137,7 +137,7 @@
       '<div class="pwa-modal" role="dialog" aria-modal="true" aria-labelledby="pwaTitle" aria-describedby="pwaLead">' +
         '<button type="button" class="pwa-x" data-pwa-close aria-label="안내 닫기">×</button>' +
         '<p class="pwa-eyebrow">앱 설치</p>' +
-        '<h2 class="pwa-title" id="pwaTitle">매일툴즈를 홈 화면에 추가하세요</h2>' +
+        '<h2 class="pwa-title" id="pwaTitle">하루툴을 홈 화면에 추가하세요</h2>' +
         '<p class="pwa-lead" id="pwaLead">주소창 없이 전체 화면으로 열리고, 한 번 열면 인터넷이 느릴 때도 바로 뜹니다. 설치비도, 회원가입도 없습니다.</p>' +
         '<ul class="pwa-steps">' +
           '<li class="pwa-step" data-device="ios">' +
@@ -153,7 +153,7 @@
             '<span class="pwa-how">주소창 오른쪽 <b>설치 아이콘</b> 클릭 → <b>설치</b></span>' +
           '</li>' +
         '</ul>' +
-        '<p class="pwa-note">카카오톡·인스타그램처럼 앱 안에서 열린 화면이라면, 오른쪽 위 메뉴에서 <b>다른 브라우저로 열기</b>를 먼저 눌러 주세요.<br>아이콘을 지웠는데 설치 창이 안 뜨면 폰 <b>설정 → 앱 → 매일툴즈 → 제거</b> 후 새로고침해 주세요.</p>' +
+        '<p class="pwa-note">카카오톡·인스타그램처럼 앱 안에서 열린 화면이라면, 오른쪽 위 메뉴에서 <b>다른 브라우저로 열기</b>를 먼저 눌러 주세요.<br>아이콘을 지웠는데 설치 창이 안 뜨면 폰 <b>설정 → 앱 → 하루툴 → 제거</b> 후 새로고침해 주세요.</p>' +
         '<div class="pwa-foot"><button type="button" class="pwa-ok" data-pwa-close>확인했습니다</button></div>' +
       '</div>';
 
@@ -211,7 +211,7 @@
     if (btn) {
       btn.classList.remove('is-installed');
       btn.innerHTML = '<span class="hdr-inst-tx">앱 설치</span>';
-      btn.setAttribute('aria-label', '매일툴즈를 앱으로 설치하기');
+      btn.setAttribute('aria-label', '하루툴을 앱으로 설치하기');
       btn.classList.add('is-ready');
     }
   });
@@ -220,7 +220,7 @@
     deferredPrompt = null;
     rememberInstalled();
     setInstalledLook();
-    toast('매일툴즈가 홈 화면에 추가되었습니다. 앱처럼 열 수 있어요.');
+    toast('하루툴이 홈 화면에 추가되었습니다. 앱처럼 열 수 있어요.');
   });
 
   if (window.matchMedia) {
