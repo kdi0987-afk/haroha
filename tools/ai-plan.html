@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 요금제 10초 추천기 — ChatGPT·클로드·제미나이 비교 — 매일툴</title>
+<meta name="description" content="질문 4개만 고르면 내 사용 패턴에 맞는 ChatGPT·Claude·Gemini 요금제와 대안 하나를 10초 만에 추천합니다. 3사 요금제를 한눈에 비교하는 표도 함께 확인하세요.">
+<meta name="keywords" content="AI 요금제 비교, ChatGPT 요금제, 클로드 요금제, 제미나이 요금제, AI 구독 추천, 챗지피티 플러스">
+<meta name="theme-color" content="#f7f7f3">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="매일툴">
+<meta property="og:title" content="AI 요금제 10초 추천기 — 매일툴">
+<meta property="og:description" content="질문 4개로 내게 맞는 ChatGPT·클로드·제미나이 요금제를 찾아 드립니다.">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "AI 요금제 10초 추천기",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko-KR",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<style>
+/* AI 요금제 추천기 */
+.aip{
+  --aip-ink:#141a26;--aip-mut:#6c7587;--aip-line:#e5e5db;--aip-soft:#f6f7f9;
+  --aip-acc:#2456d8;--aip-grn:#0d8f6b;--aip-org:#b06a00;
+  font-family:var(--font);color:var(--aip-ink);line-height:1.62;font-size:16px;
+  letter-spacing:-0.01em;word-break:keep-all;
+}
+.aip *{box-sizing:border-box}
+.aip h3.aip-h3{margin:0 0 4px;font-size:17px;color:var(--aip-ink);font-weight:900;letter-spacing:-0.03em}
+.aip .aip-card{background:#fff;border:1.5px solid var(--aip-line);border-radius:18px;padding:22px;box-shadow:0 1px 2px rgba(20,26,38,.03),0 12px 30px -22px rgba(20,26,38,.25)}
+.aip .aip-quizcard{background:linear-gradient(180deg,#fbfcff,#fff)}
+.aip .aip-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.aip .aip-eyebrow{font-size:11px;font-weight:800;letter-spacing:.08em;color:var(--aip-acc);background:#eef2ff;border:1px solid #dbe3ff;border-radius:999px;padding:4px 10px}
+.aip .aip-step{font-size:12.5px;color:var(--aip-mut);font-weight:800;font-family:var(--font-num)}
+.aip .aip-bar{height:6px;background:#eceef3;border-radius:999px;overflow:hidden;margin:0 0 18px}
+.aip .aip-bar i{display:block;height:100%;width:25%;background:linear-gradient(90deg,var(--aip-acc),#6f5bff);border-radius:999px;transition:width .25s ease}
+.aip .aip-q{font-size:19px;line-height:1.45;margin:0 0 15px;font-weight:900;color:var(--aip-ink);letter-spacing:-0.035em}
+.aip button{font-family:inherit}
+.aip .aip-opt{display:block;width:100%;text-align:left;background:#fff;border:1.5px solid var(--aip-line);border-radius:13px;padding:13px 16px;margin:0 0 9px;cursor:pointer;color:var(--aip-ink);transition:border-color .15s,background .15s,transform .15s}
+.aip .aip-opt:hover,.aip .aip-opt:focus{border-color:var(--aip-acc);background:#f7f9ff;transform:translateY(-1px);outline:none}
+.aip .aip-opt b{display:block;font-size:15px;font-weight:800}
+.aip .aip-opt span{display:block;font-size:12.5px;color:var(--aip-mut);margin-top:1px}
+.aip .aip-mini{border:0;background:none;color:var(--aip-mut);font-size:12.5px;cursor:pointer;padding:8px 0 0;text-decoration:underline;text-underline-offset:3px}
+.aip .aip-res{margin-top:16px}
+.aip .aip-rescard{background:linear-gradient(135deg,#eef3ff 0%,#e9fbf4 100%);border:1px solid #d6e1fb}
+.aip .aip-rbadge{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.06em;color:#fff;background:var(--aip-acc);border-radius:999px;padding:4px 10px}
+.aip .aip-rname{font-size:26px;font-weight:900;margin:11px 0 2px;line-height:1.25;letter-spacing:-0.04em}
+.aip .aip-rname em{font-style:normal;color:var(--aip-acc)}
+.aip .aip-rprice{font-size:17px;font-weight:900;color:var(--aip-grn);margin:0 0 13px;font-variant-numeric:tabular-nums}
+.aip .aip-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 15px}
+.aip .aip-chip{font-size:11.5px;font-weight:700;background:#fff;border:1px solid var(--aip-line);border-radius:999px;padding:3px 9px;color:var(--aip-mut)}
+.aip .aip-why{list-style:none;margin:0 0 14px;padding:0}
+.aip .aip-why li{position:relative;padding-left:19px;margin:0 0 8px;font-size:14px;color:var(--aip-ink-2)}
+.aip .aip-why li::before{content:"";position:absolute;left:3px;top:.6em;width:7px;height:7px;border-radius:50%;background:var(--aip-grn)}
+.aip .aip-why li.aip-cau::before{background:#d99a12}
+.aip .aip-alt{background:#fff;border:1px dashed #c3cff0;border-radius:13px;padding:13px 15px;margin:0 0 15px;font-size:13.5px;color:var(--aip-ink-2)}
+.aip .aip-altlbl{display:inline-block;font-size:11px;font-weight:800;color:#5b3fd0;background:#f0ebff;border-radius:999px;padding:2px 8px;margin-bottom:6px}
+.aip .aip-alt b{font-weight:900;color:var(--aip-ink)}
+.aip .aip-alt span{color:var(--aip-mut)}
+.aip .aip-links{display:flex;flex-wrap:wrap;gap:8px}
+.aip .aip-links a{display:inline-block;font-size:13px;font-weight:800;text-decoration:none;color:#fff;background:var(--aip-ink);border-radius:10px;padding:10px 14px}
+.aip .aip-links a:hover{background:#000;text-decoration:none}
+.aip .aip-links a.aip-ghost{background:#fff;color:var(--aip-ink);border:1.5px solid var(--aip-line)}
+.aip .aip-links a.aip-ghost:hover{background:#f7f9ff;border-color:var(--aip-acc);color:var(--aip-acc)}
+.aip .aip-again{margin-top:14px;border:0;background:none;color:var(--aip-mut);font-size:12.5px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.aip .aip-tablecard{margin-top:18px}
+.aip .aip-sub{font-size:12.5px;color:var(--aip-mut);margin:2px 0 14px}
+.aip .aip-tabs{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 13px}
+.aip .aip-tab{border:1.5px solid var(--aip-line);background:#fff;border-radius:999px;padding:7px 14px;font-size:12.5px;cursor:pointer;color:var(--aip-mut);font-weight:800}
+.aip .aip-tab:hover{border-color:var(--aip-ink);color:var(--aip-ink)}
+.aip .aip-tab.is-on{background:var(--aip-ink);border-color:var(--aip-ink);color:#fff}
+.aip .aip-tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--aip-line);border-radius:12px;background:#fff}
+.aip table.aip-tbl{width:100%;border-collapse:collapse;min-width:660px;font-size:12.5px}
+.aip .aip-tbl th{background:var(--aip-soft);text-align:left;padding:10px 12px;font-weight:800;white-space:nowrap;border-bottom:1px solid var(--aip-line);color:var(--aip-mut);font-size:11.5px;letter-spacing:.02em}
+.aip .aip-tbl td{padding:11px 12px;border-bottom:1px solid #f0f0e8;vertical-align:top;color:var(--aip-ink-2)}
+.aip .aip-tbl tr:last-child td{border-bottom:0}
+.aip .aip-tbl tbody tr:hover td{background:#fbfbf7}
+.aip .aip-tbl td.aip-svc{font-weight:900;white-space:nowrap;color:var(--aip-ink)}
+.aip .aip-tbl td.aip-price{white-space:nowrap;font-weight:800;color:#173a9c;font-variant-numeric:tabular-nums}
+.aip .aip-bd{display:inline-block;font-size:10.5px;font-weight:800;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.aip .aip-bd-free{background:#eef0f4;color:#5b6577}
+.aip .aip-bd-value{background:#e4f8ef;color:#0a7a5b}
+.aip .aip-bd-standard{background:#e8edff;color:#2c48c9}
+.aip .aip-bd-high{background:#fff1e2;color:#a35f00}
+.aip .aip-note{font-size:12px;color:var(--aip-mut);background:var(--aip-soft);border-radius:11px;padding:12px 14px;margin-top:12px;line-height:1.65}
+.aip .aip-note strong{color:var(--aip-ink)}
+@media (max-width:560px){
+  .aip .aip-card{padding:17px 15px;border-radius:15px}
+  .aip .aip-q{font-size:17px}
+  .aip .aip-rname{font-size:22px}
+  .aip .aip-links a{flex:1 1 auto;text-align:center}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="../index.html" aria-label="매일툴 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+          <rect width="28" height="28" rx="8" fill="#141a26"/>
+          <circle cx="10" cy="10" r="2.3" fill="#ffffff"/>
+          <circle cx="18" cy="10" r="2.3" fill="#7d9bff"/>
+          <circle cx="10" cy="18" r="2.3" fill="#7d9bff"/>
+          <circle cx="18" cy="18" r="2.3" fill="#ffffff"/>
+        </svg>
+      </span>
+      <span class="brand-name">매일툴</span>
+      <span class="brand-sub">무료 생활 계산기</span>
+    </a>
+    <nav class="hdr-nav" aria-label="주요 메뉴">
+      <a href="../index.html#tools">툴 모아보기</a>
+      <a href="../about.html">소개</a>
+      <a class="hdr-cta" href="../index.html#tools">무료로 쓰기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap narrow">
+    <div class="page-head">
+      <nav class="crumb" aria-label="위치">
+        <a href="../index.html">홈</a><span class="sep" aria-hidden="true">/</span>
+        <a href="../index.html?cat=ai">AI·업무</a><span class="sep" aria-hidden="true">/</span>
+        <span class="here">AI 요금제 추천기</span>
+      </nav>
+      <h1 class="page-title"><span class="ico" aria-hidden="true">🤖</span>AI 요금제 10초 추천기</h1>
+      <p class="page-lead">ChatGPT, 클로드, 제미나이. 다 좋다고 하는데 내게 맞는 건 뭘까요? 질문 <b>4개</b>만 고르면 <b>10초</b> 만에 딱 맞는 요금제와 대안 하나를 찾아 드립니다. 가입은 필요 없고, 답은 어디에도 저장되지 않습니다.</p>
+      <div class="page-meta">
+        <span class="ok">무료</span>
+        <span>가입 없음</span>
+        <span>답변 저장 안 함</span>
+        <span>2026-12-10 요금 기준</span>
+      </div>
+    </div>
+
+    <div class="aip" id="aip">
+      <div class="aip-card aip-quizcard">
+        <div class="aip-top">
+          <span class="aip-eyebrow">10초 추천</span>
+          <span class="aip-step" id="aip-step">1 / 4</span>
+        </div>
+        <div class="aip-bar"><i id="aip-bar"></i></div>
+        <h2 class="aip-q" id="aip-q">질문을 불러오는 중…</h2>
+        <div id="aip-opts"></div>
+        <button class="aip-mini" id="aip-reset" type="button">처음부터</button>
+      </div>
+
+      <div id="aip-result"></div>
+
+      <div class="aip-card aip-tablecard">
+        <h3 class="aip-h3">3사 요금제 한눈에 비교</h3>
+        <p class="aip-sub">성격별로 골라 보세요. 요금은 2026년 12월 10일 공식 페이지 기준입니다.</p>
+        <div class="aip-tabs" id="aip-tabs" role="group" aria-label="요금제 성격 필터">
+          <button class="aip-tab is-on" type="button" data-tier="all" aria-pressed="true">전체</button>
+          <button class="aip-tab" type="button" data-tier="free" aria-pressed="false">무료</button>
+          <button class="aip-tab" type="button" data-tier="value" aria-pressed="false">가성비</button>
+          <button class="aip-tab" type="button" data-tier="standard" aria-pressed="false">표준</button>
+          <button class="aip-tab" type="button" data-tier="high" aria-pressed="false">고급</button>
+        </div>
+        <div class="aip-tw">
+          <table class="aip-tbl">
+            <thead>
+              <tr><th>서비스</th><th>요금제</th><th>월 요금</th><th>성격</th><th>이럴 때 좋아요</th></tr>
+            </thead>
+            <tbody id="aip-rows"></tbody>
+          </table>
+        </div>
+        <div class="aip-note">
+          <strong>가격 읽는 법</strong><br>
+          ChatGPT·Gemini는 국내 결제 화면에 뜨는 <strong>원화 표시가</strong>, Claude는 <strong>달러 표시가</strong>예요(공식 페이지에 부가세 10% 포함 안내). 세금이 더 붙거나 환율에 따라 원화 청구액이 달라질 수 있으니, 가입 전 각 사 공식 결제 페이지에서 최종 금액을 확인하세요.
+        </div>
+      </div>
+    </div>
+
+    <aside class="ad-wrap" aria-label="광고">
+      <span class="ad-kicker">ADVERTISEMENT</span>
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+
+    <div class="prose">
+      <h2><span class="n">TIP</span>요즘 AI 요금제, 이렇게 고르면 실패가 적어요</h2>
+      <ul class="bul">
+        <li><b>처음이라면 무료로 2주.</b> 매일 손이 가기 시작하면 그때 월 2~3만 원대로 올리면 됩니다. 대부분 무료로도 충분히 맛을 봅니다.</li>
+        <li><b>Gmail·Docs·유튜브를 늘 켜 두는 편이라면</b> 제미나이 쪽이 편해요. 구글 AI 플러스는 월 7,500원에 400GB 저장공간까지 붙어 가성비가 좋습니다.</li>
+        <li><b>코드·긴 계약서·논문을 다룬다면</b> 클로드가 결이 맞아요. 긴 문서를 통째로 넣고 다루는 데 강하고, 프로 요금제에 Claude Code까지 들어옵니다.</li>
+        <li><b>한 곳에 정착하지 않아도 됩니다.</b> 무료 요금제를 두세 개 동시에 써 보고, 가장 자주 여는 서비스에만 결제하는 방식이 가장 안전합니다.</li>
+      </ul>
+
+      <h2><span class="n">FAQ</span>자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary>추천 결과는 어떤 기준으로 정해지나요?</summary>
+          <div class="a">주로 쓰는 용도, 예산, 익숙한 앱 생태계, 사용 빈도 네 가지 답을 점수로 환산해 가장 잘 맞는 요금제를 고릅니다. 점수가 비슷하면 <b>더 저렴한 요금제</b>를 먼저 보여 드리고, 다른 생태계에서 가장 잘 맞는 요금제를 <b>대안</b>으로 함께 제시합니다.</div>
+        </details>
+        <details>
+          <summary>무료 요금제만 써도 괜찮을까요?</summary>
+          <div class="a">일상적인 질문·요약·글쓰기라면 무료로도 충분한 경우가 많습니다. 다만 무료 요금제는 <b>메시지·이미지 생성·고급 모델 사용량에 한도</b>가 있어, 하루에 여러 번 몰아 쓰면 금방 막힙니다. 한도에 자주 부딪힌다면 그때 유료로 올리는 편이 합리적입니다.</div>
+        </details>
+        <details>
+          <summary>ChatGPT Plus와 Gemini Pro, 뭐가 다른가요?</summary>
+          <div class="a">둘 다 월 29,000원대의 표준 요금제이고, <b>ChatGPT는 범용 대화·맞춤 GPT·이미지·딥리서치</b>, <b>Gemini는 Gmail·Docs·드라이브 안에서의 연동과 저장공간</b>이 강점입니다. 코딩·긴 문서 작업 비중이 높다면 Claude Pro도 함께 비교해 보세요.</div>
+        </details>
+        <details>
+          <summary>표에 나온 가격이 결제 화면과 달라요.</summary>
+          <div class="a">요금제와 가격은 예고 없이 바뀔 수 있고, 달러 결제 상품은 환율과 카드사 수수료에 따라 원화 청구액이 달라집니다. 이 도구는 <b>2026년 12월 10일 공식 페이지에 표시된 금액</b>을 기준으로 하니, 가입 전 각 사 공식 결제 페이지에서 최종 금액을 확인하세요.</div>
+        </details>
+        <details>
+          <summary>답변이나 추천 결과가 저장되나요?</summary>
+          <div class="a">아니요. 선택한 답은 지금 보고 있는 브라우저 안에서만 쓰이고 서버로 보내지 않습니다. 페이지를 새로 고치면 처음부터 다시 시작합니다.</div>
+        </details>
+      </div>
+
+      <div class="disc">
+        <b>※ 안내</b><br>
+        확인일 2026년 12월 10일 · ChatGPT(chatgpt.com/pricing) · Claude(claude.ai/pricing) · Gemini(gemini.google/subscriptions, Google One 요금 안내) 공식 페이지에서 직접 확인한 금액입니다. 요금제와 가격은 예고 없이 바뀔 수 있고, 가입 전 공식 결제 페이지에서 최종 금액을 확인하는 것을 권장합니다. 이 추천은 시작점을 잡기 위한 참고용이며, 실제 선택은 본인의 사용 패턴에 따라 달라질 수 있습니다.
+      </div>
+      <p class="updated">최종 확인 2026-12-11 · 매일툴</p>
+    </div>
+
+    <div class="nextup">
+      <div>
+        <h3>AI 구독료도 연말정산엔 해당 없죠</h3>
+        <p>대신 카드 소득공제는 챙길 수 있습니다. 총급여 25% 문턱부터 확인하세요.</p>
+      </div>
+      <a href="yearend-card.html">연말정산 계산기 →</a>
+    </div>
+
+    <aside class="ad-wrap" aria-label="광고">
+      <span class="ad-kicker">ADVERTISEMENT</span>
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-brand">
+      <a class="brand" href="../index.html" aria-label="매일툴 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+            <rect width="28" height="28" rx="8" fill="#ffffff"/>
+            <circle cx="10" cy="10" r="2.3" fill="#141a26"/>
+            <circle cx="18" cy="10" r="2.3" fill="#2456d8"/>
+            <circle cx="10" cy="18" r="2.3" fill="#2456d8"/>
+            <circle cx="18" cy="18" r="2.3" fill="#141a26"/>
+          </svg>
+        </span>
+        <span class="brand-name">매일툴</span>
+        <span class="brand-sub">무료 생활 계산기</span>
+      </a>
+      <p class="ftr-about">매일 쓰는 계산기와 변환기를 한곳에 모았습니다. 설치 없이 브라우저에서 바로 쓰고, 입력한 값은 어디에도 남지 않습니다. 광고 수익으로 운영됩니다.</p>
+    </div>
+    <nav aria-label="툴 목록">
+      <h4>Tools</h4>
+      <ul>
+        <li><a href="yearend-card.html">연말정산 카드 소득공제</a></li>
+        <li><a href="split-bill.html">모임·회식 N빵 정산기</a></li>
+        <li><a href="pyeong-calc.html">평수·단위 변환기</a></li>
+        <li><a href="ai-plan.html">AI 요금제 추천기</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="안내">
+      <h4>Info</h4>
+      <ul>
+        <li><a href="../about.html">서비스 소개</a></li>
+        <li><a href="../privacy.html">개인정보처리방침</a></li>
+        <li><a href="../about.html#contact">문의·제안</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="ftr-base">
+    <span>© 2026 매일툴. 모든 계산 결과는 참고용입니다.</span>
+    <span>입력값은 서버로 전송되지 않습니다.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var PLANS = [
+    {id:'gpt-free', svc:'ChatGPT', name:'무료(Free)', price:'₩0', krw:0, tier:'free', eco:'openai',
+     strong:{daily:3, coding:1, google:1, heavy:0},
+     sweet:'가입 없이 바로 쓰는 기본기', feat:'GPT-6로 일상 대화·검색, 이미지 생성은 제한적으로',
+     limit:'메시지·이미지·딥리서치 한도가 금방 차요', url:'https://chatgpt.com/pricing'},
+    {id:'gpt-go', svc:'ChatGPT', name:'Go', price:'월 ₩13,000', krw:13000, tier:'value', eco:'openai',
+     strong:{daily:4, coding:2, google:1, heavy:1},
+     sweet:'가볍게 매일 쓰는 가성비', feat:'무료보다 넉넉한 메시지·업로드·이미지·음성',
+     limit:'고급 추론 모델은 빠져 있고 광고가 붙을 수 있어요', url:'https://chatgpt.com/pricing'},
+    {id:'gpt-plus', svc:'ChatGPT', name:'Plus', price:'월 ₩29,000', krw:29000, tier:'standard', eco:'openai',
+     strong:{daily:5, coding:4, google:2, heavy:3},
+     sweet:'범용 표준, 대부분 여기서 만족', feat:'고급 추론 모델·맞춤 GPT·프로젝트·이미지 생성·딥리서치',
+     limit:'하루 종일 쓰면 5시간 한도가 체감돼요', url:'https://chatgpt.com/pricing'},
+    {id:'gpt-pro', svc:'ChatGPT', name:'Pro', price:'월 ₩159,000부터', krw:159000, tier:'high', eco:'openai',
+     strong:{daily:4, coding:5, google:3, heavy:5},
+     sweet:'한도 걱정 없이 몰아 쓰기', feat:'최상위 추론(GPT-6 Astra)·세션 확장, Pro 200(₩299,000)·Pro 500(₩790,000) 단계도 있어요',
+     limit:'월 15만 원대부터라 개인에겐 부담', url:'https://chatgpt.com/pricing'},
+    {id:'cla-free', svc:'Claude', name:'무료(Free)', price:'$0', krw:100, tier:'free', eco:'claude',
+     strong:{daily:2, coding:2, google:1, heavy:0},
+     sweet:'긴 글 요약 맛보기', feat:'웹 검색·아티팩트·파일 생성까지 무료로',
+     limit:'5시간·주간 사용 한도가 빡빡해요', url:'https://claude.ai/pricing'},
+    {id:'cla-pro', svc:'Claude', name:'Pro', price:'$22 (연 결제 시 월 $19)', krw:32000, tier:'standard', eco:'claude',
+     strong:{daily:3, coding:5, google:2, heavy:2},
+     sweet:'코딩·장문 문서의 정석', feat:'Claude Code·프로젝트·구글 워크스페이스 연동 포함',
+     limit:'달러 결제라 환율에 따라 원화 청구액이 달라져요', url:'https://claude.ai/pricing'},
+    {id:'cla-max', svc:'Claude', name:'Max', price:'$110', krw:160000, tier:'high', eco:'claude',
+     strong:{daily:3, coding:5, google:2, heavy:5},
+     sweet:'개발자 헤비 유저', feat:'Pro의 5배 사용량 + 월 $100 API 크레딧',
+     limit:'월 15만 원대, 가벼운 용도엔 과해요', url:'https://claude.ai/pricing'},
+    {id:'cla-ultra', svc:'Claude', name:'Ultra', price:'$220', krw:320000, tier:'high', eco:'claude',
+     strong:{daily:3, coding:5, google:2, heavy:5},
+     sweet:'주간 한도 10배, 팀급 사용량', feat:'Pro 주간 사용량의 10배 + 월 $200 API 크레딧',
+     limit:'월 30만 원대, 개인에겐 사치', url:'https://claude.ai/pricing'},
+    {id:'gem-free', svc:'Gemini', name:'무료', price:'₩0', krw:50, tier:'free', eco:'google',
+     strong:{daily:3, coding:1, google:3, heavy:0},
+     sweet:'구글 계정만 있으면 끝', feat:'Gemini 앱·이미지 생성·딥리서치, 15GB 저장공간',
+     limit:'최신 모델 접근과 사용량이 제한적', url:'https://gemini.google/subscriptions'},
+    {id:'gem-plus', svc:'Gemini', name:'Google AI Plus', price:'월 ₩7,500', krw:7500, tier:'value', eco:'google',
+     strong:{daily:4, coding:2, google:4, heavy:1},
+     sweet:'가성비 1등, 저장공간까지', feat:'무료의 2배 사용량 + 400GB 저장공간',
+     limit:'모델 접근은 Pro보다 한 단계 아래', url:'https://one.google.com/about/google-ai-plans'},
+    {id:'gem-pro', svc:'Gemini', name:'Google AI Pro', price:'월 ₩29,000', krw:29000, tier:'standard', eco:'google',
+     strong:{daily:5, coding:3, google:5, heavy:3},
+     sweet:'구글 앱과 한 몸으로', feat:'Gmail·Docs·드라이브 안의 Gemini, 무료의 4배 사용량, 5TB',
+     limit:'코딩은 다른 두 곳보다 아쉬워요', url:'https://one.google.com/about/google-ai-plans'},
+    {id:'gem-u5', svc:'Gemini', name:'Google AI Ultra 5x', price:'월 ₩119,000', krw:119000, tier:'high', eco:'google',
+     strong:{daily:4, coding:4, google:5, heavy:5},
+     sweet:'영상·이미지 대량 제작', feat:'AI Pro의 5배 사용량, 20TB, 영상 생성 크레딧 확대',
+     limit:'월 12만 원대, 취미로는 부담', url:'https://gemini.google/subscriptions'},
+    {id:'gem-u20', svc:'Gemini', name:'Google AI Ultra 20x', price:'월 ₩300,000', krw:300000, tier:'high', eco:'google',
+     strong:{daily:4, coding:4, google:5, heavy:5},
+     sweet:'콘텐츠 제작 사업용', feat:'AI Pro의 20배 사용량, 30TB, 최상위 모델 우선 접근',
+     limit:'월 30만 원, 개인 구독으론 드물어요', url:'https://gemini.google/subscriptions'}
+  ];
+
+  var QS = [
+    {key:'use', q:'요즘 AI를 가장 많이 쓰는 곳은?', opts:[
+      {v:'daily', t:'일상 검색·글쓰기', s:'메일 답장, 블로그, 아이디어 정리'},
+      {v:'coding', t:'코딩·긴 문서 분석', s:'코드 리뷰, 보고서·계약서 요약'},
+      {v:'google', t:'구글 워크스페이스·이미지·영상', s:'Gmail·Docs·유튜브, 이미지·영상 생성'},
+      {v:'heavy', t:'무제한 헤비 유저', s:'하루 종일 붙여 놓고 씁니다'}]},
+    {key:'budget', q:'한 달에 얼마까지 쓸 수 있나요?', opts:[
+      {v:'free', t:'무료로 시작', s:'$0 · 결제 없이'},
+      {v:'value', t:'가성비', s:'월 1만 원 안팎 ($5~$10)'},
+      {v:'standard', t:'표준', s:'월 3만 원 안팎 ($20)'},
+      {v:'expert', t:'전문가', s:'월 15만 원 이상 ($100+)'}]},
+    {key:'eco', q:'주로 쓰는 앱 생태계는?', opts:[
+      {v:'openai', t:'범용·GPTs', s:'ChatGPT 앱, 맞춤 GPT'},
+      {v:'claude', t:'개발·문서 작업', s:'코드, 긴 글, 아티팩트'},
+      {v:'google', t:'Google·유튜브·드라이브', s:'Gmail·Docs·포토 연동'}]},
+    {key:'freq', q:'얼마나 자주 쓸 건가요?', opts:[
+      {v:'sometimes', t:'가끔', s:'주에 몇 번, 궁금할 때'},
+      {v:'daily', t:'매일 업무용', s:'업무 중 상시로'},
+      {v:'heavy', t:'대용량·자동화', s:'긴 문서, 코드, 반복 작업'}]}
+  ];
+
+  var TIER_W = {
+    free:     {free:8,  value:-30, standard:-30, high:-30},
+    value:    {free:1,  value:8,   standard:-6,  high:-30},
+    standard: {free:-4, value:4,   standard:8,   high:-8},
+    expert:   {free:-12, value:-2, standard:4,   high:8}
+  };
+  var FREQ_W = {
+    sometimes:{free:2, value:1, standard:-1, high:-3},
+    daily:    {free:0, value:1, standard:2,  high:0},
+    heavy:    {free:-2, value:-1, standard:1, high:2}
+  };
+  var TIER_LABEL = {free:'무료', value:'가성비', standard:'표준', high:'고급'};
+  var ECO_LABEL = {openai:'범용·GPTs', claude:'개발·문서', google:'구글 생태계'};
+  var USE_LABEL = {daily:'일상 검색·글쓰기', coding:'코딩·긴 문서', google:'구글·이미지·영상', heavy:'헤비 유저'};
+  var BUD_LABEL = {free:'무료', value:'월 1만 원 안팎', standard:'월 3만 원 안팎', expert:'월 15만 원 이상'};
+  var USE_REASON = {
+    daily:'짧은 질문과 글쓰기를 자주 하는 용도에 가장 무난한 조합이에요.',
+    coding:'긴 코드와 문서를 통째로 넣고 다루는 작업에 강한 쪽이에요.',
+    google:'Gmail·Docs·드라이브에서 바로 꺼내 쓰는 흐름이 가장 편해요.',
+    heavy:'사용량 한도가 넉넉한 상위 요금제라 하루 종일 써도 여유가 있어요.'
+  };
+  var BUD_REASON = {
+    free:'결제 없이 쓸 수 있는 요금제만 골랐어요. 필요해지면 그때 올리면 됩니다.',
+    value:'월 1만 원 안팎 예산 안에서 고른 답이에요.',
+    standard:'월 3만 원 안팎 예산에 맞춘 답이에요.',
+    expert:'전문가 예산대에서 한도 걱정을 줄이는 쪽으로 골랐어요.'
+  };
+
+  var answers = {};
+  var step = 0;
+
+  var elQ = document.getElementById('aip-q');
+  var elOpts = document.getElementById('aip-opts');
+  var elStep = document.getElementById('aip-step');
+  var elBar = document.getElementById('aip-bar');
+  var elRes = document.getElementById('aip-result');
+  var elRows = document.getElementById('aip-rows');
+  var elTabs = document.getElementById('aip-tabs');
+
+  function renderQ(){
+    var q = QS[step];
+    elStep.textContent = (step + 1) + ' / ' + QS.length;
+    elBar.style.width = Math.round(((step + 1) / QS.length) * 100) + '%';
+    elQ.textContent = q.q;
+    elOpts.innerHTML = '';
+    q.opts.forEach(function(o){
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'aip-opt';
+      b.setAttribute('data-v', o.v);
+      b.innerHTML = '<b>' + o.t + '</b><span>' + o.s + '</span>';
+      b.onclick = function(){ pick(q.key, o.v); };
+      elOpts.appendChild(b);
+    });
+  }
+
+  function pick(key, val){
+    answers[key] = val;
+    if(step < QS.length - 1){ step++; renderQ(); }
+    else { showResult(); }
+  }
+
+  function score(p, a){
+    var s = (p.strong[a.use] || 0) * 2;
+    if(p.eco === a.eco) s += 4;
+    s += TIER_W[a.budget][p.tier];
+    s += FREQ_W[a.freq][p.tier];
+    return s;
+  }
+
+  function showResult(){
+    var scored = PLANS.map(function(p){ return {p:p, s:score(p, answers)}; })
+      .sort(function(x, y){ return y.s - x.s || x.p.krw - y.p.krw; });
+    var best = scored[0].p;
+    var alt = null, i;
+    for(i = 0; i < scored.length; i++){
+      if(scored[i].p.eco !== best.eco){ alt = scored[i].p; break; }
+    }
+
+    elStep.textContent = '완료';
+    elBar.style.width = '100%';
+    elQ.textContent = '추천 결과가 나왔어요';
+    elOpts.innerHTML = '<p style="font-size:13.5px;color:#6c7587;margin:0 0 4px">아래 카드에서 1순위와 대안을 확인하세요. 답을 바꾸려면 <b>처음부터</b>를 누르면 됩니다.</p>';
+
+    var why = '';
+    why += '<li>' + USE_REASON[answers.use] + '</li>';
+    why += '<li>' + BUD_REASON[answers.budget] + '</li>';
+    why += '<li>' + best.feat + '</li>';
+    why += '<li class="aip-cau"><b>참고:</b> ' + best.limit + '</li>';
+
+    var altHtml = '';
+    if(alt){
+      altHtml = '<div class="aip-alt"><span class="aip-altlbl">대안</span><br>'
+        + '<b>' + alt.svc + ' ' + alt.name + '</b> · ' + alt.price + '<br>'
+        + '<span>' + alt.sweet + ' — ' + alt.feat + '.</span></div>';
+    }
+
+    elRes.innerHTML =
+      '<div class="aip-card aip-rescard">'
+      + '<span class="aip-rbadge">1순위 추천</span>'
+      + '<div class="aip-rname">' + best.svc + ' <em>' + best.name + '</em></div>'
+      + '<p class="aip-rprice">' + best.price + '</p>'
+      + '<div class="aip-chips">'
+      + '<span class="aip-chip">' + USE_LABEL[answers.use] + '</span>'
+      + '<span class="aip-chip">' + BUD_LABEL[answers.budget] + '</span>'
+      + '<span class="aip-chip">' + ECO_LABEL[answers.eco] + '</span>'
+      + '</div>'
+      + '<ul class="aip-why">' + why + '</ul>'
+      + altHtml
+      + '<div class="aip-links">'
+      + '<a href="' + best.url + '" target="_blank" rel="noopener nofollow">' + best.svc + ' 공식 요금 보기</a>'
+      + (alt ? '<a class="aip-ghost" href="' + alt.url + '" target="_blank" rel="noopener nofollow">' + alt.svc + ' 요금 보기</a>' : '')
+      + '</div>'
+      + '<button class="aip-again" type="button" id="aip-again">답 바꾸기</button>'
+      + '</div>';
+
+    var again = document.getElementById('aip-again');
+    if(again) again.onclick = reset;
+
+    if(window.innerWidth < 700 && elRes.scrollIntoView){ elRes.scrollIntoView({behavior:'smooth', block:'start'}); }
+  }
+
+  function reset(){
+    answers = {};
+    step = 0;
+    elRes.innerHTML = '';
+    renderQ();
+  }
+
+  function renderRows(tier){
+    var list = PLANS.slice().sort(function(x, y){ return x.krw - y.krw; });
+    var html = '';
+    list.forEach(function(p){
+      if(tier !== 'all' && p.tier !== tier) return;
+      html += '<tr>'
+        + '<td class="aip-svc">' + p.svc + '</td>'
+        + '<td>' + p.name + '</td>'
+        + '<td class="aip-price">' + p.price + '</td>'
+        + '<td><span class="aip-bd aip-bd-' + p.tier + '">' + TIER_LABEL[p.tier] + '</span></td>'
+        + '<td>' + p.sweet + '</td>'
+        + '</tr>';
+    });
+    elRows.innerHTML = html;
+  }
+
+  elTabs.addEventListener('click', function(e){
+    var t = e.target.closest ? e.target.closest('.aip-tab') : null;
+    if(!t) return;
+    var kids = elTabs.getElementsByTagName('button');
+    for(var i = 0; i < kids.length; i++){ kids[i].className = 'aip-tab'; kids[i].setAttribute('aria-pressed', 'false'); }
+    t.className = 'aip-tab is-on';
+    t.setAttribute('aria-pressed', 'true');
+    renderRows(t.getAttribute('data-tier'));
+  });
+
+  document.getElementById('aip-reset').onclick = reset;
+
+  renderQ();
+  renderRows('all');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>모임·회식 N빵 정산기 — 매일툴</title>
+<meta name="description" content="1차·2차로 나눠 쓴 회식비를 인원수로 나눠 주는 무료 N빵 계산기. 총액과 인원만 넣으면 1인당 금액이 바로 나오고, 1원 올림·10원 절사까지 맞춰 카카오톡 공유용 문구로 복사할 수 있습니다.">
+<meta name="keywords" content="N빵 계산기, 더치페이 계산기, 회식비 정산, 모임 비용 나누기, 카카오톡 정산">
+<meta name="theme-color" content="#f7f7f3">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="매일툴">
+<meta property="og:title" content="모임·회식 N빵 정산기 — 매일툴">
+<meta property="og:description" content="총액·인원·차수만 넣으면 1인당 금액과 카톡 공유 문구까지. 무료 N빵 계산기.">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "모임·회식 N빵 정산기",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko-KR",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<style>
+/* N빵 정산기 전용 */
+.sb .ibox input.txt{text-align:left;font-family:var(--font);font-size:15px;font-weight:600;letter-spacing:0}
+.sb .ibox.readonly{background:var(--paper-2);border-style:dashed}
+.sb .ibox.readonly input{color:var(--ink-2)}
+.rounds{margin-top:16px;border-top:1px dashed var(--line);padding-top:16px}
+.rounds[hidden]{display:none}
+.rounds-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:9px;flex-wrap:wrap}
+.rounds-head h3{font-size:14px;font-weight:900}
+.rounds-head .sum{font-size:13px;color:var(--mut);font-weight:700}
+.rounds-head .sum b{font-family:var(--font-num);color:var(--ink);font-size:15px}
+.round-row{display:grid;grid-template-columns:52px 1fr 34px;gap:9px;align-items:center;margin-bottom:8px}
+.round-no{font-size:12.5px;font-weight:800;color:var(--mut);text-align:center;background:var(--paper);border:1px solid var(--line);border-radius:7px;padding:9px 4px}
+.round-del{
+  width:32px;height:32px;border-radius:9px;border:1.5px solid var(--line-2);background:#fff;
+  color:var(--mut);font-size:16px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;
+}
+.round-del:hover{border-color:var(--danger);color:var(--danger)}
+.add-round{
+  display:inline-flex;align-items:center;gap:5px;margin-top:4px;
+  border:1.5px dashed var(--line-2);background:#fff;border-radius:10px;
+  padding:9px 13px;font-size:12.5px;font-weight:800;color:var(--ink-2);cursor:pointer;
+}
+.add-round:hover{border-color:var(--brand);color:var(--brand-ink)}
+.sb-result .stat.lead{background:linear-gradient(160deg,#eef7f3,#ffffff);border-color:#cdeee1}
+.sb-result .stat.lead .big{color:#0a5f48}
+.copybox{
+  margin-top:14px;background:var(--paper);border:1px solid var(--line);border-radius:12px;
+  padding:13px 15px;font-size:13px;line-height:1.75;color:var(--ink-2);white-space:pre-line;
+  font-family:var(--font-num);letter-spacing:0;
+}
+.copybox .cb-lbl{display:block;font-family:var(--font);font-size:11.5px;font-weight:800;color:var(--mut);margin-bottom:6px}
+.quick-people{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:9px}
+.quick-people .lbl{font-size:11.5px;font-weight:800;color:var(--mut-2);flex:0 0 100%;margin-bottom:1px}
+.quick-people .chip{padding:6px 0;min-width:38px;text-align:center}
+@media (max-width:520px){
+  .round-row{grid-template-columns:44px 1fr 32px;gap:7px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="../index.html" aria-label="매일툴 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+          <rect width="28" height="28" rx="8" fill="#141a26"/>
+          <circle cx="10" cy="10" r="2.3" fill="#ffffff"/>
+          <circle cx="18" cy="10" r="2.3" fill="#7d9bff"/>
+          <circle cx="10" cy="18" r="2.3" fill="#7d9bff"/>
+          <circle cx="18" cy="18" r="2.3" fill="#ffffff"/>
+        </svg>
+      </span>
+      <span class="brand-name">매일툴</span>
+      <span class="brand-sub">무료 생활 계산기</span>
+    </a>
+    <nav class="hdr-nav" aria-label="주요 메뉴">
+      <a href="../index.html#tools">툴 모아보기</a>
+      <a href="../about.html">소개</a>
+      <a class="hdr-cta" href="../index.html#tools">무료로 쓰기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap narrow">
+    <div class="page-head">
+      <nav class="crumb" aria-label="위치">
+        <a href="../index.html">홈</a><span class="sep" aria-hidden="true">/</span>
+        <a href="../index.html?cat=life">생활·계산</a><span class="sep" aria-hidden="true">/</span>
+        <span class="here">N빵 정산기</span>
+      </nav>
+      <h1 class="page-title"><span class="ico" aria-hidden="true">🍻</span>모임·회식 N빵 정산기</h1>
+      <p class="page-lead">1차·2차로 나눠 쓴 금액을 한 번에 합쳐 인원수로 나눕니다. 1원 단위 올림이나 10원 단위 절사까지 맞춰서, 카카오톡에 붙여넣기만 하면 되는 정산 문구로 복사하세요.</p>
+      <div class="page-meta">
+        <span class="ok">무료</span>
+        <span>로그인 없음</span>
+        <span>입력값 저장 안 함</span>
+        <span>결과 자동 계산</span>
+      </div>
+    </div>
+
+    <section class="panel sb" aria-labelledby="calcTitle">
+      <div class="panel-head">
+        <h2 id="calcTitle">정산 정보 입력</h2>
+        <div class="seg" role="group" aria-label="금액 입력 방식">
+          <button type="button" id="modeTotal" aria-pressed="true">총액으로 입력</button>
+          <button type="button" id="modeRounds" aria-pressed="false">차수별로 입력</button>
+        </div>
+      </div>
+
+      <div class="fields">
+        <div class="fld wide">
+          <label for="sbName">모임 이름 <span class="opt">선택 · 공유 문구에 표시됩니다</span></label>
+          <div class="ibox"><input class="txt" id="sbName" type="text" maxlength="24" placeholder="예: 송년회, 팀 회식" autocomplete="off"></div>
+        </div>
+
+        <div class="fld wide">
+          <label for="sbAccount">입금 계좌번호 <span class="opt">선택 · 카톡 복사 문구에 들어갑니다</span></label>
+          <div class="ibox"><input class="txt" id="sbAccount" type="text" maxlength="50" placeholder="예: 카카오뱅크 3333-01-1234567 김대일" autocomplete="off"></div>
+        </div>
+
+        <div class="fld">
+          <label for="sbTotal">총 금액</label>
+          <div class="ibox" id="totalBox"><input id="sbTotal" type="text" inputmode="numeric" placeholder="0" autocomplete="off"><span class="unit">원</span></div>
+          <p class="help" id="totalHelp">영수증의 최종 결제 금액을 넣으세요.</p>
+        </div>
+
+        <div class="fld">
+          <label for="sbPeople">인원수</label>
+          <div class="ibox"><input id="sbPeople" type="text" inputmode="numeric" value="4" autocomplete="off"><span class="unit">명</span></div>
+          <div class="quick-people" id="peopleChips" aria-label="인원수 빠른 선택">
+            <span class="lbl">빠른 선택</span>
+            <button type="button" class="chip" data-people="2">2</button>
+            <button type="button" class="chip" data-people="3">3</button>
+            <button type="button" class="chip" data-people="4">4</button>
+            <button type="button" class="chip" data-people="5">5</button>
+            <button type="button" class="chip" data-people="6">6</button>
+            <button type="button" class="chip" data-people="8">8</button>
+            <button type="button" class="chip" data-people="10">10</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="rounds" id="roundsBox" hidden>
+        <div class="rounds-head">
+          <h3>차수별 금액</h3>
+          <span class="sum">합계 <b id="roundSum">0원</b></span>
+        </div>
+        <div id="roundList"></div>
+        <button type="button" class="add-round" id="addRound">+ 차수 추가</button>
+      </div>
+
+      <div class="fields" style="margin-top:18px">
+        <div class="fld wide">
+          <label for="sbRound">1인당 금액 맞추는 방법</label>
+          <select id="sbRound" class="sel">
+            <option value="ceil1" selected>1원 단위 올림 (기본)</option>
+            <option value="round1">1원 단위 반올림</option>
+            <option value="floor10">10원 단위 절사</option>
+            <option value="floor100">100원 단위 절사</option>
+            <option value="floor1000">1,000원 단위 절사</option>
+          </select>
+          <p class="help">딱 나누어지지 않을 때만 결과가 달라집니다. 올림은 조금 남고, 절사는 조금 부족합니다.</p>
+        </div>
+      </div>
+
+      <div class="result sb-result" aria-live="polite">
+        <div class="result-grid">
+          <div class="stat lead">
+            <span class="lbl">한 명이 낼 금액</span>
+            <p class="big" id="perPerson">0<span class="cur">원</span></p>
+            <p class="sub" id="perSub">금액과 인원수를 입력하면 바로 계산됩니다.</p>
+          </div>
+          <div class="kv" id="detailRows">
+            <div class="row"><span>총 금액</span><b id="rTotal">0원</b></div>
+            <div class="row"><span>인원</span><b id="rPeople">4명</b></div>
+            <div class="row"><span>나누기 전 1인당</span><b id="rRaw">0원</b></div>
+            <div class="row"><span>실제로 걷는 총액</span><b id="rCollected">0원</b></div>
+            <div class="row total"><span>차액</span><b id="rDiff">0원</b></div>
+          </div>
+        </div>
+
+        <div class="pill-note" id="diffNote">
+          <span class="ic" aria-hidden="true">💡</span>
+          <span id="diffNoteText">금액을 입력하면 남거나 부족한 금액을 알려 드립니다.</span>
+        </div>
+
+        <div class="copybox" id="copyBox" hidden>
+          <span class="cb-lbl">카카오톡에 붙여넣을 문구</span>
+          <span id="copyText"></span>
+        </div>
+
+        <div class="acts">
+          <button type="button" class="btn full" id="copyBtn">카카오톡 공유용으로 복사</button>
+          <button type="button" class="btn ghost" id="resetBtn">초기화</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="ad-wrap" aria-label="광고">
+      <span class="ad-kicker">ADVERTISEMENT</span>
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+
+    <div class="prose">
+      <h2><span class="n">HOW</span>이렇게 쓰세요</h2>
+      <ul class="bul">
+        <li><b>1. 영수증 총액을 넣습니다.</b> 1차·2차를 따로 계산했다면 위쪽 <b>‘차수별로 입력’</b>으로 바꿔 각 차수 금액을 넣으면 자동으로 더해집니다.</li>
+        <li><b>2. 인원수를 넣습니다.</b> 정산에 참여하는 사람 수를 넣으면 1인당 금액이 실시간으로 바뀝니다. 빠른 선택 버튼으로 2~10명은 한 번에 넣을 수 있습니다.</li>
+        <li><b>3. 복사해서 단체방에 붙여넣습니다.</b> ‘카카오톡 공유용으로 복사’를 누르면 총액·인원·1인당 금액이 정리된 문구가 복사됩니다.</li>
+      </ul>
+
+      <h2><span class="n">TIP</span>정산이 깔끔해지는 기준</h2>
+      <ul class="bul">
+        <li><b>1원 단위 올림은 ‘남는 돈’이 생깁니다.</b> 5명이 248,000원을 나누면 정확히는 49,600원이라 딱 맞지만, 100,000원을 3명이 나누면 33,334원으로 올려 100,002원이 됩니다. 남은 2원은 다음 모임 회비로 넘기면 깔끔합니다.</li>
+        <li><b>10원 단위 절사는 ‘부족한 돈’이 생깁니다.</b> 10원 미만을 버리기 때문에 실제로 걷는 금액이 총액보다 조금 적을 수 있습니다. 이때는 한 명이 차액을 더 내거나 계좌이체로 채우면 됩니다.</li>
+        <li><b>음주 여부가 다르면 균등 N빵이 불공평할 수 있습니다.</b> 술값을 따로 계산하고 싶다면 술값을 뺀 금액을 이 계산기로 나눈 뒤, 술값은 마신 사람끼리 따로 나누는 방식이 가장 분쟁이 적습니다.</li>
+        <li><b>정산은 그날 안에.</b> 금액이 기억나는 날 바로 공유해야 “누가 얼마 냈더라” 하는 일이 없습니다.</li>
+      </ul>
+
+      <h2><span class="n">FAQ</span>자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary>1원 단위 올림과 10원 단위 절사, 어느 쪽이 좋나요?</summary>
+          <div class="a">받는 사람 입장에서는 <b>1원 올림</b>이 조금 더 걷히고, 내는 사람 입장에서는 <b>10원 절사</b>가 조금 가볍습니다. 금액 차이는 보통 몇 원~몇십 원 수준이라, 모임에서 정한 관행을 따르면 됩니다. 계산기는 두 방식의 차액을 그대로 보여 주니 확인하고 고르세요.</div>
+        </details>
+        <details>
+          <summary>차수별로 입력하면 뭐가 다른가요?</summary>
+          <div class="a">1차 식사비와 2차 술집비를 따로 결제했을 때, 각 금액을 넣기만 하면 합계가 자동으로 총액이 됩니다. 계산기를 두 번 쓰거나 직접 더할 필요가 없고, 공유 문구에도 차수별 내역이 함께 들어갑니다.</div>
+        </details>
+        <details>
+          <summary>인원이 중간에 빠지거나 늦게 합류했어요.</summary>
+          <div class="a">이 계산기는 전원이 같은 금액을 내는 단순 1/N 방식입니다. 중간 합류·이탈이 있다면 <b>참여한 차수별로 인원수를 나눠 각각 계산</b>하는 편이 정확합니다. 예를 들어 1차는 5명, 2차는 3명이면 차수마다 인원수를 바꿔 두 번 계산한 뒤 합치세요.</div>
+        </details>
+        <details>
+          <summary>금액이 소수점으로 나오면 어떻게 하나요?</summary>
+          <div class="a">원 단위 아래는 실제로 낼 수 없기 때문에, 위에서 고른 방식(올림·반올림·절사)으로 1인당 금액을 정리합니다. ‘나누기 전 1인당’ 항목에서 정확한 계산값을 확인할 수 있습니다.</div>
+        </details>
+        <details>
+          <summary>입력한 금액이 저장되거나 전송되나요?</summary>
+          <div class="a">아니요. 모든 계산은 지금 보고 있는 브라우저 안에서만 이루어지며, 금액과 인원수는 서버로 보내지 않습니다. 페이지를 새로 고치면 입력값도 사라집니다.</div>
+        </details>
+      </div>
+
+      <div class="disc">
+        <b>※ 안내</b><br>
+        이 계산기는 모임 비용을 단순 1/N로 나눈 참고값을 보여 줍니다. 실제 정산에서는 송금 수수료, 카드 결제자와 현금 납부자 간 차이, 참여 차수에 따라 금액이 달라질 수 있으니 최종 금액은 참석자들과 한 번 더 확인하세요.
+      </div>
+      <p class="updated">최종 확인 2026-12-11 · 매일툴</p>
+    </div>
+
+    <div class="nextup">
+      <div>
+        <h3>이사·집 보러 갈 때도 계산이 필요하죠</h3>
+        <p>전용면적 84㎡는 몇 평일까요? 평수·단위 변환기에서 바로 확인하세요.</p>
+      </div>
+      <a href="pyeong-calc.html">평수 변환기 열기 →</a>
+    </div>
+
+    <aside class="ad-wrap" aria-label="광고">
+      <span class="ad-kicker">ADVERTISEMENT</span>
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-brand">
+      <a class="brand" href="../index.html" aria-label="매일툴 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+            <rect width="28" height="28" rx="8" fill="#ffffff"/>
+            <circle cx="10" cy="10" r="2.3" fill="#141a26"/>
+            <circle cx="18" cy="10" r="2.3" fill="#2456d8"/>
+            <circle cx="10" cy="18" r="2.3" fill="#2456d8"/>
+            <circle cx="18" cy="18" r="2.3" fill="#141a26"/>
+          </svg>
+        </span>
+        <span class="brand-name">매일툴</span>
+        <span class="brand-sub">무료 생활 계산기</span>
+      </a>
+      <p class="ftr-about">매일 쓰는 계산기와 변환기를 한곳에 모았습니다. 설치 없이 브라우저에서 바로 쓰고, 입력한 값은 어디에도 남지 않습니다. 광고 수익으로 운영됩니다.</p>
+    </div>
+    <nav aria-label="툴 목록">
+      <h4>Tools</h4>
+      <ul>
+        <li><a href="yearend-card.html">연말정산 카드 소득공제</a></li>
+        <li><a href="split-bill.html">모임·회식 N빵 정산기</a></li>
+        <li><a href="pyeong-calc.html">평수·단위 변환기</a></li>
+        <li><a href="ai-plan.html">AI 요금제 추천기</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="안내">
+      <h4>Info</h4>
+      <ul>
+        <li><a href="../about.html">서비스 소개</a></li>
+        <li><a href="../privacy.html">개인정보처리방침</a></li>
+        <li><a href="../about.html#contact">문의·제안</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="ftr-base">
+    <span>© 2026 매일툴. 모든 계산 결과는 참고용입니다.</span>
+    <span>입력값은 서버로 전송되지 않습니다.</span>
+  </div>
+</footer>
+
+<script src="../assets/tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var n = MT.n, fmt = MT.fmt, won = MT.won;
+
+  var elName = $('sbName'), elAccount = $('sbAccount'), elTotal = $('sbTotal'), elPeople = $('sbPeople'), elRound = $('sbRound');
+  var boxRounds = $('roundsBox'), list = $('roundList'), sumEl = $('roundSum');
+  var btnModeTotal = $('modeTotal'), btnModeRounds = $('modeRounds');
+  var mode = 'total';
+  var manualTotal = '';
+  var rounds = [];
+
+  function peopleVal() {
+    var p = Math.round(n(elPeople.value));
+    return p;
+  }
+
+  function cleanPeople() {
+    var p = peopleVal();
+    if (!p || p < 2) p = 2;
+    if (p > 99) p = 99;
+    elPeople.value = String(p);
+    return p;
+  }
+
+  function roundMoney(raw, how) {
+    if (how === 'round1') return Math.round(raw);
+    if (how === 'floor10') return Math.floor(raw / 10) * 10;
+    if (how === 'floor100') return Math.floor(raw / 100) * 100;
+    if (how === 'floor1000') return Math.floor(raw / 1000) * 1000;
+    return Math.ceil(raw);
+  }
+
+  function roundLabel(how) {
+    return {
+      ceil1: '1원 올림',
+      round1: '1원 반올림',
+      floor10: '10원 절사',
+      floor100: '100원 절사',
+      floor1000: '1,000원 절사'
+    }[how] || '1원 올림';
+  }
+
+  function totalVal() {
+    if (mode === 'rounds') {
+      return rounds.reduce(function (s, r) { return s + n(r.input.value); }, 0);
+    }
+    return n(elTotal.value);
+  }
+
+  function updateRoundsSum() {
+    sumEl.textContent = won(totalVal());
+  }
+
+  function renumber() {
+    rounds.forEach(function (r, i) {
+      r.label.textContent = (i + 1) + '차';
+      r.del.setAttribute('aria-label', (i + 1) + '차 금액 삭제');
+    });
+  }
+
+  function addRow(amount) {
+    var row = document.createElement('div');
+    row.className = 'round-row';
+
+    var label = document.createElement('span');
+    label.className = 'round-no';
+
+    var box = document.createElement('div');
+    box.className = 'ibox';
+    var input = document.createElement('input');
+    input.type = 'text';
+    input.inputMode = 'numeric';
+    input.placeholder = '0';
+    input.autocomplete = 'off';
+    input.setAttribute('aria-label', '차수 금액');
+    if (amount) { input.value = fmt(amount); }
+    var unit = document.createElement('span');
+    unit.className = 'unit';
+    unit.textContent = '원';
+    box.appendChild(input);
+    box.appendChild(unit);
+
+    var del = document.createElement('button');
+    del.type = 'button';
+    del.className = 'round-del';
+    del.innerHTML = '&times;';
+
+    row.appendChild(label);
+    row.appendChild(box);
+    row.appendChild(del);
+    list.appendChild(row);
+
+    var rec = { row: row, label: label, input: input, del: del };
+    rounds.push(rec);
+
+    MT.bindComma(input, function () { updateRoundsSum(); calc(); });
+    del.addEventListener('click', function () {
+      if (rounds.length <= 1) {
+        input.value = '';
+        updateRoundsSum(); calc();
+        return;
+      }
+      var idx = rounds.indexOf(rec);
+      if (idx > -1) rounds.splice(idx, 1);
+      row.remove();
+      renumber(); updateRoundsSum(); calc();
+    });
+
+    renumber();
+    updateRoundsSum();
+  }
+
+  function setMode(next) {
+    if (next === mode) return;
+    if (next === 'rounds') {
+      manualTotal = elTotal.value;
+      mode = 'rounds';
+      elTotal.value = fmt(totalVal());
+      elTotal.readOnly = true;
+      $('totalBox').classList.add('readonly');
+      $('totalHelp').textContent = '차수별 금액이 자동으로 더해집니다.';
+      boxRounds.hidden = false;
+      if (!rounds.length) { addRow(); addRow(); }
+    } else {
+      mode = 'total';
+      elTotal.readOnly = false;
+      $('totalBox').classList.remove('readonly');
+      elTotal.value = manualTotal;
+      $('totalHelp').textContent = '영수증의 최종 결제 금액을 넣으세요.';
+      boxRounds.hidden = true;
+    }
+    btnModeTotal.setAttribute('aria-pressed', mode === 'total' ? 'true' : 'false');
+    btnModeRounds.setAttribute('aria-pressed', mode === 'rounds' ? 'true' : 'false');
+    calc();
+  }
+
+  function calc() {
+    var total = totalVal();
+    var people = peopleVal();
+    var how = elRound.value;
+    var per = 0, raw = 0, collected = 0, diff = 0;
+    var valid = total > 0 && people >= 2;
+
+    if (valid) {
+      raw = total / people;
+      per = roundMoney(raw, how);
+      collected = per * people;
+      diff = collected - total;
+    }
+    if (mode === 'rounds') { elTotal.value = total ? fmt(total) : ''; updateRoundsSum(); }
+
+    $('perPerson').innerHTML = fmt(per) + '<span class="cur">원</span>';
+    $('perSub').textContent = total <= 0
+      ? '금액과 인원수를 입력하면 바로 계산됩니다.'
+      : people < 2
+        ? '인원수를 2명 이상 입력해 주세요.'
+        : '총 ' + won(total) + ' ÷ ' + people + '명 · ' + roundLabel(how);
+
+    $('rTotal').textContent = won(total);
+    $('rPeople').textContent = people + '명';
+    $('rRaw').textContent = valid ? (Math.round(raw * 100) / 100).toLocaleString('ko-KR') + '원' : '—';
+    $('rCollected').textContent = valid ? won(collected) : '—';
+    $('rDiff').textContent = valid ? ((diff > 0 ? '+' : diff < 0 ? '−' : '') + fmt(Math.abs(diff)) + '원') : '—';
+    $('rDiff').style.color = !valid ? 'var(--mut)' : diff === 0 ? 'var(--mint)' : diff > 0 ? 'var(--brand)' : 'var(--danger)';
+
+    var note = $('diffNote'), noteText = $('diffNoteText');
+    note.className = 'pill-note';
+    if (total <= 0) {
+      noteText.textContent = '금액을 입력하면 남거나 부족한 금액을 알려 드립니다.';
+    } else if (people < 2) {
+      noteText.innerHTML = '<b>인원수를 확인해 주세요.</b> 나눌 사람이 2명 이상이어야 정산할 수 있습니다.';
+    } else if (diff === 0) {
+      note.className = 'pill-note ok';
+      noteText.innerHTML = '<b>딱 맞게 나눠졌습니다.</b> 한 명당 ' + won(per) + '씩 걷으면 총액과 정확히 일치합니다.';
+    } else if (diff > 0) {
+      note.className = 'pill-note ok';
+      noteText.innerHTML = '<b>' + won(diff) + '이 남습니다.</b> ' + roundLabel(how) + ' 때문에 생긴 금액이에요. 다음 모임 회비로 넘기거나, 한 명이 덜 내는 방식으로 조정해도 됩니다.';
+    } else {
+      noteText.innerHTML = '<b>' + won(-diff) + '이 부족합니다.</b> ' + roundLabel(how) + ' 때문에 생긴 차액이에요. 한 명이 조금 더 내거나 계좌이체로 채우세요.';
+    }
+
+    renderCopy(total, people, per, raw, diff, how);
+  }
+
+  function copyText(total, people, per, raw, diff, how) {
+    var name = (elName.value || '').trim() || '모임';
+    var lines = [];
+    var exact = Math.abs(raw - per) < 0.000001;
+    lines.push('🍻 ' + name + ' N빵 정산');
+    lines.push('총 ' + won(total) + ' · ' + people + '명');
+    lines.push('1인당 ' + won(per) + (exact ? '' : ' (' + roundLabel(how) + ')'));
+
+    if (mode === 'rounds') {
+      var parts = [];
+      rounds.forEach(function (r, i) {
+        var v = n(r.input.value);
+        if (v > 0) parts.push((i + 1) + '차 ' + fmt(v) + '원');
+      });
+      if (parts.length) lines.push(parts.join(' / '));
+    }
+
+    if (diff > 0) lines.push('남는 ' + won(diff) + '은 다음 모임 회비로');
+    else if (diff < 0) lines.push('부족한 ' + won(-diff) + '은 한 명이 더 내기');
+
+    var account = (elAccount.value || '').trim();
+    if (account) lines.push('입금 계좌: ' + account);
+
+    lines.push('');
+    lines.push('계산: 매일툴');
+    return lines.join('\n');
+  }
+
+  function renderCopy(total, people, per, raw, diff, how) {
+    var box = $('copyBox'), textEl = $('copyText');
+    if (total <= 0 || people < 2) { box.hidden = true; textEl.textContent = ''; return; }
+    box.hidden = false;
+    textEl.textContent = copyText(total, people, per, raw, diff, how);
+  }
+
+  /* 이벤트 */
+  MT.bindComma(elTotal, calc);
+  elTotal.addEventListener('input', function () { if (mode === 'total') manualTotal = elTotal.value; });
+
+  elPeople.addEventListener('input', function () {
+    elPeople.value = elPeople.value.replace(/[^0-9]/g, '');
+    calc();
+  });
+  elPeople.addEventListener('blur', function () { cleanPeople(); calc(); });
+
+  Array.prototype.forEach.call(document.querySelectorAll('#peopleChips .chip'), function (chip) {
+    chip.addEventListener('click', function () {
+      elPeople.value = chip.getAttribute('data-people');
+      Array.prototype.forEach.call(document.querySelectorAll('#peopleChips .chip'), function (c) {
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      calc();
+    });
+  });
+
+  elName.addEventListener('input', calc);
+  elAccount.addEventListener('input', calc);
+  elRound.addEventListener('change', calc);
+  btnModeTotal.addEventListener('click', function () { setMode('total'); });
+  btnModeRounds.addEventListener('click', function () { setMode('rounds'); });
+  $('addRound').addEventListener('click', function () { addRow(); calc(); });
+
+  $('copyBtn').addEventListener('click', function () {
+    var total = totalVal();
+    if (!(total > 0)) { MT.toast('금액을 먼저 입력해 주세요.'); elTotal.focus(); return; }
+    var people = peopleVal();
+    if (people < 2) { MT.toast('인원수를 2명 이상 입력해 주세요.'); elPeople.focus(); return; }
+    var raw = total / people;
+    var per = roundMoney(raw, elRound.value);
+    MT.copy(copyText(total, people, per, raw, per * people - total, elRound.value));
+  });
+
+  $('resetBtn').addEventListener('click', function () {
+    elName.value = '';
+    elAccount.value = '';
+    elPeople.value = '4';
+    elTotal.readOnly = false;
+    $('totalBox').classList.remove('readonly');
+    elTotal.value = '';
+    manualTotal = '';
+    elRound.value = 'ceil1';
+    mode = 'total';
+    btnModeTotal.setAttribute('aria-pressed', 'true');
+    btnModeRounds.setAttribute('aria-pressed', 'false');
+    boxRounds.hidden = true;
+    rounds.forEach(function (r) { r.row.remove(); });
+    rounds = [];
+    $('roundSum').textContent = '0원';
+    Array.prototype.forEach.call(document.querySelectorAll('#peopleChips .chip'), function (c) {
+      c.setAttribute('aria-pressed', 'false');
+    });
+    calc();
+    elTotal.focus();
+  });
+
+  calc();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>평수·제곱미터(㎡) 변환기 &amp; 길이·무게 변환 — 매일툴</title>
+<meta name="description" content="평 ↔ 제곱미터(㎡)를 실시간 양방향으로 변환하는 무료 계산기. 24평·34평·84㎡ 프리셋 버튼과 함께 cm↔인치, m↔피트, kg↔파운드, g↔근 변환까지 한 페이지에서.">
+<meta name="keywords" content="평수 계산기, 제곱미터 변환, 84㎡ 몇평, 34평 몇제곱미터, 평 변환, 단위 변환기, 인치 계산, 파운드 계산">
+<meta name="theme-color" content="#f7f7f3">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="매일툴">
+<meta property="og:title" content="평수·제곱미터(㎡) 변환기 — 매일툴">
+<meta property="og:description" content="24평·34평·84㎡ 프리셋으로 바로 확인하는 평수 변환. 길이·무게 변환도 함께.">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "평수·단위 변환기",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko-KR",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<style>
+/* 평수·단위 변환기 전용 */
+.py-tabs{display:flex;gap:6px;background:var(--paper-2);border:1px solid var(--line-2);border-radius:12px;padding:4px;margin-bottom:20px;flex-wrap:wrap}
+.py-tabs button{
+  flex:1 1 auto;border:0;background:transparent;border-radius:9px;padding:10px 12px;
+  font-size:13.5px;font-weight:800;color:var(--mut);cursor:pointer;white-space:nowrap;
+}
+.py-tabs button[aria-selected="true"]{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(20,26,38,.14)}
+.py-panel[hidden]{display:none}
+.chip small{font-size:10.5px;font-weight:700;color:var(--mut-2);margin-left:2px}
+.chip:hover small{color:var(--brand-ink)}
+.conv{display:grid;grid-template-columns:1fr 30px 1fr;gap:8px;align-items:center}
+.conv .eq{font-family:var(--font-num);font-size:16px;font-weight:700;color:var(--mut-2);text-align:center;line-height:1}
+.conv .ibox{padding:0 14px}
+.conv .ibox input{font-size:24px;padding:16px 0;text-align:right}
+.conv .ibox .unit{font-size:13px;font-weight:800;color:var(--ink-2)}
+.conv-note{margin-top:9px;font-size:11.5px;color:var(--mut);text-align:center}
+.py-result{
+  margin-top:18px;background:linear-gradient(160deg,#f2f8f4,#ffffff);border:1px solid #cdeee1;
+  border-radius:14px;padding:15px 17px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+}
+.py-result .ic{font-size:20px;line-height:1}
+.py-result .txt{font-size:15px;font-weight:800;color:#0a5f48;letter-spacing:-0.02em}
+.py-result .txt .num{font-family:var(--font-num);font-size:19px;letter-spacing:-0.03em}
+.presets{margin-top:20px;border-top:1px dashed var(--line);padding-top:16px}
+.presets h3{font-size:13px;font-weight:900;color:var(--ink-2);margin-bottom:3px}
+.presets .hint{font-size:11.5px;color:var(--mut);margin-bottom:9px}
+.presets + .presets{margin-top:14px;border-top:0;padding-top:0}
+@media (max-width:520px){
+  .conv{grid-template-columns:1fr;gap:6px}
+  .conv .eq{text-align:left;padding:2px 4px}
+  .conv .ibox input{font-size:21px;padding:14px 0}
+  .py-tabs button{font-size:12.5px;padding:9px 8px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="../index.html" aria-label="매일툴 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+          <rect width="28" height="28" rx="8" fill="#141a26"/>
+          <circle cx="10" cy="10" r="2.3" fill="#ffffff"/>
+          <circle cx="18" cy="10" r="2.3" fill="#7d9bff"/>
+          <circle cx="10" cy="18" r="2.3" fill="#7d9bff"/>
+          <circle cx="18" cy="18" r="2.3" fill="#ffffff"/>
+        </svg>
+      </span>
+      <span class="brand-name">매일툴</span>
+      <span class="brand-sub">무료 생활 계산기</span>
+    </a>
+    <nav class="hdr-nav" aria-label="주요 메뉴">
+      <a href="../index.html#tools">툴 모아보기</a>
+      <a href="../about.html">소개</a>
+      <a class="hdr-cta" href="../index.html#tools">무료로 쓰기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap narrow">
+    <div class="page-head">
+      <nav class="crumb" aria-label="위치">
+        <a href="../index.html">홈</a><span class="sep" aria-hidden="true">/</span>
+        <a href="../index.html?cat=life">생활·계산</a><span class="sep" aria-hidden="true">/</span>
+        <span class="here">평수·단위 변환기</span>
+      </nav>
+      <h1 class="page-title"><span class="ico" aria-hidden="true">📐</span>평수·단위 변환기</h1>
+      <p class="page-lead">부동산 앱은 ㎡로, 집들이 이야기는 평으로. 숫자를 한쪽에 넣으면 반대쪽이 바로 바뀝니다. 24평·34평·84㎡ 같은 자주 보는 면적은 버튼 한 번으로 확인하세요.</p>
+      <div class="page-meta">
+        <span class="ok">무료</span>
+        <span>로그인 없음</span>
+        <span>실시간 양방향</span>
+        <span>입력값 저장 안 함</span>
+      </div>
+    </div>
+
+    <section class="panel" aria-labelledby="pyTitle">
+      <div class="panel-head">
+        <h2 id="pyTitle">변환기</h2>
+        <span class="hint">1평 = 3.305785㎡ 기준</span>
+      </div>
+
+      <div class="py-tabs" role="tablist" aria-label="변환 종류">
+        <button type="button" role="tab" id="tab-area" aria-selected="true" aria-controls="panel-area" data-panel="area">면적 (평 ↔ ㎡)</button>
+        <button type="button" role="tab" id="tab-length" aria-selected="false" aria-controls="panel-length" data-panel="length">길이 (cm ↔ 인치)</button>
+        <button type="button" role="tab" id="tab-weight" aria-selected="false" aria-controls="panel-weight" data-panel="weight">무게 (kg ↔ 파운드)</button>
+      </div>
+
+      <div class="py-panel" id="panel-area" role="tabpanel" aria-labelledby="tab-area">
+        <div class="conv">
+          <div class="ibox">
+            <label class="sr" for="pyeong">평</label>
+            <input id="pyeong" type="text" inputmode="decimal" placeholder="0" autocomplete="off">
+            <span class="unit">평</span>
+          </div>
+          <span class="eq" aria-hidden="true">=</span>
+          <div class="ibox">
+            <label class="sr" for="sqm">제곱미터</label>
+            <input id="sqm" type="text" inputmode="decimal" placeholder="0" autocomplete="off">
+            <span class="unit">㎡</span>
+          </div>
+        </div>
+        <p class="conv-note">1평 = 3.3058㎡ · 1㎡ = 0.3025평 · 어느 칸에 넣어도 반대쪽이 자동으로 바뀝니다.</p>
+
+        <div class="py-result">
+          <span class="ic" aria-hidden="true">🏠</span>
+          <span class="txt" id="areaEq">숫자를 입력하면 바로 변환됩니다.</span>
+        </div>
+
+        <div class="presets">
+          <h3>평으로 찾기</h3>
+          <p class="hint">원룸·투룸부터 아파트까지 자주 쓰는 평수</p>
+          <div class="chipset" id="presetPyeong">
+            <button type="button" class="chip" data-v="5">5평 <small>원룸</small></button>
+            <button type="button" class="chip" data-v="7">7평 <small>원룸</small></button>
+            <button type="button" class="chip" data-v="9">9평 <small>투룸</small></button>
+            <button type="button" class="chip" data-v="12">12평 <small>투룸</small></button>
+            <button type="button" class="chip" data-v="18">18평</button>
+            <button type="button" class="chip" data-v="24">24평</button>
+            <button type="button" class="chip" data-v="32">32평</button>
+            <button type="button" class="chip" data-v="34">34평</button>
+            <button type="button" class="chip" data-v="40">40평</button>
+          </div>
+        </div>
+
+        <div class="presets">
+          <h3>㎡로 찾기</h3>
+          <p class="hint">청약·부동산 앱에서 자주 보는 전용면적</p>
+          <div class="chipset" id="presetSqm">
+            <button type="button" class="chip" data-v="17">17㎡</button>
+            <button type="button" class="chip" data-v="29">29㎡</button>
+            <button type="button" class="chip" data-v="39">39㎡</button>
+            <button type="button" class="chip" data-v="49">49㎡</button>
+            <button type="button" class="chip" data-v="59">59㎡</button>
+            <button type="button" class="chip" data-v="74">74㎡</button>
+            <button type="button" class="chip" data-v="84">84㎡</button>
+            <button type="button" class="chip" data-v="101">101㎡</button>
+            <button type="button" class="chip" data-v="132">132㎡</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="py-panel" id="panel-length" role="tabpanel" aria-labelledby="tab-length" hidden>
+        <div class="conv">
+          <div class="ibox">
+            <label class="sr" for="cm">센티미터</label>
+            <input id="cm" type="text" inputmode="decimal" placeholder="0" autocomplete="off">
+            <span class="unit">cm</span>
+          </div>
+          <span class="eq" aria-hidden="true">=</span>
+          <div class="ibox">
+            <label class="sr" for="inch">인치</label>
+            <input id="inch" type="text" inputmode="decimal" placeholder="0" autocomplete="off">
+            <span class="unit">inch</span>
+          </div>
+        </div>
+        <p class="conv-note">1인치 = 2.54cm · 모니터·허리·옷 치수를 확인할 때 쓰세요.</p>
+
+        <div class="conv" style="margin-top:20px">
+          <div class="ibox">
+            <label class="sr" for="meter">미터</label>
+            <input id="meter" type="text" inputmode="decimal" placeholder="0" autocomplete="off">
+            <span class="unit">m</span>
+          </div>
+          <span class="eq" aria-hidden="true">=</span>
+          <div class="ibox">
+            <label class="sr" for="feet">피트</label>
+            <input id="feet" type="text" inputmode="decimal" placeholder="0" autocomplete="off">
+            <span class="unit">ft</span>
+          </div>
+        </div>
+        <p class="conv-note">1피트 = 0.3048m · 해외 상품의 가로·세로 사이즈를 볼 때 유용합니다.</p>
+
+        <div class="py-result">
+          <span class="ic" aria-hidden="true">📏</span>
+          <span class="txt" id="lengthEq">숫자를 입력하면 바로 변환됩니다.</span>
+        </div>
+
+        <div class="presets">
+          <h3>자주 쓰는 길이</h3>
+          <div class="chipset" id="presetLength">
+            <button type="button" class="chip" data-k="cm" data-v="160">키 160cm</button>
+            <button type="button" class="chip" data-k="cm" data-v="175">키 175cm</button>
+            <button type="button" class="chip" data-k="inch" data-v="24">모니터 24인치</button>
+            <button type="button" class="chip" data-k="inch" data-v="32">TV 32인치</button>
+            <button type="button" class="chip" data-k="cm" data-v="30">자 1자(30.3cm)</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="py-panel" id="panel-weight" role="tabpanel" aria-labelledby="tab-weight" hidden>
+        <div class="conv">
+          <div class="ibox">
+            <label class="sr" for="kg">킬로그램</label>
+            <input id="kg" type="text" inputmode="decimal" placeholder="0" autocomplete="off">
+            <span class="unit">kg</span>
+          </div>
+          <span class="eq" aria-hidden="true">=</span>
+          <div class="ibox">
+            <label class="sr" for="lb">파운드</label>
+            <input id="lb" type="text" inputmode="decimal" placeholder="0" autocomplete="off">
+            <span class="unit">lb</span>
+          </div>
+        </div>
+        <p class="conv-note">1kg = 2.20462lb · 해외 항공사 수하물 무게를 확인할 때 쓰세요.</p>
+
+        <div class="conv" style="margin-top:20px">
+          <div class="ibox">
+            <label class="sr" for="gram">그램</label>
+            <input id="gram" type="text" inputmode="decimal" placeholder="0" autocomplete="off">
+            <span class="unit">g</span>
+          </div>
+          <span class="eq" aria-hidden="true">=</span>
+          <div class="ibox">
+            <label class="sr" for="geun">근</label>
+            <input id="geun" type="text" inputmode="decimal" placeholder="0" autocomplete="off">
+            <span class="unit">근</span>
+          </div>
+        </div>
+        <p class="conv-note">1근 = 600g · 시장·정육점에서 고기 살 때 쓰는 단위입니다.</p>
+
+        <div class="py-result">
+          <span class="ic" aria-hidden="true">⚖️</span>
+          <span class="txt" id="weightEq">숫자를 입력하면 바로 변환됩니다.</span>
+        </div>
+
+        <div class="presets">
+          <h3>자주 쓰는 무게</h3>
+          <div class="chipset" id="presetWeight">
+            <button type="button" class="chip" data-k="kg" data-v="50">쌀 50kg(1가마)</button>
+            <button type="button" class="chip" data-k="geun" data-v="1">고기 1근(600g)</button>
+            <button type="button" class="chip" data-k="lb" data-v="23">항공 수하물 23lb</button>
+            <button type="button" class="chip" data-k="kg" data-v="20">수하물 20kg</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="ad-wrap" aria-label="광고">
+      <span class="ad-kicker">ADVERTISEMENT</span>
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+
+    <div class="prose">
+      <h2><span class="n">WHY</span>평수와 ㎡, 왜 헷갈릴까요</h2>
+      <p>2007년부터 부동산 공부상 면적은 ㎡로 표기하고 있지만, 아직도 집 크기는 평으로 이야기합니다. 가장 많이 헷갈리는 지점은 <b>전용면적과 공급면적</b>입니다.</p>
+      <ul class="bul">
+        <li><b>전용면적</b>은 우리 집 안 현관문 안쪽의 실제 면적입니다. 부동산 앱에 84㎡라고 적힌 숫자는 보통 전용면적이고, <b>84㎡ ÷ 3.3058 ≈ 25.4평</b>입니다.</li>
+        <li><b>공급면적</b>은 전용면적에 계단·복도·주차장 같은 공용면적을 더한 값입니다. 흔히 말하는 <b>“34평형 아파트”</b>는 공급면적이 34평(약 112㎡)이라는 뜻이고, 전용면적은 84㎡ 안팎입니다.</li>
+        <li>그래서 “84㎡는 25평인데 왜 34평형이라고 하지?” 하는 일이 생깁니다. 두 숫자는 다른 기준의 면적입니다.</li>
+      </ul>
+      <div class="tip"><b>빠른 암산 팁:</b> ㎡ 숫자에 <b>0.3</b>을 곱하면 평이 됩니다. 84 × 0.3 = 25.2평, 59 × 0.3 = 17.7평. 반대로 평에 <b>3.3</b>을 곱하면 ㎡가 됩니다. 34 × 3.3 = 112㎡. 정확한 값이 필요할 때만 위 계산기를 쓰면 편합니다.</div>
+
+      <h2><span class="n">TABLE</span>자주 찾는 평수 변환표</h2>
+      <div class="tw">
+        <table class="tbl">
+          <thead><tr><th>평</th><th>㎡</th><th>이런 집</th></tr></thead>
+          <tbody>
+            <tr><td>5평</td><td>16.53</td><td>아주 작은 원룸</td></tr>
+            <tr><td>7평</td><td>23.14</td><td>일반 원룸</td></tr>
+            <tr><td>9평</td><td>29.75</td><td>넓은 원룸·오피스텔</td></tr>
+            <tr><td>12평</td><td>39.67</td><td>투룸</td></tr>
+            <tr><td>18평</td><td>59.50</td><td>소형 아파트 (전용 59㎡급)</td></tr>
+            <tr><td>24평</td><td>79.34</td><td>중형 아파트</td></tr>
+            <tr><td>34평</td><td>112.40</td><td>국민평형 (전용 84㎡급)</td></tr>
+            <tr><td>40평</td><td>132.23</td><td>대형 아파트</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:12.5px;color:var(--mut)">평 → ㎡는 1평 = 3.305785㎡로 계산해 소수 둘째 자리까지 반올림했습니다.</p>
+
+      <h2><span class="n">FAQ</span>자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary>84㎡는 몇 평인가요?</summary>
+          <div class="a"><b>약 25.4평</b>입니다(84 ÷ 3.3058). 부동산에서 말하는 “34평형”은 공급면적 기준이라 숫자가 다릅니다. 계약서에서는 전용면적과 공급면적 중 어느 쪽 숫자인지 꼭 확인하세요.</div>
+        </details>
+        <details>
+          <summary>34평 아파트는 몇 ㎡인가요?</summary>
+          <div class="a">공급면적 34평은 <b>약 112.4㎡</b>입니다. 같은 34평형이라도 단지마다 전용면적은 74~84㎡ 사이에서 조금씩 다르므로, 실제 집 크기는 전용면적으로 비교하는 편이 정확합니다.</div>
+        </details>
+        <details>
+          <summary>1평은 정확히 몇 ㎡인가요?</summary>
+          <div class="a">1평 = <b>3.305785㎡</b>입니다. 흔히 3.3㎡로 외우지만, 100평처럼 큰 면적에서는 차이가 0.5㎡ 이상 벌어질 수 있어 정확한 계산이 필요할 때는 이 계산기를 쓰세요.</div>
+        </details>
+        <details>
+          <summary>원룸 5평은 좁은 편인가요?</summary>
+          <div class="a">5평(약 16.5㎡)은 침대와 책상, 작은 주방을 두면 거의 꽉 차는 크기입니다. 1인 가구 원룸은 보통 <b>7~9평(23~30㎡)</b>이 무난하고, 5평 이하는 수납 공간이 부족할 수 있습니다.</div>
+        </details>
+        <details>
+          <summary>고기 1근은 왜 600g인가요?</summary>
+          <div class="a">한국에서 시장 거래에 쓰는 근은 <b>600g</b>입니다. 다만 돼지고기·소고기 모두 600g으로 통일된 것은 근대 이후 상관행이 굳어진 결과이고, 지역이나 가게에 따라 다르게 부르는 경우도 있습니다. 포장지의 g 표기를 함께 확인하세요.</div>
+        </details>
+      </div>
+
+      <div class="disc">
+        <b>※ 안내</b><br>
+        이 변환기는 1평 = 3.305785㎡, 1인치 = 2.54cm, 1피트 = 0.3048m, 1kg = 2.20462lb, 1근 = 600g 기준으로 계산합니다. 부동산 계약·항공 수하물처럼 정확한 수치가 중요한 경우에는 계약서·공식 안내의 표기를 우선 확인하세요.
+      </div>
+      <p class="updated">최종 확인 2026-12-11 · 매일툴</p>
+    </div>
+
+    <div class="nextup">
+      <div>
+        <h3>회식 후 정산, 아직 손으로 하시나요?</h3>
+        <p>총액과 인원만 넣으면 1인당 금액과 카톡 공유 문구까지 만들어 드립니다.</p>
+      </div>
+      <a href="split-bill.html">N빵 정산기 열기 →</a>
+    </div>
+
+    <aside class="ad-wrap" aria-label="광고">
+      <span class="ad-kicker">ADVERTISEMENT</span>
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-brand">
+      <a class="brand" href="../index.html" aria-label="매일툴 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+            <rect width="28" height="28" rx="8" fill="#ffffff"/>
+            <circle cx="10" cy="10" r="2.3" fill="#141a26"/>
+            <circle cx="18" cy="10" r="2.3" fill="#2456d8"/>
+            <circle cx="10" cy="18" r="2.3" fill="#2456d8"/>
+            <circle cx="18" cy="18" r="2.3" fill="#141a26"/>
+          </svg>
+        </span>
+        <span class="brand-name">매일툴</span>
+        <span class="brand-sub">무료 생활 계산기</span>
+      </a>
+      <p class="ftr-about">매일 쓰는 계산기와 변환기를 한곳에 모았습니다. 설치 없이 브라우저에서 바로 쓰고, 입력한 값은 어디에도 남지 않습니다. 광고 수익으로 운영됩니다.</p>
+    </div>
+    <nav aria-label="툴 목록">
+      <h4>Tools</h4>
+      <ul>
+        <li><a href="yearend-card.html">연말정산 카드 소득공제</a></li>
+        <li><a href="split-bill.html">모임·회식 N빵 정산기</a></li>
+        <li><a href="pyeong-calc.html">평수·단위 변환기</a></li>
+        <li><a href="ai-plan.html">AI 요금제 추천기</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="안내">
+      <h4>Info</h4>
+      <ul>
+        <li><a href="../about.html">서비스 소개</a></li>
+        <li><a href="../privacy.html">개인정보처리방침</a></li>
+        <li><a href="../about.html#contact">문의·제안</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="ftr-base">
+    <span>© 2026 매일툴. 모든 계산 결과는 참고용입니다.</span>
+    <span>입력값은 서버로 전송되지 않습니다.</span>
+  </div>
+</footer>
+
+<script src="../assets/tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+
+  var PYEONG = 3.3057851239669422; /* 400/121 */
+  var INCH = 2.54;
+  var FOOT = 0.3048;
+  var POUND = 0.45359237;
+
+  function clean(s) {
+    s = s.replace(/[^0-9.]/g, '');
+    var i = s.indexOf('.');
+    if (i !== -1) s = s.slice(0, i + 1) + s.slice(i + 1).replace(/\./g, '');
+    if (s.charAt(0) === '.') s = '0' + s;
+    return s;
+  }
+
+  function num(v) {
+    return String(Math.round(v * 10000) / 10000);
+  }
+
+  function num2(v) {
+    return String(Math.round(v * 100) / 100);
+  }
+
+  /* 한쪽에 입력하면 반대쪽을 계산해서 채운다 */
+  function pair(a, b, toB, toA, decB, decA, onChange) {
+    var lock = false;
+    function run(src, dst, fn, dec) {
+      if (lock) return;
+      var s = clean(src.value);
+      if (s !== src.value) src.value = s;
+      if (s === '' || s === '.') {
+        dst.value = '';
+        if (onChange) onChange();
+        return;
+      }
+      var x = parseFloat(s);
+      if (!isFinite(x)) return;
+      lock = true;
+      dst.value = (dec === 4 ? num(fn(x)) : num2(fn(x)));
+      lock = false;
+      if (onChange) onChange();
+    }
+    a.addEventListener('input', function () { run(a, b, toB, decB); });
+    b.addEventListener('input', function () { run(b, a, toA, decA); });
+  }
+
+  var eqArea = $('areaEq'), eqLen = $('lengthEq'), eqWeight = $('weightEq');
+
+  function areaSentence() {
+    var p = parseFloat($('pyeong').value), s = parseFloat($('sqm').value);
+    if (isFinite(p) && p > 0) {
+      eqArea.innerHTML = '<span class="num">' + p.toLocaleString('ko-KR') + '평</span> = <span class="num">' + num2(p * PYEONG) + '㎡</span>';
+    } else if (isFinite(s) && s > 0) {
+      eqArea.innerHTML = '<span class="num">' + s.toLocaleString('ko-KR') + '㎡</span> = <span class="num">' + num2(s / PYEONG) + '평</span>';
+    } else {
+      eqArea.textContent = '숫자를 입력하면 바로 변환됩니다.';
+    }
+  }
+  function lengthSentence() {
+    var cm = parseFloat($('cm').value), inch = parseFloat($('inch').value);
+    var m = parseFloat($('meter').value), ft = parseFloat($('feet').value);
+    if (isFinite(cm) && cm > 0) {
+      eqLen.innerHTML = '<span class="num">' + cm.toLocaleString('ko-KR') + 'cm</span> = <span class="num">' + num2(cm / INCH) + '인치</span>';
+    } else if (isFinite(inch) && inch > 0) {
+      eqLen.innerHTML = '<span class="num">' + inch.toLocaleString('ko-KR') + '인치</span> = <span class="num">' + num2(inch * INCH) + 'cm</span>';
+    } else if (isFinite(m) && m > 0) {
+      eqLen.innerHTML = '<span class="num">' + m.toLocaleString('ko-KR') + 'm</span> = <span class="num">' + num2(m / FOOT) + 'ft</span>';
+    } else if (isFinite(ft) && ft > 0) {
+      eqLen.innerHTML = '<span class="num">' + ft.toLocaleString('ko-KR') + 'ft</span> = <span class="num">' + num2(ft * FOOT) + 'm</span>';
+    } else {
+      eqLen.textContent = '숫자를 입력하면 바로 변환됩니다.';
+    }
+  }
+  function weightSentence() {
+    var kg = parseFloat($('kg').value), lb = parseFloat($('lb').value);
+    var g = parseFloat($('gram').value), geun = parseFloat($('geun').value);
+    if (isFinite(kg) && kg > 0) {
+      eqWeight.innerHTML = '<span class="num">' + kg.toLocaleString('ko-KR') + 'kg</span> = <span class="num">' + num2(kg / POUND) + 'lb</span>';
+    } else if (isFinite(lb) && lb > 0) {
+      eqWeight.innerHTML = '<span class="num">' + lb.toLocaleString('ko-KR') + 'lb</span> = <span class="num">' + num2(lb * POUND) + 'kg</span>';
+    } else if (isFinite(g) && g > 0) {
+      eqWeight.innerHTML = '<span class="num">' + g.toLocaleString('ko-KR') + 'g</span> = <span class="num">' + num2(g / 600) + '근</span>';
+    } else if (isFinite(geun) && geun > 0) {
+      eqWeight.innerHTML = '<span class="num">' + geun.toLocaleString('ko-KR') + '근</span> = <span class="num">' + num2(geun * 600) + 'g</span>';
+    } else {
+      eqWeight.textContent = '숫자를 입력하면 바로 변환됩니다.';
+    }
+  }
+
+  pair($('pyeong'), $('sqm'), function (p) { return p * PYEONG; }, function (s) { return s / PYEONG; }, 2, 2, areaSentence);
+  pair($('cm'), $('inch'), function (v) { return v / INCH; }, function (v) { return v * INCH; }, 2, 2, lengthSentence);
+  pair($('meter'), $('feet'), function (v) { return v / FOOT; }, function (v) { return v * FOOT; }, 2, 2, lengthSentence);
+  pair($('kg'), $('lb'), function (v) { return v / POUND; }, function (v) { return v * POUND; }, 2, 2, weightSentence);
+  pair($('gram'), $('geun'), function (v) { return v / 600; }, function (v) { return v * 600; }, 2, 2, weightSentence);
+
+  /* 프리셋 */
+  Array.prototype.forEach.call(document.querySelectorAll('#presetPyeong .chip'), function (btn) {
+    btn.addEventListener('click', function () {
+      $('pyeong').value = btn.getAttribute('data-v');
+      $('sqm').value = num2(parseFloat(btn.getAttribute('data-v')) * PYEONG);
+      areaSentence();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#presetSqm .chip'), function (btn) {
+    btn.addEventListener('click', function () {
+      $('sqm').value = btn.getAttribute('data-v');
+      $('pyeong').value = num2(parseFloat(btn.getAttribute('data-v')) / PYEONG);
+      areaSentence();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#presetLength .chip'), function (btn) {
+    btn.addEventListener('click', function () {
+      var k = btn.getAttribute('data-k'), v = parseFloat(btn.getAttribute('data-v'));
+      if (k === 'cm') { $('cm').value = String(v); $('inch').value = num2(v / INCH); }
+      else { $('inch').value = String(v); $('cm').value = num2(v * INCH); }
+      lengthSentence();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#presetWeight .chip'), function (btn) {
+    btn.addEventListener('click', function () {
+      var k = btn.getAttribute('data-k'), v = parseFloat(btn.getAttribute('data-v'));
+      if (k === 'kg') { $('kg').value = String(v); $('lb').value = num2(v / POUND); }
+      else if (k === 'lb') { $('lb').value = String(v); $('kg').value = num2(v * POUND); }
+      else { $('geun').value = String(v); $('gram').value = num2(v * 600); }
+      weightSentence();
+    });
+  });
+
+  /* 탭 */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.py-tabs [role="tab"]'));
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute('aria-selected', on ? 'true' : 'false');
+        var panel = $(x.getAttribute('aria-controls'));
+        if (panel) panel.hidden = !on;
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
