@@ -114,8 +114,8 @@
       return;
     }
 
-    if (alreadyInstalled() || isStandalone()) {
-      toast('이미 설치되어 있어요. 홈 화면(또는 앱 목록)의 매일툴 아이콘으로 열 수 있습니다.');
+    if (isStandalone()) {
+      toast('이미 앱으로 실행 중입니다.');
       return;
     }
 
@@ -153,7 +153,7 @@
             '<span class="pwa-how">주소창 오른쪽 <b>설치 아이콘</b> 클릭 → <b>설치</b></span>' +
           '</li>' +
         '</ul>' +
-        '<p class="pwa-note">카카오톡·인스타그램처럼 앱 안에서 열린 화면이라면, 오른쪽 위 메뉴에서 <b>다른 브라우저로 열기</b>를 먼저 눌러 주세요.</p>' +
+        '<p class="pwa-note">카카오톡·인스타그램처럼 앱 안에서 열린 화면이라면, 오른쪽 위 메뉴에서 <b>다른 브라우저로 열기</b>를 먼저 눌러 주세요.<br>아이콘을 지웠는데 설치 창이 안 뜨면 폰 <b>설정 → 앱 → 매일툴 → 제거</b> 후 새로고침해 주세요.</p>' +
         '<div class="pwa-foot"><button type="button" class="pwa-ok" data-pwa-close>확인했습니다</button></div>' +
       '</div>';
 
@@ -207,7 +207,13 @@
   window.addEventListener('beforeinstallprompt', function (e) {
     e.preventDefault();
     deferredPrompt = e;
-    if (btn) btn.classList.add('is-ready');
+    try { localStorage.removeItem(INSTALLED_KEY); } catch (err) {}
+    if (btn) {
+      btn.classList.remove('is-installed');
+      btn.innerHTML = '<span class="hdr-inst-tx">앱 설치</span>';
+      btn.setAttribute('aria-label', '매일툴을 앱으로 설치하기');
+      btn.classList.add('is-ready');
+    }
   });
 
   window.addEventListener('appinstalled', function () {
@@ -230,7 +236,7 @@
   function init() {
     if (isStandalone()) return; /* 이미 앱 모드면 버튼을 만들지 않는다 */
     injectButton();
-    if (alreadyInstalled()) setInstalledLook();
+    if (deferredPrompt && btn) btn.classList.add('is-ready');
     syncVisibility();
   }
 

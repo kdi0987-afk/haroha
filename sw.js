@@ -1,7 +1,7 @@
 /* 매일툴 Service Worker — 오프라인에서도 계산기가 열리도록 핵심 파일을 캐시합니다. */
 'use strict';
 
-var VERSION = 'maeiltool-v3.0.0';
+var VERSION = 'maeiltool-v3.0.1';
 var CACHE = VERSION;
 
 /* 설치 시 미리 받아 둘 핵심 파일 (사이트 루트 https://maeiltool.kr/ 기준 절대 경로) */
