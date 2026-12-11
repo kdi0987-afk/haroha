@@ -828,6 +828,11 @@ body[data-theme] .result.mini .stat{background:var(--theme-bg);border-color:var(
 body[data-theme] .result.mini .stat .lbl{color:var(--theme-deep);opacity:1}
 body[data-theme] .result.mini .stat .big{color:var(--theme-deep)}
 body[data-theme] .cell.total .v{color:var(--theme-deep)}
+body[data-theme] .pill-note.ok{background:var(--theme-soft);color:var(--theme-deep)}
+body[data-theme] .prose h2 .n{background:var(--theme-soft);color:var(--theme-deep)}
+body[data-theme] .prose ul.bul li::before{background:var(--theme-line)}
+body[data-theme] .faq summary::after{color:var(--theme-deep)}
+body[data-theme] .faq details:hover{border-color:var(--theme-line)}
 
 /* 툴 전용 카드(연말정산·AI 요금제·평수)도 같은 곡률·색으로 */
 body[data-theme] .yc{--acc:var(--theme-deep);--acc2:var(--theme-deep)}
