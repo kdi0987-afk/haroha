@@ -4,9 +4,9 @@
   "description": "연봉 실수령액, 연말정산 카드 소득공제, 겨울 난방비, 회식 N빵, 평수 변환, AI 요금제 비교까지. 회원가입 없이 바로 쓰는 무료 생활 계산기 6종.",
   "lang": "ko-KR",
   "dir": "ltr",
-  "id": "/haroha/",
-  "start_url": "/haroha/",
-  "scope": "/haroha/",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui", "browser"],
   "orientation": "any",
@@ -37,19 +37,19 @@
     {
       "name": "연봉 실수령액",
       "short_name": "연봉",
-      "url": "./tools/salary-calc.html",
+      "url": "/tools/salary-calc.html",
       "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" }]
     },
     {
       "name": "연말정산 카드 소득공제",
       "short_name": "연말정산",
-      "url": "./tools/yearend-card.html",
+      "url": "/tools/yearend-card.html",
       "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" }]
     },
     {
       "name": "회식 N빵 정산",
       "short_name": "N빵",
-      "url": "./tools/split-bill.html",
+      "url": "/tools/split-bill.html",
       "icons": [{ "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ]

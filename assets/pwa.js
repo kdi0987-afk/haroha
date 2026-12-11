@@ -8,9 +8,16 @@
 
   /* ---------- 기준 경로: manifest 링크 위치를 사이트 루트로 사용 ---------- */
   var manifestLink = document.querySelector('link[rel="manifest"]');
-  var root = './';
+  var root = '/';
   if (manifestLink && manifestLink.href) {
-    root = manifestLink.href.replace(/[^/]*$/, '');
+    try {
+      var mUrl = new URL(manifestLink.href, location.href);
+      if (mUrl.origin === location.origin) {
+        root = mUrl.href.replace(/[^/]*$/, '');
+      }
+    } catch (e) {
+      root = '/';
+    }
   }
 
   /* ---------- 서비스 워커 등록 ---------- */

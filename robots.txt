@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://maeiltool.kr/sitemap.xml

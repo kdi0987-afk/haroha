@@ -1,31 +1,31 @@
 /* 매일툴 Service Worker — 오프라인에서도 계산기가 열리도록 핵심 파일을 캐시합니다. */
 'use strict';
 
-var VERSION = 'maeiltool-v1.0.0';
+var VERSION = 'maeiltool-v1.1.0';
 var CACHE = VERSION;
 
-/* 설치 시 미리 받아 둘 핵심 파일 (sw.js 기준 상대 경로 = /haroha/) */
+/* 설치 시 미리 받아 둘 핵심 파일 (사이트 루트 https://maeiltool.kr/ 기준 절대 경로) */
 var CORE = [
-  './',
-  './index.html',
-  './about.html',
-  './privacy.html',
-  './manifest.webmanifest',
-  './assets/site.css',
-  './assets/site.js',
-  './assets/tools.js',
-  './assets/pwa.js',
-  './assets/favicon.svg',
-  './assets/icon-192.png',
-  './assets/icon-512.png',
-  './assets/apple-touch-icon.png',
-  './assets/icon-maskable-512.png',
-  './tools/yearend-card.html',
-  './tools/ai-plan.html',
-  './tools/split-bill.html',
-  './tools/pyeong-calc.html',
-  './tools/salary-calc.html',
-  './tools/heating-calc.html'
+  '/',
+  '/index.html',
+  '/about.html',
+  '/privacy.html',
+  '/manifest.webmanifest',
+  '/assets/site.css',
+  '/assets/site.js',
+  '/assets/tools.js',
+  '/assets/pwa.js',
+  '/assets/favicon.svg',
+  '/assets/icon-192.png',
+  '/assets/icon-512.png',
+  '/assets/apple-touch-icon.png',
+  '/assets/icon-maskable-512.png',
+  '/tools/yearend-card.html',
+  '/tools/ai-plan.html',
+  '/tools/split-bill.html',
+  '/tools/pyeong-calc.html',
+  '/tools/salary-calc.html',
+  '/tools/heating-calc.html'
 ];
 
 self.addEventListener('install', function (event) {
@@ -70,7 +70,7 @@ function handleNavigation(event) {
     return res;
   }).catch(function () {
     return caches.match(event.request, { ignoreSearch: true }).then(function (hit) {
-      return hit || caches.match('./index.html');
+      return hit || caches.match('/index.html');
     });
   });
 }

@@ -8,11 +8,13 @@
 <meta name="keywords" content="난방비 계산기, 겨울 난방비, 도시가스 요금 계산, 단열 뽁뽁이 효과, 난방텐트 절감, 방풍비닐, 문풍지, 전기난방 비용, 지역난방 요금">
 <meta name="theme-color" content="#f7f7f3">
 <meta name="color-scheme" content="light">
+<link rel="canonical" href="https://maeiltool.kr/tools/heating-calc.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="매일툴">
 <meta property="og:title" content="겨울 난방비 &amp; 절감템 계산기 — 매일툴">
 <meta property="og:description" content="면적·난방 방식·단열 상태로 월 난방비 추정, 절감템 4종 회수 기간까지 한 번에.">
 <meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://maeiltool.kr/tools/heating-calc.html">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/site.css">
 <link rel="manifest" href="../manifest.webmanifest">
@@ -25,6 +27,7 @@
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
+  "url": "https://maeiltool.kr/tools/heating-calc.html",
   "name": "겨울 난방비 & 절감템 계산기",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Any",
@@ -622,7 +625,7 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:800}
     });
     lines.push('');
     lines.push('4종 모두: 겨울 ' + won(r.combSeason) + ' 절감 (투자 ' + won(r.combCost) + ')');
-    lines.push('계산: 매일툴');
+    lines.push('계산: 매일툴 (https://maeiltool.kr)');
     MT.copy(lines.join('\n'));
   });
 
