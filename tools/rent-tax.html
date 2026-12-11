@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-1852052389156098">
+<meta name="google-site-verification" content="lYgCGZfiaIOv0V4HuaJ-5FvDCjOPNpDJMG3eLB77DM0" />
+<meta name="naver-site-verification" content="badabd0d2382ff455877fc1efe81e4b629bf1829" />
+<title>월세 세액공제 계산기 — 2026 연말정산 환급액 — 하루툴</title>
+<meta name="description" content="총급여와 월세만 넣으면 2026 연말정산 월세 세액공제 환급액이 바로. 자격 4가지와 서류까지 한 번에.">
+<meta name="keywords" content="하루툴, 하루툴 계산기, harutool, 월세 세액공제, 월세 세액공제 계산기, 2026 연말정산, 연말정산 월세, 월세 소득공제, 지방소득세 포함, 세액공제율 17% 15%, 최대 187만, 무주택 세대, 전입신고, 월세 현금영수증, 경정청구">
+<meta name="theme-color" content="#FBFAF6">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://harutool.kr/tools/rent-tax.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="하루툴">
+<meta property="og:title" content="월세 세액공제 계산기 — 2026 연말정산 환급액 — 하루툴">
+<meta property="og:description" content="총급여 8,000만 원 이하 무주택 세대라면 월세의 15~17%를 세금에서. 지방소득세 포함 구간별 최대 187만·165만 원.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://harutool.kr/tools/rent-tax.html">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Pen+Script&display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/site.css?v=3.4">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" sizes="180x180">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="하루툴">
+<script src="../assets/pwa.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "url": "https://harutool.kr/tools/rent-tax.html",
+  "name": "월세 세액공제 계산기 (2026 연말정산)",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko-KR",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<style>
+/* 월세 세액공제 계산기 전용 */
+.rt .ibox input{text-align:right}
+.rt input[type=range].rng{width:100%;height:26px;margin:1px 0 -1px;accent-color:var(--brand);cursor:pointer}
+.preset-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:2px}
+.preset-row .lbl{font-size:11.5px;font-weight:600;color:var(--mut-2);flex:0 0 100%;margin-bottom:1px}
+.preset-row .chip{padding:6px 11px;font-size:12px}
+
+/* 핵심 안내 (제목·리드 아래) */
+.rt-key{margin:16px 0 0;background:linear-gradient(95deg,#FDF3EA,#FBF6EC 58%,#E9F7F1);border:1.5px solid #EFE0CC;border-radius:18px;padding:16px 20px}
+.rt-key .k{display:block;font-family:var(--font-round);font-weight:400;font-size:19px;line-height:1.45;color:var(--ink);letter-spacing:-0.01em}
+.rt-key .k em{font-style:normal;color:var(--peach)}
+.rt-key p{margin-top:7px;font-size:12.5px;color:var(--ink-2);line-height:1.7;letter-spacing:-0.02em}
+.rt-key p b{color:var(--ink);font-weight:700}
+
+/* 납부 개월 선택 */
+.months{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;margin-top:2px}
+.months button{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:9px 0;font-family:var(--font);font-size:13px;font-weight:700;color:var(--ink-2);cursor:pointer;transition:background .14s ease,color .14s ease,border-color .14s ease}
+.months button:hover{border-color:#CBEADF;color:var(--mint-d);background:var(--mint-bg)}
+.months button.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* 자격 요건 체크 */
+.checks{display:grid;gap:9px;margin-top:2px}
+.check{display:flex;gap:11px;align-items:flex-start;background:#FBF8F1;border:1.5px solid var(--line);border-radius:14px;padding:13px 15px;cursor:pointer}
+.check:focus-within{border-color:#CBEADF;background:var(--mint-bg)}
+.check input{width:20px;height:20px;flex:none;margin-top:2px;accent-color:var(--brand);cursor:pointer}
+.check b{display:block;font-size:13.5px;font-weight:700;color:var(--ink);letter-spacing:-0.02em}
+.check small{display:block;margin-top:2px;font-size:12px;color:var(--mut);line-height:1.6;letter-spacing:-0.01em}
+
+/* 한도 게이지 */
+.barlabel{display:flex;justify-content:space-between;gap:8px;font-size:12px;font-weight:700;color:var(--mut);margin-top:16px}
+.bar{height:12px;background:#F3EDE1;border-radius:999px;overflow:hidden;margin:7px 0 6px}
+.bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--brand),#7ADBC4);transition:width .35s ease}
+.bar.over i{background:linear-gradient(90deg,#E8A13A,#F2C078)}
+.barnote{font-size:11.5px;color:var(--mut);line-height:1.6;letter-spacing:-0.01em}
+
+/* 현금영수증 비교 */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:4px}
+.vs .col{border-radius:16px;padding:16px}
+.vs .a{background:var(--mint-bg);border:1.5px solid #CBEADF}
+.vs .b{background:var(--lav-soft);border:1.5px solid #DCD5F5}
+.vs .t{font-size:13.5px;font-weight:700;color:var(--ink);letter-spacing:-0.02em}
+.vs .amt{font-family:var(--font-num);font-size:20px;font-weight:700;letter-spacing:-0.02em;margin:6px 0 4px;color:var(--ink);word-break:keep-all}
+.vs p{font-size:11.5px;color:var(--mut);line-height:1.6;letter-spacing:-0.01em}
+.vs .win{display:inline-block;background:#fff;border-radius:999px;font-size:11px;font-weight:700;padding:3px 9px;margin-top:8px;color:var(--mint-d)}
+
+/* 결과 알림 */
+.pill-note.warn{background:var(--amber-soft);color:#7A5717}
+.pill-note.no{background:#FDECF1;color:#9C2B57}
+
+/* 신청 순서 */
+.steps{list-style:none;counter-reset:s;display:grid;gap:12px;margin:4px 0 0;padding:0}
+.steps li{counter-increment:s;display:flex;gap:12px;align-items:flex-start}
+.steps li::before{content:counter(s);flex:none;width:26px;height:26px;border-radius:50%;background:var(--mint-soft);color:var(--mint-d);font-weight:700;display:grid;place-items:center;font-size:13px;margin-top:1px}
+.steps b{display:block;font-size:13.5px;font-weight:700;color:var(--ink);letter-spacing:-0.02em}
+.steps p{margin:2px 0 0;font-size:12.5px;color:var(--mut);line-height:1.65;letter-spacing:-0.01em}
+.rt-note{margin-top:16px;background:var(--amber-soft);border-radius:16px;padding:14px 16px;font-size:12.5px;color:#7A5717;line-height:1.7;letter-spacing:-0.01em}
+.rt-note b{color:#6B4A0E}
+
+/* 기준값 박스 */
+.ratebox{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 14px}
+.ratebox .r{background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:11px 12px}
+.ratebox .r .k{font-size:11px;font-weight:600;color:var(--mut)}
+.ratebox .r .v{font-family:var(--font-num);font-size:15px;font-weight:700;color:var(--ink);margin-top:2px}
+.ratebox .r .s{font-size:11px;color:var(--mut-2);margin-top:2px;line-height:1.5}
+tr.hl td{background:var(--mint-bg);font-weight:700}
+[hidden]{display:none!important}
+@media (max-width:720px){
+  .months{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .vs{grid-template-columns:1fr}
+  .ratebox{grid-template-columns:1fr 1fr}
+  .rt-key{padding:14px 16px}
+  .rt-key .k{font-size:17px}
+}
+</style>
+</head>
+<body data-theme="mint">
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="../index.html" aria-label="하루툴 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+          <rect width="28" height="28" rx="8" fill="#1F2A2A"/>
+          <circle cx="10" cy="10" r="2.3" fill="#ffffff"/>
+          <circle cx="18" cy="10" r="2.3" fill="#FFFFFF"/>
+          <circle cx="10" cy="18" r="2.3" fill="#FFFFFF"/>
+          <circle cx="18" cy="18" r="2.3" fill="#ffffff"/>
+        </svg>
+      </span>
+      <span class="brand-name">하루툴</span>
+      <span class="brand-sub">매일을 더 쉽게</span>
+    </a>
+    <nav class="hdr-nav" aria-label="주요 메뉴">
+      <a href="../index.html#tools">툴 모아보기</a>
+      <a href="../about.html">소개</a>
+      <a class="hdr-cta" href="../index.html#tools">무료로 쓰기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap narrow rt">
+    <div class="page-head">
+      <div class="tool-banner">
+        <span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5h4v5"/></svg></span>
+        <nav class="crumb" aria-label="위치">
+          <a href="../index.html">홈</a><span class="sep" aria-hidden="true">/</span>
+          <a href="../index.html?cat=finance">금융·세금</a><span class="sep" aria-hidden="true">/</span>
+          <span class="here">월세 세액공제 계산기</span>
+        </nav>
+        <h1 class="page-title">월세 세액공제 계산기 (2026 연말정산)</h1>
+        <p class="page-lead">무주택 세대라면 낸 월세의 <b>15~17%를 세금에서</b> 빼 줍니다. 총급여와 월세만 넣으면 올해 연말정산에서 <b>돌려받을 금액</b>이 바로 나옵니다. 지방소득세까지 더하면 구간별 최대 187만·165만 원이에요.</p>
+        <div class="page-meta">
+          <span class="ok">무료</span>
+          <span>로그인 없음</span>
+          <span>2026년 연말정산 기준</span>
+          <span>입력값 저장 안 함</span>
+        </div>
+      </div>
+      <div class="rt-key">
+        <span class="k">구간별 최대 <em>187만 · 165만 원</em> (지방소득세 포함)</span>
+        <p>총급여 <b>5,500만 원 이하</b> → 세액공제 170만 · 지방소득세 포함 187만 원 &nbsp;/&nbsp; <b>5,500만 원 초과~8,000만 원 이하</b> → 세액공제 150만 · 지방소득세 포함 165만 원. 연 월세 <b>1,000만 원 한도</b>를 다 채웠을 때의 최대치이고, 내 절감액은 아래에서 계산됩니다.</p>
+      </div>
+    </div>
+
+    <section class="panel" aria-labelledby="rtTitle">
+      <div class="panel-head">
+        <h2 id="rtTitle">내 조건 입력</h2>
+        <span class="hint">총급여 · 월세 · 납부 개월</span>
+      </div>
+
+      <div class="fields">
+        <div class="fld">
+          <label for="salaryInput">총급여 <span class="opt">연봉에서 비과세 제외</span></label>
+          <div class="ibox"><input id="salaryInput" type="text" inputmode="numeric" value="45,000,000" autocomplete="off"><span class="unit">원</span></div>
+          <input type="range" class="rng" id="salaryRange" min="1500" max="12000" step="100" value="4500" aria-label="총급여 슬라이더 (만원)">
+          <div class="preset-row" id="salaryPresets" aria-label="총급여 빠른 선택">
+            <span class="lbl">빠른 선택</span>
+            <button type="button" class="chip" data-salary="30000000">3,000만</button>
+            <button type="button" class="chip" data-salary="40000000">4,000만</button>
+            <button type="button" class="chip" data-salary="55000000">5,500만</button>
+            <button type="button" class="chip" data-salary="70000000">7,000만</button>
+            <button type="button" class="chip" data-salary="80000000">8,000만</button>
+          </div>
+        </div>
+
+        <div class="fld">
+          <label for="rentInput">월세 <span class="opt">한 달 기준</span></label>
+          <div class="ibox"><input id="rentInput" type="text" inputmode="numeric" value="600,000" autocomplete="off"><span class="unit">원</span></div>
+          <input type="range" class="rng" id="rentRange" min="10" max="200" step="5" value="60" aria-label="월세 슬라이더 (만원)">
+          <div class="preset-row" id="rentPresets" aria-label="월세 빠른 선택">
+            <span class="lbl">빠른 선택</span>
+            <button type="button" class="chip" data-rent="400000">40만</button>
+            <button type="button" class="chip" data-rent="500000">50만</button>
+            <button type="button" class="chip" data-rent="700000">70만</button>
+            <button type="button" class="chip" data-rent="840000">84만</button>
+            <button type="button" class="chip" data-rent="1000000">100만</button>
+          </div>
+        </div>
+
+        <div class="fld wide">
+          <label for="monthsBox">올해 월세를 낸 개월 수 <span class="opt">실제 낸 달만</span></label>
+          <div class="months" id="monthsBox" role="group" aria-label="납부 개월 수 선택"></div>
+          <p class="help">1월부터 12월까지 실제로 월세를 낸 달 수입니다. 관리비는 빼고 월세만 넣으세요.</p>
+        </div>
+      </div>
+
+      <div class="result" aria-live="polite">
+        <div class="result-grid">
+          <div class="stat lead">
+            <span class="lbl" id="resultLabel">올해 절감액 (지방소득세 포함)</span>
+            <p class="big" id="totalBig">0<span class="cur">원</span></p>
+            <p class="sub" id="totalSub">총급여와 월세를 입력하면 바로 계산됩니다.</p>
+          </div>
+          <div class="kv">
+            <div class="row"><span>적용 세액공제율</span><b id="cellRate">17%</b></div>
+            <div class="row"><span>절감율 (지방소득세 포함)</span><b id="cellSavingRate">18.7%</b></div>
+            <div class="row"><span>공제 대상 월세 (연)</span><b id="cellBase">0원</b></div>
+            <div class="row"><span>소득세 세액공제액</span><b id="cellTax">0원</b></div>
+            <div class="row total"><span>내 구간 최대 공제 · 절감</span><b id="cellMax">170만 · 187만 원</b></div>
+          </div>
+        </div>
+
+        <div class="pill-note ok" id="verdict">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.6v.2"/></svg></span>
+          <span id="verdictText">자격 요건 네 가지를 확인해 주세요.</span>
+        </div>
+
+        <div class="acts">
+          <button type="button" class="btn full" id="copyBtn">카카오톡 공유용으로 복사</button>
+          <button type="button" class="btn ghost" id="resetBtn">초기화</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="chkTitle">
+      <div class="panel-head">
+        <h2 id="chkTitle">자격 요건, 네 가지 다 맞아야 해요</h2>
+        <span class="hint">해당되는 항목을 체크</span>
+      </div>
+      <div class="checks">
+        <label class="check"><input type="checkbox" id="chkHome" checked>
+          <span><b>무주택 세대예요</b><small>12월 31일 기준 세대 전원이 집이 없어야 합니다. 세대주가 주택 관련 공제를 받지 않으면 세대원도 가능해요.</small></span></label>
+        <label class="check"><input type="checkbox" id="chkMove" checked>
+          <span><b>전입신고 했고, 계약서 주소와 같아요</b><small>임대차계약서 주소와 주민등록등본 주소가 같아야 하고, 계약자는 본인이어야 합니다.</small></span></label>
+        <label class="check"><input type="checkbox" id="chkSize" checked>
+          <span><b>집이 기준 안에 들어요</b><small>전용면적 85㎡ 이하이거나 기준시가 4억 원 이하. 주거용 오피스텔·고시원도 포함됩니다.</small></span></label>
+        <label class="check"><input type="checkbox" id="chkPay" checked>
+          <span><b>월세를 본인 계좌에서 이체했어요</b><small>이체확인증으로 증빙합니다. 현금으로 냈다면 증빙이 어려울 수 있어요.</small></span></label>
+      </div>
+      <div class="barlabel"><span>연 월세 한도 사용률</span><span id="barText">0원 / 1,000만 원</span></div>
+      <div class="bar" id="limitBar"><i></i></div>
+      <p class="barnote" id="limitNote">총급여와 월세를 입력하면 한도 사용률이 표시됩니다.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="vsTitle">
+      <div class="panel-head">
+        <h2 id="vsTitle">세액공제 vs 현금영수증, 뭐가 유리할까?</h2>
+        <span class="hint">월세는 둘 중 하나만</span>
+      </div>
+      <div class="vs">
+        <div class="col a">
+          <div class="t">월세 세액공제</div>
+          <div class="amt" id="vsCredit">—</div>
+          <p id="vsCreditNote">세액공제율 17% · 15%, 지방소득세 포함 절감율 18.7% · 16.5%입니다.</p>
+          <span class="win" id="vsCreditWin" hidden>이쪽이 유리해요</span>
+        </div>
+        <div class="col b">
+          <div class="t">현금영수증 소득공제</div>
+          <div class="amt" id="vsCash">—</div>
+          <p id="vsCashNote">총급여 25%를 넘긴 카드·현금 사용액에 합산됩니다.</p>
+          <span class="win" id="vsCashWin" hidden>이쪽이 유리해요</span>
+        </div>
+      </div>
+      <p class="barnote" id="vsConclusion" style="margin-top:12px"></p>
+    </section>
+
+    <aside class="tip-box">
+      <span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>
+      <div>
+        <span class="tt">한 줄 팁</span>
+        <p>월세는 세액공제와 현금영수증 중 하나만 골라야 해요. 대개는 세액공제가 유리합니다.</p>
+      </div>
+    </aside>
+
+    <aside class="ad-wrap" aria-label="광고">
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+
+    <div class="prose">
+      <h2><span class="n">HOW</span>이렇게 쓰세요</h2>
+      <ul class="bul">
+        <li><b>1. 총급여를 넣습니다.</b> 연봉이 아니라 <b>총급여</b>입니다. 원천징수영수증이나 홈택스 연말정산 간소화에서 확인할 수 있고, 식대 같은 비과세 소득은 빠진 금액이에요.</li>
+        <li><b>2. 월세와 납부 개월을 넣습니다.</b> 관리비를 뺀 순수 월세를, 실제로 낸 달 수만큼 넣으세요. 연 월세가 1,000만 원을 넘으면 넘는 부분은 자동으로 빠집니다.</li>
+        <li><b>3. 자격 요건 네 가지를 확인합니다.</b> 하나라도 어긋나면 공제를 받을 수 없어요. 체크가 다 맞으면 결과가 ‘올해 절감액’으로 바뀝니다.</li>
+      </ul>
+
+      <h2><span class="n">RATE</span>2026년 연말정산 기준값</h2>
+      <div class="ratebox">
+        <div class="r"><div class="k">대상 총급여</div><div class="v">8,000만 원 이하</div><div class="s">무주택 세대</div></div>
+        <div class="r"><div class="k">연 월세 한도</div><div class="v">1,000만 원</div><div class="s">넘는 금액은 제외</div></div>
+        <div class="r"><div class="k">세액공제율</div><div class="v">17% · 15%</div><div class="s">총급여 5,500만 기준</div></div>
+        <div class="r"><div class="k">최대 절감 (지방세 포함)</div><div class="v">187만 · 165만</div><div class="s">세액공제 170만 · 150만</div></div>
+      </div>
+      <p>세액공제율은 총급여 <b>5,500만 원 이하 17%</b>, <b>5,500만 원 초과 15%</b>입니다. 여기에 지방소득세가 소득세 세액공제액의 10%만큼 함께 줄어서, 실제 절감율은 <b>18.7% · 16.5%</b>가 됩니다. 그래서 연 월세 1,000만 원을 다 채우면 세액공제는 170만 원·150만 원이지만, 지방소득세를 포함한 절감액은 <b>187만 원·165만 원</b>이에요. 이 계산기는 두 금액을 나눠서 보여 줍니다.</p>
+
+      <h2><span class="n">APPLY</span>신청은 서류 3장이면 끝</h2>
+      <ol class="steps">
+        <li><div><b>주민등록표 등본</b><p>정부24에서 무료로 발급합니다. 계약서 주소와 같은지 먼저 확인하세요.</p></div></li>
+        <li><div><b>임대차계약서 사본</b><p>계약자 이름, 주소, 월세액이 보여야 합니다.</p></div></li>
+        <li><div><b>월세 이체확인증</b><p>은행 앱에서 집주인 계좌로 보낸 내역을 출력하면 됩니다.</p></div></li>
+        <li><div><b>회사 연말정산 시스템에 제출</b><p>1월 연말정산 기간에 위 3장을 올리면 끝입니다. 홈택스 간소화에는 월세가 자동으로 뜨지 않으니 직접 챙겨야 해요.</p></div></li>
+      </ol>
+      <div class="rt-note">
+        <b>이미 놓친 해가 있다면?</b> 법정신고기한(다음 해 3월 10일)부터 <b>5년 안에 경정청구</b>로 되찾을 수 있습니다. 홈택스에서 직접 신청할 수 있고, 그 집에서 퇴거한 뒤에도 청구할 수 있어요. 집주인 동의나 확정일자는 필요 없습니다.
+      </div>
+
+      <h2><span class="n">TABLE</span>월세별 환급액 한눈에</h2>
+      <p>12개월 낸 기준, 지방소득세 포함 절감액입니다. 내 월세와 가까운 행이 강조됩니다.</p>
+      <div class="tw">
+        <table class="tbl">
+          <thead>
+            <tr><th>월세</th><th>총급여 5,500만 이하<br>17% · 18.7%</th><th>5,500만 초과~8,000만<br>15% · 16.5%</th></tr>
+          </thead>
+          <tbody id="rentTable"></tbody>
+        </table>
+      </div>
+      <p class="barnote" style="margin-top:10px">연 월세 한도 1,000만 원 기준 최대 세액공제는 170만 원(17%) · 150만 원(15%), 지방소득세 포함 최대 절감액은 187만 원 · 165만 원입니다.</p>
+
+      <h2><span class="n">FAQ</span>자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary>최대 187만 원은 누구나 받을 수 있나요?</summary>
+          <div class="a">아니요. <b>총급여 5,500만 원 이하</b>이면서 <b>연 월세 1,000만 원 이상</b>을 냈을 때의 최대치입니다. 총급여가 5,500만 원을 넘으면 최대 165만 원, 총급여 8,000만 원을 넘으면 세액공제 대상이 아닙니다. 내 조건의 금액은 위 계산기에서 바로 확인할 수 있어요.</div>
+        </details>
+        <details>
+          <summary>총급여가 정확히 뭔가요?</summary>
+          <div class="a">연봉에서 식대 같은 비과세 소득을 뺀 금액입니다. 원천징수영수증이나 홈택스 연말정산 간소화에서 확인할 수 있어요. 근로소득 외 다른 소득이 있다면 종합소득금액 기준(17% 구간 4,500만 원, 15% 구간 7,000만 원 이하)도 함께 봐야 합니다.</div>
+        </details>
+        <details>
+          <summary>부모님과 같이 사는데 받을 수 있나요?</summary>
+          <div class="a">세대주가 주택 관련 공제를 받지 않는다면 세대원도 받을 수 있습니다. 다만 계약서상 계약자가 본인이어야 하고, 세대 전원이 무주택이어야 해요.</div>
+        </details>
+        <details>
+          <summary>연중에 이사했어요. 두 집 월세를 합칠 수 있나요?</summary>
+          <div class="a">네, 요건을 갖춘 집에서 낸 월세는 합산해서 연 1,000만 원 한도 안에서 공제받습니다. 각 집의 계약서와 등본 주소 이력을 챙겨 두세요.</div>
+        </details>
+        <details>
+          <summary>월세에 관리비가 포함돼 있어요.</summary>
+          <div class="a">관리비는 공제 대상이 아닙니다. 계약서에 월세와 관리비가 구분돼 있으면 월세 부분만 넣으세요.</div>
+        </details>
+        <details>
+          <summary>총급여가 8,000만 원을 넘어요.</summary>
+          <div class="a">세액공제는 받을 수 없지만, 월세 현금영수증을 발급받아 신용·체크카드 소득공제에 합산하는 방법이 있습니다. 위 비교 카드에서 예상 절세액을 확인해 보세요.</div>
+        </details>
+        <details>
+          <summary>입력한 급여와 월세가 저장되거나 전송되나요?</summary>
+          <div class="a">아니요. 모든 계산은 지금 보고 있는 브라우저 안에서만 이루어지고, 총급여·월세는 서버로 보내지 않습니다. 페이지를 새로 고치면 입력값도 사라집니다.</div>
+        </details>
+      </div>
+
+      <div class="disc">
+        <b>※ 안내</b><br>
+        이 계산기는 조세특례제한법 제95조의2(월세 세액공제)를 기준으로 만든 <b>참고용 추정치</b>입니다. 총급여 8,000만 원 이하, 연 월세 1,000만 원 한도, 세액공제율 17%(총급여 5,500만 원 이하) · 15%(초과)를 반영했고, 지방소득세는 소득세 세액공제액의 10%로 계산했습니다. 실제 환급액은 결정세액 범위 안에서 정해지므로, 세금이 공제액보다 적으면 그만큼만 돌려받습니다. 현금영수증 비교는 총급여 25% 문턱을 이미 넘겼다고 가정한 추정치예요. 최종 확인은 <a href="https://www.nts.go.kr" target="_blank" rel="noopener">국세청</a> 안내를 참고하세요.
+      </div>
+      <p class="updated">최종 확인 2026-12-11 · 하루툴</p>
+    </div>
+
+    <div class="nextup">
+      <div>
+        <h3>카드 소득공제까지 같이 챙기세요</h3>
+        <p>총급여 25% 문턱과 남은 12월에 유리한 카드를 한 번에 확인하세요.</p>
+      </div>
+      <a href="yearend-card.html">연말정산 카드 소득공제 계산기 →</a>
+    </div>
+
+    <aside class="ad-wrap" aria-label="광고">
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-brand">
+      <a class="brand" href="../index.html" aria-label="하루툴 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+            <rect width="28" height="28" rx="9" fill="#3AA88A"/>
+            <circle cx="10.5" cy="10.5" r="2.2" fill="#ffffff"/>
+            <circle cx="17.5" cy="10.5" r="2.2" fill="#ffffff"/>
+            <circle cx="10.5" cy="17.5" r="2.2" fill="#ffffff"/>
+            <circle cx="17.5" cy="17.5" r="2.2" fill="#ffffff"/>
+          </svg>
+        </span>
+        <span class="brand-name">하루툴</span>
+        <span class="brand-sub">매일을 더 쉽게</span>
+      </a>
+      <p class="ftr-about">매일 쓰는 계산기와 변환기를 한곳에 모았습니다. 설치 없이 브라우저에서 바로 쓰고, 입력한 값은 어디에도 남지 않습니다. 광고 수익으로 운영됩니다.</p>
+    </div>
+    <nav aria-label="툴 목록">
+      <h4>Tools</h4>
+      <ul>
+        <li><a href="yearend-card.html">연말정산 카드 소득공제</a></li>
+        <li><a href="rent-tax.html">월세 세액공제 계산기</a></li>
+        <li><a href="salary-calc.html">연봉 실수령액 계산기</a></li>
+        <li><a href="percent-calc.html">퍼센트·할인·부가세 계산기</a></li>
+        <li><a href="parttime-calc.html">주휴수당·알바 급여 계산기</a></li>
+        <li><a href="heating-calc.html">겨울 난방비 계산기</a></li>
+        <li><a href="split-bill.html">모임·회식 N빵 정산기</a></li>
+        <li><a href="pyeong-calc.html">평수·단위 변환기</a></li>
+        <li><a href="ai-plan.html">AI 요금제 추천기</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="안내">
+      <h4>Info</h4>
+      <ul>
+        <li><a href="../about.html">서비스 소개</a></li>
+        <li><a href="../privacy.html">개인정보처리방침</a></li>
+        <li><a href="../about.html#contact">문의·제안</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="ftr-base">
+    <span>© 2026 하루툴. 모든 계산 결과는 참고용입니다.</span>
+    <span>입력값은 서버로 전송되지 않습니다.</span>
+  </div>
+</footer>
+
+<script src="../assets/tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var n = MT.n, fmt = MT.fmt, won = MT.won;
+
+  /* ==== CORE:START ==== */
+  /* 조세특례제한법 제95조의2 — 월세 세액공제
+     총급여 8,000만 원 이하 · 연 월세 1,000만 원 한도
+     세액공제율 17%(총급여 5,500만 원 이하) / 15%(초과)
+     지방소득세 = 소득세 세액공제액의 10% */
+  var SALARY_LIMIT = 80000000;
+  var RATE_SPLIT = 55000000;
+  var RENT_LIMIT = 10000000;
+  var RATE_HIGH = 0.17;
+  var RATE_LOW = 0.15;
+  var LOCAL_TAX = 1.1;          /* 소득세 + 지방소득세 10% */
+
+  var salary = 45000000, rent = 600000, months = 12;
+
+  function man(v) {
+    if (v >= 100000000) return (v / 100000000).toLocaleString('ko-KR', { maximumFractionDigits: 2 }) + '억 원';
+    return fmt(v / 10000) + '만 원';
+  }
+
+  /* 총급여 구간별 한계세율 (현금영수증 소득공제 비교용 추정) */
+  function marginalRate(s) {
+    var ded;
+    if (s <= 5000000) ded = s * 0.7;
+    else if (s <= 15000000) ded = 3500000 + (s - 5000000) * 0.4;
+    else if (s <= 45000000) ded = 7500000 + (s - 15000000) * 0.15;
+    else if (s <= 100000000) ded = 12000000 + (s - 45000000) * 0.05;
+    else ded = 14750000 + (s - 100000000) * 0.02;
+    var base = Math.max(0, s - ded - 1500000);
+    var brackets = [[14000000, .066], [50000000, .165], [88000000, .264], [150000000, .385], [300000000, .418], [500000000, .44], [1000000000, .462], [Infinity, .495]];
+    for (var i = 0; i < brackets.length; i++) {
+      if (base <= brackets[i][0]) return brackets[i][1];
+    }
+    return .495;
+  }
+
+  function rentCore(input) {
+    var s = Math.max(0, Number(input.salary) || 0);
+    var r = Math.max(0, Number(input.rent) || 0);
+    var m = Math.min(12, Math.max(0, Number(input.months) || 0));
+    var annual = r * m;
+    var base = Math.min(annual, RENT_LIMIT);
+    var eligible = s > 0 && s <= SALARY_LIMIT;
+    var rate = !eligible ? 0 : (s <= RATE_SPLIT ? RATE_HIGH : RATE_LOW);
+    var credit = Math.floor(base * rate);
+    var total = Math.floor(credit * LOCAL_TAX);
+    return {
+      salary: s, rent: r, months: m,
+      annual: annual, base: base,
+      eligible: eligible, rate: rate,
+      credit: credit, total: total,
+      savingRate: rate * LOCAL_TAX,
+      cashSaving: Math.floor(annual * 0.30 * marginalRate(s)),
+      limitPct: Math.min(100, RENT_LIMIT > 0 ? (annual / RENT_LIMIT) * 100 : 0),
+      overLimit: annual > RENT_LIMIT
+    };
+  }
+  /* ==== CORE:END ==== */
+
+  var elSalary = $('salaryInput'), elRent = $('rentInput');
+  var elSalaryRange = $('salaryRange'), elRentRange = $('rentRange');
+
+  function syncInputs() {
+    elSalaryRange.value = String(Math.min(12000, Math.max(1500, Math.round(salary / 10000))));
+    elRentRange.value = String(Math.min(200, Math.max(10, Math.round(rent / 10000))));
+    elSalary.value = fmt(salary);
+    elRent.value = fmt(rent);
+  }
+
+  function markChips(boxId, attr, value) {
+    Array.prototype.forEach.call(document.querySelectorAll(boxId + ' .chip'), function (c) {
+      c.setAttribute('aria-pressed', c.getAttribute(attr) === String(value) ? 'true' : 'false');
+    });
+  }
+
+  function nearestTableRow(list) {
+    var best = Infinity, pick = list[0];
+    list.forEach(function (v) {
+      var d = Math.abs(v - rent);
+      if (d < best) { best = d; pick = v; }
+    });
+    return pick;
+  }
+
+  var lastSummary = '';
+
+  function calc() {
+    var r = rentCore({ salary: salary, rent: rent, months: months });
+    var checksOk = $('chkHome').checked && $('chkMove').checked && $('chkSize').checked && $('chkPay').checked;
+
+    $('cellRate').textContent = r.eligible ? Math.round(r.rate * 100) + '%' : (r.salary ? '대상 아님' : '—');
+    $('cellSavingRate').textContent = r.eligible ? (r.savingRate * 100).toFixed(1) + '%' : (r.salary ? '대상 아님' : '—');
+    $('cellBase').textContent = won(r.base);
+    $('cellTax').textContent = won(r.credit);
+    $('cellMax').textContent = !r.salary ? '—'
+      : (!r.eligible ? '대상 아님' : (r.salary <= RATE_SPLIT ? '170만 · 187만 원' : '150만 · 165만 원'));
+
+    var v = $('verdict'), vt = $('verdictText');
+
+    if (!r.salary) {
+      $('resultLabel').textContent = '지방소득세 포함 절감액 (예상)';
+      $('totalBig').innerHTML = '0<span class="cur">원</span>';
+      $('totalSub').textContent = '총급여와 월세를 입력하면 바로 계산됩니다.';
+      v.className = 'pill-note';
+      vt.textContent = '총급여를 입력하면 적용 공제율과 절감액을 계산합니다.';
+    } else if (!r.eligible) {
+      $('resultLabel').textContent = '월세 세액공제 대상이 아니에요';
+      $('totalBig').innerHTML = '0<span class="cur">원</span>';
+      $('totalSub').textContent = '총급여 8,000만 원을 넘으면 세액공제를 받을 수 없습니다.';
+      v.className = 'pill-note no';
+      vt.textContent = '대신 월세 현금영수증으로 소득공제를 챙기세요. 아래 비교에서 예상 절세액을 확인할 수 있습니다.';
+    } else {
+      $('resultLabel').textContent = checksOk ? '올해 절감액 (지방소득세 포함)' : '요건을 갖추면 절감되는 금액 (지방소득세 포함)';
+      $('totalBig').innerHTML = fmt(r.total) + '<span class="cur">원</span>';
+      var rentMonths = r.rent > 0 ? (r.total / r.rent) : 0;
+      $('totalSub').textContent = '소득세 세액공제 ' + won(r.credit) + '에 지방소득세 절감까지 더한 금액 · 월세 ' + rentMonths.toFixed(1) + '개월치';
+
+      if (checksOk) {
+        v.className = 'pill-note ok';
+        vt.textContent = '자격 요건을 모두 갖췄습니다. '
+          + (r.salary <= RATE_SPLIT
+            ? '총급여 5,500만 원 이하라 세액공제율 17%(지방소득세 포함 18.7%)가 적용됩니다. '
+            : '총급여가 5,500만 원을 넘어 세액공제율 15%(지방소득세 포함 16.5%)가 적용됩니다. ')
+          + '서류 3장만 준비하면 신청할 수 있어요.';
+      } else {
+        v.className = 'pill-note warn';
+        var missing = [];
+        if (!$('chkHome').checked) missing.push('무주택 세대');
+        if (!$('chkMove').checked) missing.push('전입신고·주소 일치');
+        if (!$('chkSize').checked) missing.push('주택 규모·가격 기준');
+        if (!$('chkPay').checked) missing.push('본인 계좌 이체 증빙');
+        vt.textContent = '아직 부족한 요건: ' + missing.join(', ') + '. 이걸 갖추면 위 금액을 그대로 받을 수 있습니다.';
+      }
+    }
+
+    /* 한도 게이지 */
+    var bar = $('limitBar');
+    bar.querySelector('i').style.width = r.limitPct + '%';
+    bar.className = 'bar' + (r.overLimit ? ' over' : '');
+    $('barText').textContent = man(r.annual) + ' / 1,000만 원';
+    $('limitNote').textContent = r.overLimit
+      ? '한도를 ' + man(r.annual - RENT_LIMIT) + ' 넘겨서, 넘는 부분은 공제에서 빠집니다. 월세 약 83만 3천 원까지가 한도 안에 들어옵니다.'
+      : (r.annual > 0
+        ? '한도까지 ' + man(RENT_LIMIT - r.annual) + ' 여유가 있습니다. 낸 월세 전액이 공제 대상입니다.'
+        : '총급여와 월세를 입력하면 한도 사용률이 표시됩니다.');
+
+    /* 현금영수증 비교 */
+    $('vsCredit').textContent = !r.salary ? '—' : (r.eligible ? won(r.total) : '받을 수 없어요');
+    $('vsCash').textContent = !r.salary ? '—' : '약 ' + won(r.cashSaving);
+    $('vsCreditNote').textContent = !r.salary
+      ? '세액공제율 17% · 15%, 지방소득세 포함 절감율 18.7% · 16.5%입니다.'
+      : (r.eligible
+        ? '세액공제율 ' + Math.round(r.rate * 100) + '%, 지방소득세 포함 절감율 ' + (r.savingRate * 100).toFixed(1) + '%입니다. 위 금액은 절감액 기준이에요.'
+        : '총급여 8,000만 원 초과라 대상이 아닙니다.');
+    $('vsCashNote').textContent = !r.salary
+      ? '총급여 25%를 넘긴 카드·현금 사용액에 합산됩니다.'
+      : '총급여 25% 문턱을 넘겼다고 가정했습니다. 공제율 30% × 한계세율 ' + (marginalRate(r.salary) * 100).toFixed(1) + '% 기준 추정치예요.';
+    var creditWins = r.eligible && r.total >= r.cashSaving;
+    $('vsCreditWin').hidden = !(r.salary && creditWins);
+    $('vsCashWin').hidden = !(r.salary && !creditWins);
+    $('vsConclusion').textContent = !r.salary
+      ? '결론: 총급여와 월세를 넣으면 두 방식의 절세액을 비교해 드립니다.'
+      : !r.eligible
+        ? '결론: 세액공제 대상이 아니니, 현금영수증을 발급받아 소득공제로 챙기는 게 유일한 방법입니다. 홈택스에서 월세 현금영수증을 신청하면 집주인 동의 없이 발급됩니다.'
+        : (creditWins
+          ? '결론: 자격이 된다면 세액공제가 훨씬 유리합니다. 현금영수증과 중복으로는 받을 수 없으니 세액공제로 신청하세요.'
+          : '결론: 이 조건에서는 현금영수증 쪽이 근소하게 유리해 보입니다. 다만 카드 공제 한도(총급여 구간별 300만~200만 원)에 걸리면 실제 절세액은 더 줄어들 수 있어요.');
+
+    buildTable();
+
+    lastSummary = '[월세 세액공제 계산 결과]\n'
+      + '총급여 ' + won(r.salary) + ' · 월세 ' + won(r.rent) + ' × ' + r.months + '개월\n'
+      + (r.eligible
+        ? '세액공제율 ' + Math.round(r.rate * 100) + '% (지방소득세 포함 ' + (r.savingRate * 100).toFixed(1) + '%) · 공제 대상 ' + won(r.base) + '\n'
+          + '소득세 세액공제 ' + won(r.credit) + ' · 지방소득세 포함 절감 ' + won(r.total) + '\n'
+          + '준비 서류: 주민등록등본, 임대차계약서 사본, 월세 이체확인증'
+        : '총급여 8,000만 원 초과로 세액공제 대상이 아닙니다. 현금영수증 소득공제 예상 절세액 약 ' + won(r.cashSaving));
+    lastSummary += '\n\n계산: 하루툴 (https://harutool.kr)';
+
+    return r;
+  }
+
+  function buildTable() {
+    var rows = [300000, 400000, 500000, 600000, 700000, 840000, 1000000];
+    var tb = $('rentTable');
+    var nearest = nearestTableRow(rows);
+    var html = '';
+    rows.forEach(function (r) {
+      var b = Math.min(r * 12, RENT_LIMIT);
+      html += '<tr' + (r === nearest ? ' class="hl"' : '') + '>'
+        + '<td>' + man(r) + '</td>'
+        + '<td>' + fmt(Math.floor(b * RATE_HIGH * LOCAL_TAX)) + '원</td>'
+        + '<td>' + fmt(Math.floor(b * RATE_LOW * LOCAL_TAX)) + '원</td>'
+        + '</tr>';
+    });
+    tb.innerHTML = html;
+  }
+
+  /* 개월 버튼 */
+  var monthsBox = $('monthsBox');
+  (function () {
+    var html = '';
+    for (var m = 1; m <= 12; m++) {
+      html += '<button type="button" data-months="' + m + '"' + (m === months ? ' class="on"' : '') + ' aria-label="' + m + '개월">' + m + '</button>';
+    }
+    monthsBox.innerHTML = html;
+    Array.prototype.forEach.call(monthsBox.querySelectorAll('button'), function (b) {
+      b.addEventListener('click', function () {
+        months = Number(b.getAttribute('data-months'));
+        Array.prototype.forEach.call(monthsBox.querySelectorAll('button'), function (x) {
+          x.className = x === b ? 'on' : '';
+          x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+        });
+        calc();
+      });
+    });
+    Array.prototype.forEach.call(monthsBox.querySelectorAll('button'), function (x) {
+      x.setAttribute('aria-pressed', x.getAttribute('data-months') === String(months) ? 'true' : 'false');
+    });
+  })();
+
+  /* 금액 입력 */
+  MT.bindComma(elSalary, function () {
+    salary = Math.min(200000000, Math.max(0, n(elSalary.value)));
+    elSalaryRange.value = String(Math.min(12000, Math.max(1500, Math.round(salary / 10000))));
+    markChips('#salaryPresets', 'data-salary', salary);
+    calc();
+  });
+  MT.bindComma(elRent, function () {
+    rent = Math.min(5000000, Math.max(0, n(elRent.value)));
+    elRentRange.value = String(Math.min(200, Math.max(10, Math.round(rent / 10000))));
+    markChips('#rentPresets', 'data-rent', rent);
+    calc();
+  });
+  elSalary.addEventListener('blur', function () { elSalary.value = fmt(salary); });
+  elRent.addEventListener('blur', function () { elRent.value = fmt(rent); });
+
+  elSalaryRange.addEventListener('input', function () {
+    salary = Number(elSalaryRange.value) * 10000;
+    elSalary.value = fmt(salary);
+    markChips('#salaryPresets', 'data-salary', salary);
+    calc();
+  });
+  elRentRange.addEventListener('input', function () {
+    rent = Number(elRentRange.value) * 10000;
+    elRent.value = fmt(rent);
+    markChips('#rentPresets', 'data-rent', rent);
+    calc();
+  });
+
+  /* 빠른 선택 */
+  Array.prototype.forEach.call(document.querySelectorAll('#salaryPresets .chip'), function (chip) {
+    chip.addEventListener('click', function () {
+      salary = Number(chip.getAttribute('data-salary'));
+      syncInputs();
+      markChips('#salaryPresets', 'data-salary', salary);
+      calc();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#rentPresets .chip'), function (chip) {
+    chip.addEventListener('click', function () {
+      rent = Number(chip.getAttribute('data-rent'));
+      syncInputs();
+      markChips('#rentPresets', 'data-rent', rent);
+      calc();
+    });
+  });
+
+  /* 자격 체크 */
+  ['chkHome', 'chkMove', 'chkSize', 'chkPay'].forEach(function (id) {
+    $(id).addEventListener('change', calc);
+  });
+
+  /* 복사 */
+  $('copyBtn').addEventListener('click', function () {
+    var r = calc();
+    if (!r.eligible) {
+      MT.copy(lastSummary, '복사했어요. 현금영수증 소득공제로 챙기세요.');
+      return;
+    }
+    MT.copy(lastSummary, '복사했어요. 카카오톡에 붙여넣기만 하세요!');
+  });
+
+  /* 초기화 */
+  $('resetBtn').addEventListener('click', function () {
+    salary = 45000000;
+    rent = 600000;
+    months = 12;
+    ['chkHome', 'chkMove', 'chkSize', 'chkPay'].forEach(function (id) { $(id).checked = true; });
+    Array.prototype.forEach.call(monthsBox.querySelectorAll('button'), function (x) {
+      x.className = x.getAttribute('data-months') === '12' ? 'on' : '';
+      x.setAttribute('aria-pressed', x.getAttribute('data-months') === '12' ? 'true' : 'false');
+    });
+    syncInputs();
+    markChips('#salaryPresets', 'data-salary', salary);
+    markChips('#rentPresets', 'data-rent', rent);
+    calc();
+    elSalary.focus();
+  });
+
+  syncInputs();
+  markChips('#salaryPresets', 'data-salary', salary);
+  markChips('#rentPresets', 'data-rent', rent);
+  calc();
+})();
+</script>
+</body>
+</html>
