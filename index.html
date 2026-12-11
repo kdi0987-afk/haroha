@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>매일툴 — 설치 없이 바로 쓰는 무료 생활 계산기</title>
-<meta name="description" content="연말정산 카드 소득공제, 회식 N빵 정산, 평수·㎡ 변환, AI 요금제 비교까지. 회원가입과 설치 없이 3초 만에 쓰는 무료 웹툴 모음입니다. 입력한 값은 서버로 전송되지 않습니다.">
-<meta name="keywords" content="무료 계산기, 연말정산 계산기, N빵 계산기, 더치페이, 평수 계산, 제곱미터 변환, AI 요금제 비교, 웹툴">
+<meta name="description" content="연말정산 카드 소득공제, 연봉 실수령액, 겨울 난방비, 회식 N빵 정산, 평수·㎡ 변환, AI 요금제 비교까지. 회원가입과 설치 없이 3초 만에 쓰는 무료 웹툴 6종입니다. 입력한 값은 서버로 전송되지 않습니다.">
+<meta name="keywords" content="무료 계산기, 연말정산 계산기, 연봉 실수령액 계산기, 4대보험 계산기, 난방비 계산기, N빵 계산기, 더치페이, 평수 계산, 제곱미터 변환, AI 요금제 비교, 웹툴">
 <meta name="theme-color" content="#f7f7f3">
 <meta name="color-scheme" content="light">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="매일툴">
 <meta property="og:title" content="매일툴 — 설치 없이 바로 쓰는 무료 생활 계산기">
-<meta property="og:description" content="연말정산·N빵·평수 변환·AI 요금제 비교까지. 로그인 없이 바로 쓰는 무료 웹툴 4종.">
+<meta property="og:description" content="연말정산·연봉 실수령액·겨울 난방비·N빵·평수 변환·AI 요금제 비교까지. 로그인 없이 바로 쓰는 무료 웹툴 6종.">
 <meta property="og:locale" content="ko_KR">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
@@ -63,7 +63,7 @@
       <div class="hero-inner">
         <p class="eyebrow"><span class="dot" aria-hidden="true"></span>회원가입 없이 · 설치 없이 · 100% 무료</p>
         <h1>매일 쓰는 계산기,<br><mark>3초</mark>면 끝.</h1>
-        <p class="hero-lead">연말정산 환급액부터 회식 N빵, 평수 변환까지. 브라우저에서 바로 계산하고 끝냅니다. <b>입력한 값은 서버로 전송되거나 저장되지 않습니다.</b></p>
+        <p class="hero-lead">연말정산 환급액부터 연봉 실수령액, 겨울 난방비, 회식 N빵, 평수 변환까지. 브라우저에서 바로 계산하고 끝냅니다. <b>입력한 값은 서버로 전송되거나 저장되지 않습니다.</b></p>
 
         <div class="searchbar">
           <span class="ico" aria-hidden="true">
@@ -72,11 +72,13 @@
             </svg>
           </span>
           <label class="sr" for="q">툴 검색</label>
-          <input id="q" type="search" placeholder="계산기 검색 (N빵·평수·연말정산)" autocomplete="off">
+          <input id="q" type="search" placeholder="계산기 검색 (연봉·난방비·N빵·평수)" autocomplete="off">
           <span class="kbd" aria-hidden="true">/</span>
         </div>
         <div class="quick">
           <span class="lbl">인기</span>
+          <button type="button" data-quick="연봉 실수령">연봉 실수령액</button>
+          <button type="button" data-quick="난방비">겨울 난방비</button>
           <button type="button" data-quick="연말정산">연말정산</button>
           <button type="button" data-quick="N빵">N빵 정산</button>
           <button type="button" data-quick="평수">평수 변환</button>
@@ -103,15 +105,15 @@
       <div class="section-head">
         <div>
           <h2>오늘 필요한 계산, 여기서 끝</h2>
-          <p class="sub">4개 툴 · 모두 무료 · 로그인 없이 바로 사용</p>
+          <p class="sub">6개 툴 · 모두 무료 · 로그인 없이 바로 사용</p>
         </div>
-        <p class="count" id="count"><b>4</b> / 4개 툴</p>
+        <p class="count" id="count"><b>6</b> / 6개 툴</p>
       </div>
 
       <div class="tabs" role="group" aria-label="카테고리 필터">
-        <button class="tab" type="button" data-cat="all" aria-pressed="true">전체 <span class="n">4</span></button>
-        <button class="tab" type="button" data-cat="finance" aria-pressed="false">금융·세금 <span class="n">1</span></button>
-        <button class="tab" type="button" data-cat="life" aria-pressed="false">생활·계산 <span class="n">2</span></button>
+        <button class="tab" type="button" data-cat="all" aria-pressed="true">전체 <span class="n">6</span></button>
+        <button class="tab" type="button" data-cat="finance" aria-pressed="false">금융·세금 <span class="n">2</span></button>
+        <button class="tab" type="button" data-cat="life" aria-pressed="false">생활·계산 <span class="n">3</span></button>
         <button class="tab" type="button" data-cat="ai" aria-pressed="false">AI·업무 <span class="n">1</span></button>
       </div>
 
@@ -130,8 +132,21 @@
           </a>
         </article>
 
-        <article class="tool" data-cat="life" data-keys="N빵 더치페이 회식 모임 정산 계산기 차수 총액 인원수 나눠내기 카톡 공유">
+        <article class="tool" data-cat="finance" data-keys="연봉 실수령액 세후 월급 4대보험 국민연금 건강보험 장기요양 고용보험 소득세 지방소득세 비과세 식대 부양가족 퇴직금 포함 세전 연봉 계산기">
           <span class="badge-new" aria-hidden="true">NEW</span>
+          <a class="tool-link" href="tools/salary-calc.html">
+            <div class="tool-top">
+              <span class="tool-ico" data-tone="blue" aria-hidden="true">💰</span>
+              <span class="tool-cat">금융·세금</span>
+            </div>
+            <h3 class="tool-title">2026 연봉 실수령액 계산기</h3>
+            <p class="tool-desc">연봉만 넣으면 4대보험과 소득세를 뺀 월 실수령액이 바로 나옵니다. 2026년 요율 반영, 비과세 식대·부양가족·퇴직금 포함 여부까지.</p>
+            <ul class="tool-tags"><li>연봉</li><li>4대보험</li><li>실수령액</li></ul>
+            <span class="tool-go">바로 계산하기 <span class="arw" aria-hidden="true">→</span></span>
+          </a>
+        </article>
+
+        <article class="tool" data-cat="life" data-keys="N빵 더치페이 회식 모임 정산 계산기 차수 총액 인원수 나눠내기 카톡 공유">
           <a class="tool-link" href="tools/split-bill.html">
             <div class="tool-top">
               <span class="tool-ico" data-tone="orange" aria-hidden="true">🍻</span>
@@ -145,7 +160,6 @@
         </article>
 
         <article class="tool" data-cat="life" data-keys="평수 제곱미터 ㎡ 변환 아파트 원룸 전용면적 길이 무게 인치 파운드 근 단위변환">
-          <span class="badge-new" aria-hidden="true">NEW</span>
           <a class="tool-link" href="tools/pyeong-calc.html">
             <div class="tool-top">
               <span class="tool-ico" data-tone="green" aria-hidden="true">📐</span>
@@ -155,6 +169,20 @@
             <p class="tool-desc">평 ↔ ㎡를 실시간 양방향으로 바꾸고, 자주 보는 24평·34평·84㎡는 버튼 한 번에. 길이와 무게 변환도 함께.</p>
             <ul class="tool-tags"><li>평수</li><li>㎡</li><li>단위변환</li></ul>
             <span class="tool-go">바로 변환하기 <span class="arw" aria-hidden="true">→</span></span>
+          </a>
+        </article>
+
+        <article class="tool" data-cat="life" data-keys="난방비 겨울 도시가스 지역난방 전기난방 기름보일러 단열 뽁뽁이 방풍비닐 문풍지 난방텐트 절감 관리비 보일러">
+          <span class="badge-new" aria-hidden="true">NEW</span>
+          <a class="tool-link" href="tools/heating-calc.html">
+            <div class="tool-top">
+              <span class="tool-ico" data-tone="orange" aria-hidden="true">🔥</span>
+              <span class="tool-cat">생활·계산</span>
+            </div>
+            <h3 class="tool-title">겨울 난방비 &amp; 절감템 계산기</h3>
+            <p class="tool-desc">면적·난방 방식·단열 상태로 겨울 월 난방비를 추정하고, 난방텐트·방풍비닐·문풍지·뽁뽁이 4종의 절감액과 투자 회수 기간을 비교합니다.</p>
+            <ul class="tool-tags"><li>난방비</li><li>절감템</li><li>단열</li></ul>
+            <span class="tool-go">바로 계산하기 <span class="arw" aria-hidden="true">→</span></span>
           </a>
         </article>
 
@@ -174,7 +202,7 @@
         <div class="empty" id="empty">
           <div class="em" aria-hidden="true">🔍</div>
           <h3>검색 결과가 없어요</h3>
-          <p>지금은 4개 툴만 준비되어 있습니다. 다른 단어로 찾아보시거나 전체 목록을 확인해 보세요.</p>
+          <p>지금은 6개 툴이 준비되어 있습니다. 다른 단어로 찾아보시거나 전체 목록을 확인해 보세요.</p>
           <button type="button" id="emptyReset">전체 툴 보기</button>
         </div>
 
@@ -216,7 +244,7 @@
           <p>별도 회원제 없이 광고 수익으로 서버와 개발 비용을 충당합니다. 광고는 콘텐츠를 가리지 않는 자리에만 둡니다.</p>
         </div>
       </div>
-      <p class="sub" style="margin-top:16px;font-size:12.5px;color:var(--mut)">다음 업데이트 예정: 연봉 실수령액 계산기 · 주휴수당 계산기 · 난방비 계산기</p>
+      <p class="sub" style="margin-top:16px;font-size:12.5px;color:var(--mut)">다음 업데이트 예정: 주휴수당 계산기 · 날짜·디데이 계산기</p>
     </section>
 
     <aside class="ad-wrap" aria-label="광고">
@@ -252,6 +280,8 @@
       <h4>Tools</h4>
       <ul>
         <li><a href="tools/yearend-card.html">연말정산 카드 소득공제</a></li>
+        <li><a href="tools/salary-calc.html">연봉 실수령액 계산기</a></li>
+        <li><a href="tools/heating-calc.html">겨울 난방비 계산기</a></li>
         <li><a href="tools/split-bill.html">모임·회식 N빵 정산기</a></li>
         <li><a href="tools/pyeong-calc.html">평수·단위 변환기</a></li>
         <li><a href="tools/ai-plan.html">AI 요금제 추천기</a></li>

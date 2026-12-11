@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 연봉 실수령액 계산기 — 4대보험·소득세 반영 | 매일툴</title>
+<meta name="description" content="연봉만 넣으면 2026년 4대보험 요율(국민연금 4.75%·건강보험 3.595%·장기요양 13.14%·고용보험 0.9%)과 근로소득세를 반영한 예상 월 실수령액이 바로 나옵니다. 비과세 식대·부양가족·퇴직금 포함 여부까지 반영한 항목별 공제표 무료 계산기.">
+<meta name="keywords" content="연봉 실수령액 계산기, 2026 실수령액, 4대보험 계산기, 세후 월급, 연봉 5000 실수령, 국민연금 건강보험 계산, 퇴직금 포함 연봉">
+<meta name="theme-color" content="#f7f7f3">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="매일툴">
+<meta property="og:title" content="2026 연봉 실수령액 계산기 — 매일툴">
+<meta property="og:description" content="연봉만 넣으면 월 실수령액과 4대보험·소득세 항목별 공제표까지. 2026년 요율 반영 무료 계산기.">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "2026 연봉 실수령액 계산기",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko-KR",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<style>
+/* 연봉 실수령액 계산기 전용 */
+.sal .ibox input.txt{text-align:left;font-family:var(--font);font-size:15px;font-weight:600;letter-spacing:0}
+.sal-result .stat.lead{background:linear-gradient(160deg,#eef7f3,#ffffff);border-color:#cdeee1}
+.sal-result .stat.lead .big{color:#0a5f48}
+.preset-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:2px}
+.preset-row .lbl{font-size:11.5px;font-weight:800;color:var(--mut-2);flex:0 0 100%;margin-bottom:1px}
+.preset-row .chip{padding:6px 11px;font-size:12px}
+.seg-row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.seg-row .help{font-size:11.5px;color:var(--mut);line-height:1.55}
+.ded-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:18px 0 6px}
+.ded-head h3{font-size:14px;font-weight:900}
+.ded-head .sum{font-size:12.5px;color:var(--mut);font-weight:700}
+.ded-head .sum b{font-family:var(--font-num);color:var(--ink)}
+table.tbl td .pct{color:var(--mut);font-size:11.5px}
+table.tbl tfoot td{background:var(--paper);font-weight:800;border-top:1.5px solid var(--line-2)}
+.cmp-note{margin-top:8px;font-size:11.5px;color:var(--mut);line-height:1.6}
+.ratebox{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 4px}
+.ratebox .r{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 11px}
+.ratebox .r .k{font-size:11px;font-weight:800;color:var(--mut)}
+.ratebox .r .v{font-family:var(--font-num);font-size:15px;font-weight:800;color:var(--ink);margin-top:2px}
+@media (max-width:720px){
+  .ratebox{grid-template-columns:1fr 1fr}
+}
+@media (max-width:420px){
+  .ratebox{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="../index.html" aria-label="매일툴 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+          <rect width="28" height="28" rx="8" fill="#141a26"/>
+          <circle cx="10" cy="10" r="2.3" fill="#ffffff"/>
+          <circle cx="18" cy="10" r="2.3" fill="#7d9bff"/>
+          <circle cx="10" cy="18" r="2.3" fill="#7d9bff"/>
+          <circle cx="18" cy="18" r="2.3" fill="#ffffff"/>
+        </svg>
+      </span>
+      <span class="brand-name">매일툴</span>
+      <span class="brand-sub">무료 생활 계산기</span>
+    </a>
+    <nav class="hdr-nav" aria-label="주요 메뉴">
+      <a href="../index.html#tools">툴 모아보기</a>
+      <a href="../about.html">소개</a>
+      <a class="hdr-cta" href="../index.html#tools">무료로 쓰기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap narrow">
+    <div class="page-head">
+      <nav class="crumb" aria-label="위치">
+        <a href="../index.html">홈</a><span class="sep" aria-hidden="true">/</span>
+        <a href="../index.html?cat=finance">금융·세금</a><span class="sep" aria-hidden="true">/</span>
+        <span class="here">연봉 실수령액 계산기</span>
+      </nav>
+      <h1 class="page-title"><span class="ico" aria-hidden="true">💰</span>2026 연봉 실수령액 계산기</h1>
+      <p class="page-lead">연봉만 넣으면 4대보험과 소득세를 뺀 <b>예상 월 실수령액</b>이 바로 나옵니다. 2026년 요율(국민연금 4.75%·건강보험 3.595%·장기요양 건보료의 13.14%·고용보험 0.9%)과 근로소득세를 함께 계산하고, 항목별 공제액을 표로 확인하세요.</p>
+      <div class="page-meta">
+        <span class="ok">무료</span>
+        <span>로그인 없음</span>
+        <span>2026년 요율 반영</span>
+        <span>입력값 저장 안 함</span>
+      </div>
+    </div>
+
+    <section class="panel sal" aria-labelledby="salTitle">
+      <div class="panel-head">
+        <h2 id="salTitle">연봉 정보 입력</h2>
+        <span class="hint">세전 연봉 기준 · 실시간 계산</span>
+      </div>
+
+      <div class="fields">
+        <div class="fld wide">
+          <label for="annual">연봉 <span class="opt">세전 · 계약서상 연봉 총액</span></label>
+          <div class="ibox"><input id="annual" type="text" inputmode="numeric" placeholder="0" autocomplete="off"><span class="unit">원</span></div>
+          <div class="preset-row" id="annualPresets" aria-label="연봉 빠른 선택">
+            <span class="lbl">빠른 선택</span>
+            <button type="button" class="chip" data-annual="30000000">3,000만</button>
+            <button type="button" class="chip" data-annual="40000000">4,000만</button>
+            <button type="button" class="chip" data-annual="50000000">5,000만</button>
+            <button type="button" class="chip" data-annual="70000000">7,000만</button>
+            <button type="button" class="chip" data-annual="100000000">1억</button>
+            <button type="button" class="chip" data-annual="150000000">1억 5천</button>
+          </div>
+        </div>
+
+        <div class="fld">
+          <label for="nontax">비과세 식대 <span class="opt">월 기준</span></label>
+          <div class="ibox"><input id="nontax" type="text" inputmode="numeric" value="200,000" autocomplete="off"><span class="unit">원</span></div>
+          <p class="help">식대 비과세 한도는 월 20만 원입니다. 식대가 없으면 0으로 두세요.</p>
+        </div>
+
+        <div class="fld">
+          <label for="deps">부양가족 수 <span class="opt">본인 포함</span></label>
+          <select id="deps" class="sel">
+            <option value="1" selected>1명 (본인만)</option>
+            <option value="2">2명</option>
+            <option value="3">3명</option>
+            <option value="4">4명</option>
+            <option value="5">5명</option>
+            <option value="6">6명 이상</option>
+          </select>
+          <p class="help">1명당 기본공제 150만 원이 적용됩니다.</p>
+        </div>
+
+        <div class="fld wide">
+          <label for="sevSeg">퇴직금 <span class="opt">연봉에 포함되어 있는지</span></label>
+          <div class="seg-row">
+            <div class="seg" role="group" aria-label="퇴직금 포함 여부" id="sevSeg">
+              <button type="button" id="sevExcl" aria-pressed="true">별도 (월급 × 12)</button>
+              <button type="button" id="sevIncl" aria-pressed="false">포함 (연봉 ÷ 13)</button>
+            </div>
+            <span class="help" id="sevHelp">연봉과 별도로 퇴직금을 받는 경우입니다. 월 급여는 연봉 ÷ 12입니다.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="result sal-result" aria-live="polite">
+        <div class="result-grid">
+          <div class="stat lead">
+            <span class="lbl">예상 월 실수령액</span>
+            <p class="big" id="netMonthly">0<span class="cur">원</span></p>
+            <p class="sub" id="netSub">연봉을 입력하면 바로 계산됩니다.</p>
+          </div>
+          <div class="kv">
+            <div class="row"><span>세전 월 급여</span><b id="kGross">0원</b></div>
+            <div class="row"><span>4대보험 합계</span><b id="kIns">0원</b></div>
+            <div class="row"><span>소득세 + 지방소득세</span><b id="kTax">0원</b></div>
+            <div class="row"><span>월 공제 합계</span><b id="kDed">0원</b></div>
+            <div class="row total"><span>연간 실수령액</span><b id="kYear">0원</b></div>
+          </div>
+        </div>
+
+        <div class="pill-note" id="salNote">
+          <span class="ic" aria-hidden="true">💡</span>
+          <span id="salNoteText">연봉을 입력하면 공제 내역과 실수령액을 계산합니다.</span>
+        </div>
+
+        <div class="ded-head">
+          <h3>항목별 공제 상세</h3>
+          <span class="sum">공제율 <b id="dedRate">0%</b></span>
+        </div>
+        <div class="tw">
+          <table class="tbl">
+            <thead>
+              <tr><th>항목</th><th>월</th><th>연간</th><th>세전 대비</th></tr>
+            </thead>
+            <tbody id="dedBody">
+              <tr><td colspan="4" style="text-align:center;color:var(--mut)">연봉을 입력해 주세요.</td></tr>
+            </tbody>
+            <tfoot>
+              <tr><td>공제 합계</td><td id="footMonthly">0원</td><td id="footAnnual">0원</td><td id="footPct">0%</td></tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <div class="ded-head">
+          <h3>연봉 구간별 비교</h3>
+          <span class="sum">지금 조건(식대·부양가족) 그대로</span>
+        </div>
+        <div class="tw">
+          <table class="tbl">
+            <thead>
+              <tr><th>연봉</th><th>세전 월</th><th>월 실수령</th><th>연 실수령</th></tr>
+            </thead>
+            <tbody id="cmpBody"></tbody>
+          </table>
+        </div>
+        <p class="cmp-note">같은 표를 다른 연봉으로 계산한 값입니다. 실제 급여명세서와는 공제 항목·회사 규정에 따라 차이가 날 수 있습니다.</p>
+
+        <div class="acts">
+          <button type="button" class="btn full" id="copyBtn">결과 복사하기</button>
+          <button type="button" class="btn ghost" id="resetBtn">초기화</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="ad-wrap" aria-label="광고">
+      <span class="ad-kicker">ADVERTISEMENT</span>
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+
+    <div class="prose">
+      <h2><span class="n">HOW</span>이렇게 쓰세요</h2>
+      <ul class="bul">
+        <li><b>1. 세전 연봉을 넣습니다.</b> 계약서에 적힌 연봉 총액을 넣으면 됩니다. 자주 쓰는 구간은 <b>빠른 선택</b> 버튼으로 한 번에 넣을 수 있습니다.</li>
+        <li><b>2. 식대·부양가족을 맞춥니다.</b> 비과세 식대(월 20만 원 이내)는 세금과 4대보험 계산에서 빠집니다. 부양가족 수는 본인을 포함해 고르세요.</li>
+        <li><b>3. 퇴직금 포함 여부를 고릅니다.</b> “연봉에 퇴직금 포함”으로 계약했다면 월 급여가 연봉 ÷ 13이 되어 실수령액도 그만큼 적어집니다.</li>
+      </ul>
+
+      <h2><span class="n">RATE</span>2026년에 적용되는 요율</h2>
+      <p>2026년 1월부터 국민연금과 건강보험 요율이 올라, 같은 연봉이라도 2025년보다 실수령액이 조금 줄었습니다.</p>
+      <div class="ratebox">
+        <div class="r"><div class="k">국민연금 (근로자)</div><div class="v">4.75%</div></div>
+        <div class="r"><div class="k">건강보험 (근로자)</div><div class="v">3.595%</div></div>
+        <div class="r"><div class="k">장기요양 (건보료의)</div><div class="v">13.14%</div></div>
+        <div class="r"><div class="k">고용보험 (근로자)</div><div class="v">0.9%</div></div>
+      </div>
+      <ul class="bul">
+        <li><b>국민연금은 기준소득월액 상한이 있습니다.</b> 2026년 7월부터 적용되는 상한은 월 659만 원이라, 월 급여가 그보다 많아도 연금 보험료는 31만 원대에서 더 늘지 않습니다.</li>
+        <li><b>건강보험료에는 상한이 사실상 없습니다.</b> 연봉이 높을수록 건강보험·장기요양 부담이 계속 커지는 이유입니다.</li>
+        <li><b>고용보험 0.9%는 근로자 부담분(실업급여)입니다.</b> 사업주가 내는 고용안정·직업능력개발 부담금은 급여에서 빠지지 않습니다.</li>
+      </ul>
+
+      <h2><span class="n">TIP</span>실수령액이 명세서와 조금 다른 이유</h2>
+      <ul class="bul">
+        <li><b>소득세는 연말정산 기준으로 추정했습니다.</b> 회사는 매달 간이세액표로 조금 더 떼고 연말정산에서 돌려주는 구조라, 1~2월 명세서의 소득세가 이 계산보다 조금 많을 수 있습니다.</li>
+        <li><b>연금계좌·보험료 세액공제는 반영하지 않았습니다.</b> 연금저축·IRP에 납입하거나 보장성 보험료를 내면 연말정산에서 세금이 더 줄어듭니다.</li>
+        <li><b>비과세 항목이 늘면 실수령액이 늘어납니다.</b> 식대 외에 차량 유지비·연구활동비 등 회사가 비과세로 인정한 항목이 있다면, 그만큼을 식대 입력란에 더해 보세요.</li>
+        <li><b>부양가족을 한 명 더 올리면</b> 기본공제 150만 원이 늘어 월 소득세가 몇만 원 줄어듭니다. 실제로 부양하는 가족만 넣어야 합니다.</li>
+      </ul>
+
+      <h2><span class="n">FAQ</span>자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary>연봉 5,000만 원이면 월 실수령액이 얼마인가요?</summary>
+          <div class="a">부양가족이 본인뿐이고 식대 비과세 20만 원을 받는다면 <b>월 350만 원대 중반</b>이 나옵니다. 부양가족이 늘거나 비과세 항목이 많으면 조금 더 받습니다. 위 계산기에 5,000만을 넣으면 항목별로 바로 확인할 수 있습니다.</div>
+        </details>
+        <details>
+          <summary>퇴직금 포함 연봉은 왜 실수령액이 더 적나요?</summary>
+          <div class="a">퇴직금 포함으로 계약하면 연봉 총액 안에 퇴직금 1개월분이 들어 있어, 매달 받는 급여가 <b>연봉 ÷ 13</b>이 됩니다. 그래서 4대보험·소득세도 그 적은 급여를 기준으로 계산됩니다.</div>
+        </details>
+        <details>
+          <summary>국민연금 상한이 있으면 고연봉자는 얼마나 덜 내나요?</summary>
+          <div class="a">2026년 7월~2027년 6월 기준 상한은 기준소득월액 659만 원입니다. 월 급여가 700만 원이든 1,000만 원이든 연금 보험료는 659만 원의 4.75%인 <b>약 31만 3천 원</b>이 최대치입니다.</div>
+        </details>
+        <details>
+          <summary>지방소득세는 왜 따로 표시되나요?</summary>
+          <div class="a">소득세의 10%가 지방소득세로 함께 원천징수됩니다. 급여명세서에는 보통 ‘소득세’와 ‘지방소득세’가 나란히 표시되며, 이 계산기도 두 항목을 따로 보여 줍니다.</div>
+        </details>
+        <details>
+          <summary>이 계산기 결과를 믿고 이직 연봉 협상에 써도 되나요?</summary>
+          <div class="a">협상의 기준점으로는 충분하지만, 회사마다 상여·수당 구성, 비과세 항목, 4대보험 신고 방식이 달라 실제 금액은 차이가 납니다. 최종 비교는 <b>세전 연봉</b>과 <b>비과세 항목</b>을 함께 놓고 하세요.</div>
+        </details>
+        <details>
+          <summary>입력한 연봉이 저장되거나 전송되나요?</summary>
+          <div class="a">아니요. 모든 계산은 지금 보고 있는 브라우저 안에서만 이루어지고, 연봉·부양가족 정보는 서버로 보내지 않습니다. 페이지를 새로 고치면 입력값도 사라집니다.</div>
+        </details>
+      </div>
+
+      <div class="disc">
+        <b>※ 안내</b><br>
+        이 계산기는 2026년 4대보험 요율과 소득세법상 근로소득공제·기본공제·기본세율·근로소득세액공제·표준세액공제를 반영한 <b>참고용 추정치</b>입니다. 실제 급여명세서의 공제액은 회사의 급여 규정, 상여·수당 구성, 비과세 신고 내역, 연금계좌 납입, 보험료 정산 등에 따라 달라질 수 있습니다. 정확한 세액은 국세청 홈택스나 회사 급여 담당 부서에서 확인하세요.
+      </div>
+      <p class="updated">최종 확인 2026-12-11 · 매일툴</p>
+    </div>
+
+    <div class="nextup">
+      <div>
+        <h3>이번 달 난방비는 얼마나 나올까요?</h3>
+        <p>면적·난방 방식·단열 상태만 넣으면 겨울 난방비와 절감템 회수 기간이 나옵니다.</p>
+      </div>
+      <a href="heating-calc.html">난방비 계산기 열기 →</a>
+    </div>
+
+    <aside class="ad-wrap" aria-label="광고">
+      <span class="ad-kicker">ADVERTISEMENT</span>
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-brand">
+      <a class="brand" href="../index.html" aria-label="매일툴 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+            <rect width="28" height="28" rx="8" fill="#ffffff"/>
+            <circle cx="10" cy="10" r="2.3" fill="#141a26"/>
+            <circle cx="18" cy="10" r="2.3" fill="#2456d8"/>
+            <circle cx="10" cy="18" r="2.3" fill="#2456d8"/>
+            <circle cx="18" cy="18" r="2.3" fill="#141a26"/>
+          </svg>
+        </span>
+        <span class="brand-name">매일툴</span>
+        <span class="brand-sub">무료 생활 계산기</span>
+      </a>
+      <p class="ftr-about">매일 쓰는 계산기와 변환기를 한곳에 모았습니다. 설치 없이 브라우저에서 바로 쓰고, 입력한 값은 어디에도 남지 않습니다. 광고 수익으로 운영됩니다.</p>
+    </div>
+    <nav aria-label="툴 목록">
+      <h4>Tools</h4>
+      <ul>
+        <li><a href="yearend-card.html">연말정산 카드 소득공제</a></li>
+        <li><a href="salary-calc.html">연봉 실수령액 계산기</a></li>
+        <li><a href="heating-calc.html">겨울 난방비 계산기</a></li>
+        <li><a href="split-bill.html">모임·회식 N빵 정산기</a></li>
+        <li><a href="pyeong-calc.html">평수·단위 변환기</a></li>
+        <li><a href="ai-plan.html">AI 요금제 추천기</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="안내">
+      <h4>Info</h4>
+      <ul>
+        <li><a href="../about.html">서비스 소개</a></li>
+        <li><a href="../privacy.html">개인정보처리방침</a></li>
+        <li><a href="../about.html#contact">문의·제안</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="ftr-base">
+    <span>© 2026 매일툴. 모든 계산 결과는 참고용입니다.</span>
+    <span>입력값은 서버로 전송되지 않습니다.</span>
+  </div>
+</footer>
+
+<script src="../assets/tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var n = MT.n, fmt = MT.fmt, won = MT.won;
+
+  /* ==== CORE:START ==== */
+  /* 2026년 근로자 부담 4대보험 요율 + 근로소득세(연말정산 기준) 추정 */
+  var RATE = {
+    pension: 0.0475,          /* 국민연금 근로자 4.75% (2026.1~) */
+    pensionMin: 410000,       /* 기준소득월액 하한 (2026.7~2027.6) */
+    pensionMax: 6590000,      /* 기준소득월액 상한 */
+    health: 0.03595,          /* 건강보험 근로자 3.595% (총 7.19%) */
+    ltc: 0.1314,              /* 장기요양 = 건강보험료 × 13.14% */
+    employ: 0.009,            /* 고용보험 실업급여 근로자 0.9% */
+    personalDed: 1500000,     /* 기본공제 1인당 150만 원 */
+    standardCredit: 130000    /* 표준세액공제(근로소득자) 13만 원 */
+  };
+
+  var BRACKETS = [
+    { up: 14000000,  rate: 0.06, prog: 0 },
+    { up: 50000000,  rate: 0.15, prog: 1260000 },
+    { up: 88000000,  rate: 0.24, prog: 5760000 },
+    { up: 150000000, rate: 0.35, prog: 15440000 },
+    { up: 300000000, rate: 0.38, prog: 19940000 },
+    { up: 500000000, rate: 0.40, prog: 25940000 },
+    { up: 1000000000, rate: 0.42, prog: 35940000 },
+    { up: Infinity,  rate: 0.45, prog: 65940000 }
+  ];
+
+  function floor10(v) { return Math.floor(v / 10) * 10; }
+
+  function earnedDeduction(gross) { /* 근로소득공제 (한도 2,000만 원) */
+    var d;
+    if (gross <= 5000000) d = gross * 0.7;
+    else if (gross <= 15000000) d = 3500000 + (gross - 5000000) * 0.4;
+    else if (gross <= 45000000) d = 7500000 + (gross - 15000000) * 0.15;
+    else if (gross <= 100000000) d = 12000000 + (gross - 45000000) * 0.05;
+    else d = 14750000 + (gross - 100000000) * 0.02;
+    return Math.min(d, 20000000, gross);
+  }
+
+  function bracketOf(base) {
+    for (var i = 0; i < BRACKETS.length; i++) {
+      if (base <= BRACKETS[i].up) return BRACKETS[i];
+    }
+    return BRACKETS[BRACKETS.length - 1];
+  }
+
+  function earnedCreditLimit(gross) { /* 근로소득세액공제 한도 */
+    if (gross <= 33000000) return 740000;
+    if (gross <= 70000000) return Math.max(660000, 740000 - (gross - 33000000) * 0.008);
+    if (gross <= 120000000) return Math.max(500000, 660000 - (gross - 70000000) * 0.5);
+    return Math.max(200000, 500000 - (gross - 120000000) * 0.5);
+  }
+
+  function salaryCore(input) {
+    var annual = Math.max(0, Number(input.annual) || 0);
+    var nontax = Math.max(0, Number(input.nontax) || 0);
+    var deps = Math.min(6, Math.max(1, Math.round(Number(input.deps) || 1)));
+    var monthlyBase = annual / (input.includeSeverance ? 13 : 12);
+    var monthlyNontax = Math.min(nontax, monthlyBase);
+    var monthlyTaxable = Math.max(0, monthlyBase - monthlyNontax);
+
+    /* 4대보험 (10원 미만 절사) */
+    var pensionBase = Math.min(RATE.pensionMax, Math.max(RATE.pensionMin, Math.floor(monthlyTaxable / 1000) * 1000));
+    if (monthlyTaxable <= 0) pensionBase = 0;
+    var pension = pensionBase > 0 ? floor10(pensionBase * RATE.pension) : 0;
+    var health = floor10(monthlyTaxable * RATE.health);
+    var ltc = floor10(health * RATE.ltc);
+    var employ = floor10(monthlyTaxable * RATE.employ);
+    var insurance = pension + health + ltc + employ;
+
+    /* 연간 소득세 (연말정산 기준 추정) */
+    var grossAnnual = monthlyTaxable * 12;                 /* 총급여 */
+    var earnedIncome = Math.max(0, grossAnnual - earnedDeduction(grossAnnual));
+    var pensionDed = pension * 12;                          /* 연금보험료공제 */
+    var healthDed = (health + ltc) * 12;                    /* 특별소득공제(건강·장기요양) */
+    var personalDed = RATE.personalDed * deps;
+    var taxBase = Math.max(0, earnedIncome - pensionDed - healthDed - personalDed);
+    var b = bracketOf(taxBase);
+    var calcTax = Math.max(0, taxBase * b.rate - b.prog);
+    var earnedCredit = calcTax <= 1300000
+      ? calcTax * 0.55
+      : 715000 + (calcTax - 1300000) * 0.3;
+    earnedCredit = Math.min(earnedCredit, earnedCreditLimit(grossAnnual), calcTax);
+    var standardCredit = Math.min(RATE.standardCredit, Math.max(0, calcTax - earnedCredit));
+    var decidedTax = Math.max(0, calcTax - earnedCredit - standardCredit);
+    var localTax = floor10(decidedTax * 0.1);
+
+    var incomeTaxM = Math.round(decidedTax / 12);
+    var localTaxM = Math.round(localTax / 12);
+    var deductionMonth = insurance + incomeTaxM + localTaxM;
+    var netMonthly = Math.round(monthlyBase - deductionMonth);
+
+    return {
+      valid: annual > 0,
+      annual: annual,
+      monthlyBase: monthlyBase,
+      monthlyNontax: monthlyNontax,
+      monthlyTaxable: monthlyTaxable,
+      grossAnnual: grossAnnual,
+      deps: deps,
+      includeSeverance: !!input.includeSeverance,
+      pensionBase: pensionBase,
+      pension: pension, health: health, ltc: ltc, employ: employ,
+      insurance: insurance,
+      earnedIncome: earnedIncome, taxBase: taxBase, taxBracket: b.rate,
+      calcTax: calcTax, earnedCredit: earnedCredit, standardCredit: standardCredit,
+      decidedTax: decidedTax, localTax: localTax,
+      incomeTaxM: incomeTaxM, localTaxM: localTaxM,
+      deductionMonth: deductionMonth,
+      netMonthly: netMonthly,
+      netAnnual: netMonthly * 12,
+      deductionRate: monthlyBase > 0 ? (deductionMonth / monthlyBase) * 100 : 0
+    };
+  }
+  /* ==== CORE:END ==== */
+
+  var elAnnual = $('annual'), elNontax = $('nontax'), elDeps = $('deps');
+  var includeSeverance = false;
+
+  function readInput() {
+    return {
+      annual: n(elAnnual.value),
+      nontax: n(elNontax.value),
+      deps: n(elDeps.value) || 1,
+      includeSeverance: includeSeverance
+    };
+  }
+
+  function row(name, m, y, base) {
+    var pct = base > 0 ? (m / base) * 100 : 0;
+    return '<tr><td>' + name + '</td><td>' + won(m) + '</td><td>' + won(y) + '</td>' +
+      '<td>' + (m > 0 ? pct.toFixed(1) + '<span class="pct">%</span>' : '—') + '</td></tr>';
+  }
+
+  function render() {
+    var inp = readInput();
+    var r = salaryCore(inp);
+    var base = r.monthlyBase;
+
+    $('netMonthly').innerHTML = fmt(r.netMonthly) + '<span class="cur">원</span>';
+    $('netSub').textContent = r.valid
+      ? '세전 월 ' + won(base) + ' − 공제 ' + won(r.deductionMonth)
+      : '연봉을 입력하면 바로 계산됩니다.';
+    $('kGross').textContent = won(base);
+    $('kIns').textContent = won(r.insurance);
+    $('kTax').textContent = won(r.incomeTaxM + r.localTaxM);
+    $('kDed').textContent = won(r.deductionMonth);
+    $('kYear').textContent = won(r.netAnnual);
+    $('dedRate').textContent = r.valid ? r.deductionRate.toFixed(1) + '%' : '0%';
+
+    if (!r.valid) {
+      $('dedBody').innerHTML = '<tr><td colspan="4" style="text-align:center;color:var(--mut)">연봉을 입력해 주세요.</td></tr>';
+      $('footMonthly').textContent = '0원';
+      $('footAnnual').textContent = '0원';
+      $('footPct').textContent = '0%';
+      $('salNote').className = 'pill-note';
+      $('salNoteText').textContent = '세전 연봉을 입력하면 4대보험·소득세와 실수령액을 계산합니다.';
+    } else {
+      $('dedBody').innerHTML =
+        row('국민연금', r.pension, r.pension * 12, base) +
+        row('건강보험', r.health, r.health * 12, base) +
+        row('장기요양보험', r.ltc, r.ltc * 12, base) +
+        row('고용보험', r.employ, r.employ * 12, base) +
+        row('소득세', r.incomeTaxM, r.decidedTax, base) +
+        row('지방소득세', r.localTaxM, r.localTax, base);
+      $('footMonthly').textContent = won(r.deductionMonth);
+      $('footAnnual').textContent = won(r.deductionMonth * 12);
+      $('footPct').textContent = r.deductionRate.toFixed(1) + '%';
+
+      $('salNote').className = 'pill-note' + (r.deductionRate > 0 ? ' ok' : '');
+      var sev = r.includeSeverance ? '퇴직금 포함(연봉 ÷ 13)' : '퇴직금 별도(연봉 ÷ 12)';
+      $('salNoteText').innerHTML = '<b>연봉 ' + won(r.annual) + ' → 월 실수령 ' + won(r.netMonthly) + '</b> · ' + sev +
+        ' · 부양가족 ' + r.deps + '명(기본공제 ' + fmt(RATE.personalDed * r.deps) + '원)' +
+        ' · 과세표준 ' + won(r.taxBase) + '(' + Math.round(r.taxBracket * 100) + '% 구간). 참고용 추정치입니다.';
+    }
+
+    /* 연봉 구간별 비교 */
+    var targets = [30000000, 40000000, 50000000, 60000000, 80000000, 100000000];
+    var rows = targets.map(function (a) {
+      var x = salaryCore({ annual: a, nontax: inp.nontax, deps: inp.deps, includeSeverance: inp.includeSeverance });
+      var label = a >= 100000000 ? (a / 100000000).toFixed(a % 100000000 === 0 ? 0 : 1) + '억' : (a / 10000) + '만';
+      return '<tr><td>' + label + ' 원</td><td>' + won(x.monthlyBase) + '</td><td><b>' + won(x.netMonthly) + '</b></td><td>' + won(x.netAnnual) + '</td></tr>';
+    });
+    $('cmpBody').innerHTML = rows.join('');
+
+    return r;
+  }
+
+  /* 초기값 */
+  elAnnual.value = '50,000,000';
+  MT.bindComma(elAnnual, render);
+  MT.bindComma(elNontax, render);
+  elDeps.addEventListener('change', render);
+
+  Array.prototype.forEach.call(document.querySelectorAll('#annualPresets .chip'), function (chip) {
+    chip.addEventListener('click', function () {
+      elAnnual.value = fmt(Number(chip.getAttribute('data-annual')));
+      Array.prototype.forEach.call(document.querySelectorAll('#annualPresets .chip'), function (c) {
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      render();
+    });
+  });
+
+  function setSev(incl) {
+    includeSeverance = incl;
+    $('sevExcl').setAttribute('aria-pressed', incl ? 'false' : 'true');
+    $('sevIncl').setAttribute('aria-pressed', incl ? 'true' : 'false');
+    $('sevHelp').textContent = incl
+      ? '연봉 총액에 퇴직금 1개월분이 포함된 경우입니다. 월 급여는 연봉 ÷ 13입니다.'
+      : '연봉과 별도로 퇴직금을 받는 경우입니다. 월 급여는 연봉 ÷ 12입니다.';
+    render();
+  }
+  $('sevExcl').addEventListener('click', function () { setSev(false); });
+  $('sevIncl').addEventListener('click', function () { setSev(true); });
+
+  $('copyBtn').addEventListener('click', function () {
+    var r = render();
+    if (!r.valid) { MT.toast('연봉을 먼저 입력해 주세요.'); elAnnual.focus(); return; }
+    var lines = [];
+    lines.push('💰 연봉 실수령액 계산 (2026년 요율 기준)');
+    lines.push('연봉 ' + won(r.annual) + ' · ' + (r.includeSeverance ? '퇴직금 포함' : '퇴직금 별도'));
+    lines.push('세전 월급 ' + won(r.monthlyBase) + ' (비과세 ' + won(r.monthlyNontax) + ')');
+    lines.push('');
+    lines.push('국민연금 ' + won(r.pension));
+    lines.push('건강보험 ' + won(r.health));
+    lines.push('장기요양 ' + won(r.ltc));
+    lines.push('고용보험 ' + won(r.employ));
+    lines.push('소득세 ' + won(r.incomeTaxM));
+    lines.push('지방소득세 ' + won(r.localTaxM));
+    lines.push('공제 합계 ' + won(r.deductionMonth) + ' (' + r.deductionRate.toFixed(1) + '%)');
+    lines.push('');
+    lines.push('▶ 예상 월 실수령액 ' + won(r.netMonthly));
+    lines.push('▶ 연간 실수령액 ' + won(r.netAnnual));
+    lines.push('');
+    lines.push('참고용 추정치 · 계산: 매일툴');
+    MT.copy(lines.join('\n'));
+  });
+
+  $('resetBtn').addEventListener('click', function () {
+    elAnnual.value = '50,000,000';
+    elNontax.value = '200,000';
+    elDeps.value = '1';
+    Array.prototype.forEach.call(document.querySelectorAll('#annualPresets .chip'), function (c) {
+      c.setAttribute('aria-pressed', 'false');
+    });
+    includeSeverance = false;
+    $('sevExcl').setAttribute('aria-pressed', 'true');
+    $('sevIncl').setAttribute('aria-pressed', 'false');
+    $('sevHelp').textContent = '연봉과 별도로 퇴직금을 받는 경우입니다. 월 급여는 연봉 ÷ 12입니다.';
+    render();
+    elAnnual.focus();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

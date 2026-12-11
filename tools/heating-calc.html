@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>겨울 난방비 &amp; 절감템 계산기 — 월 난방비·회수 기간 | 매일툴</title>
+<meta name="description" content="전용면적·난방 방식·단열 상태만 넣으면 예상 월 난방비가 바로 나오는 무료 계산기. 난방텐트·방풍비닐·문풍지·단열 뽁뽁이 4종의 월 절감액, 겨울철 절감액, 투자 회수 기간까지 표로 비교합니다.">
+<meta name="keywords" content="난방비 계산기, 겨울 난방비, 도시가스 요금 계산, 단열 뽁뽁이 효과, 난방텐트 절감, 방풍비닐, 문풍지, 전기난방 비용, 지역난방 요금">
+<meta name="theme-color" content="#f7f7f3">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="매일툴">
+<meta property="og:title" content="겨울 난방비 &amp; 절감템 계산기 — 매일툴">
+<meta property="og:description" content="면적·난방 방식·단열 상태로 월 난방비 추정, 절감템 4종 회수 기간까지 한 번에.">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "겨울 난방비 & 절감템 계산기",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko-KR",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<style>
+/* 난방비 계산기 전용 */
+.ht .ibox input.txt{text-align:left;font-family:var(--font);font-size:15px;font-weight:600;letter-spacing:0}
+.ht-result .stat.lead{background:linear-gradient(165deg,#fff4ea,#ffffff);border-color:#ffe0c9}
+.ht-result .stat.lead .big{color:#8a3d00}
+.area-row{display:flex;gap:8px;align-items:stretch}
+.area-row .ibox{flex:1 1 auto}
+.area-row .seg{flex:0 0 auto;align-self:stretch}
+.preset-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:8px}
+.preset-row .lbl{font-size:11.5px;font-weight:800;color:var(--mut-2);flex:0 0 100%;margin-bottom:1px}
+.preset-row .chip{padding:6px 11px;font-size:12px}
+.conv{font-size:11.5px;color:var(--mut);margin-top:5px;line-height:1.55}
+.conv b{color:var(--ink-2);font-family:var(--font-num)}
+details.adv{margin-top:18px;border-top:1px dashed var(--line);padding-top:14px}
+details.adv summary{
+  cursor:pointer;font-size:13px;font-weight:900;color:var(--ink-2);list-style:none;
+  display:flex;align-items:center;gap:6px;
+}
+details.adv summary::-webkit-details-marker{display:none}
+details.adv summary::after{content:"＋";font-family:var(--font-num);font-size:13px;color:var(--brand);font-weight:700}
+details.adv[open] summary::after{content:"－"}
+details.adv .adv-body{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:12px}
+details.adv .fld .help{font-size:11px}
+.ded-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:20px 0 6px}
+.ded-head h3{font-size:14px;font-weight:900}
+.ded-head .sum{font-size:12.5px;color:var(--mut);font-weight:700}
+.ded-head .sum b{font-family:var(--font-num);color:var(--ink)}
+table.tbl td.item b{font-weight:900}
+table.tbl td.item .r{display:block;font-size:11px;font-weight:700;color:var(--mut);margin-top:1px}
+table.tbl td.good{color:#0a5f48;font-weight:800}
+table.tbl td.mid{color:var(--brand-ink);font-weight:800}
+.bars{margin-top:14px;display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:96px 1fr 92px;gap:9px;align-items:center;font-size:12px;color:var(--ink-2)}
+.bar .n{font-weight:800;white-space:nowrap}
+.bar .track{height:10px;border-radius:999px;background:var(--paper-2);border:1px solid var(--line);overflow:hidden}
+.bar .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#ffb27a,#e2701f);width:0;transition:width .18s}
+.bar .v{font-family:var(--font-num);font-weight:800;color:var(--ink);text-align:right;white-space:nowrap}
+.ratebox{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 4px}
+.ratebox .r{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 11px}
+.ratebox .r .k{font-size:11px;font-weight:800;color:var(--mut)}
+.ratebox .r .v{font-family:var(--font-num);font-size:14.5px;font-weight:800;color:var(--ink);margin-top:2px}
+@media (max-width:720px){
+  .ratebox{grid-template-columns:1fr 1fr}
+  details.adv .adv-body{grid-template-columns:1fr}
+  .bar{grid-template-columns:84px 1fr 80px;font-size:11.5px}
+}
+@media (max-width:520px){
+  .area-row{flex-wrap:wrap}
+  .area-row .seg{width:100%;justify-content:center}
+  .area-row .seg button{flex:1 1 0}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="../index.html" aria-label="매일툴 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+          <rect width="28" height="28" rx="8" fill="#141a26"/>
+          <circle cx="10" cy="10" r="2.3" fill="#ffffff"/>
+          <circle cx="18" cy="10" r="2.3" fill="#7d9bff"/>
+          <circle cx="10" cy="18" r="2.3" fill="#7d9bff"/>
+          <circle cx="18" cy="18" r="2.3" fill="#ffffff"/>
+        </svg>
+      </span>
+      <span class="brand-name">매일툴</span>
+      <span class="brand-sub">무료 생활 계산기</span>
+    </a>
+    <nav class="hdr-nav" aria-label="주요 메뉴">
+      <a href="../index.html#tools">툴 모아보기</a>
+      <a href="../about.html">소개</a>
+      <a class="hdr-cta" href="../index.html#tools">무료로 쓰기</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap narrow">
+    <div class="page-head">
+      <nav class="crumb" aria-label="위치">
+        <a href="../index.html">홈</a><span class="sep" aria-hidden="true">/</span>
+        <a href="../index.html?cat=life">생활·계산</a><span class="sep" aria-hidden="true">/</span>
+        <span class="here">겨울 난방비 계산기</span>
+      </nav>
+      <h1 class="page-title"><span class="ico" aria-hidden="true">🔥</span>겨울 난방비 &amp; 절감템 계산기</h1>
+      <p class="page-lead">전용면적과 난방 방식, 단열 상태만 넣으면 <b>예상 월 난방비</b>가 나옵니다. 이어서 난방텐트·방풍비닐·문풍지·단열 뽁뽁이 4종의 절감액과 <b>투자 회수 기간</b>을 비교해, 올겨울에 무엇부터 사야 할지 바로 판단하세요.</p>
+      <div class="page-meta">
+        <span class="ok">무료</span>
+        <span>로그인 없음</span>
+        <span>단가 조정 가능</span>
+        <span>입력값 저장 안 함</span>
+      </div>
+    </div>
+
+    <section class="panel ht" aria-labelledby="htTitle">
+      <div class="panel-head">
+        <h2 id="htTitle">우리 집 조건 입력</h2>
+        <span class="hint">겨울철 평균 월 기준</span>
+      </div>
+
+      <div class="fields">
+        <div class="fld wide">
+          <label for="area">전용면적 <span class="opt">집 안 실제 면적 기준</span></label>
+          <div class="area-row">
+            <div class="ibox"><input id="area" type="text" inputmode="decimal" value="24" autocomplete="off"><span class="unit" id="areaUnit">평</span></div>
+            <div class="seg" role="group" aria-label="면적 단위" id="unitSeg">
+              <button type="button" id="unitPyeong" aria-pressed="true">평</button>
+              <button type="button" id="unitSqm" aria-pressed="false">㎡</button>
+            </div>
+          </div>
+          <div class="preset-row" id="areaPresets" aria-label="면적 빠른 선택">
+            <span class="lbl">빠른 선택</span>
+            <button type="button" class="chip" data-pyeong="10">10평</button>
+            <button type="button" class="chip" data-pyeong="18">18평</button>
+            <button type="button" class="chip" data-pyeong="24">24평</button>
+            <button type="button" class="chip" data-pyeong="34">34평</button>
+          </div>
+          <p class="conv" id="areaConv">24평 = <b>79.3㎡</b> · 1평 = 3.3058㎡</p>
+        </div>
+
+        <div class="fld wide">
+          <label id="lblType">난방 방식</label>
+          <div class="chipset" role="group" aria-labelledby="lblType" id="typeChips">
+            <button type="button" class="chip" data-type="gas" aria-pressed="true">도시가스</button>
+            <button type="button" class="chip" data-type="district" aria-pressed="false">지역난방</button>
+            <button type="button" class="chip" data-type="electric" aria-pressed="false">전기난방</button>
+            <button type="button" class="chip" data-type="oil" aria-pressed="false">기름보일러</button>
+          </div>
+          <p class="help" id="typeHelp">도시가스 보일러 · 취사·온수 포함 기준입니다.</p>
+        </div>
+
+        <div class="fld wide">
+          <label id="lblInsul">단열 상태</label>
+          <div class="chipset" role="group" aria-labelledby="lblInsul" id="insulChips">
+            <button type="button" class="chip" data-insul="good" aria-pressed="false">양호</button>
+            <button type="button" class="chip" data-insul="normal" aria-pressed="true">보통</button>
+            <button type="button" class="chip" data-insul="poor" aria-pressed="false">취약</button>
+          </div>
+          <p class="help" id="insulHelp">새 아파트·이중창·단열재 시공이면 양호, 20년 이상 된 집·복도식·바람이 새는 창이면 취약입니다.</p>
+        </div>
+      </div>
+
+      <details class="adv" id="advBox">
+        <summary>단가·기본료 직접 조정 (선택)</summary>
+        <div class="adv-body">
+          <div class="fld">
+            <label for="unitPrice">면적당 단가 <span class="opt">원/㎡·월</span></label>
+            <div class="ibox"><input id="unitPrice" type="text" inputmode="numeric" autocomplete="off"><span class="unit">원</span></div>
+            <p class="help">요금이 인상됐거나 실제 고지서와 맞추고 싶을 때 바꾸세요.</p>
+          </div>
+          <div class="fld">
+            <label for="baseFee">기본료 <span class="opt">원/월</span></label>
+            <div class="ibox"><input id="baseFee" type="text" inputmode="numeric" autocomplete="off"><span class="unit">원</span></div>
+            <p class="help">지역난방·전기난방은 기본료 비중이 큽니다.</p>
+          </div>
+          <div class="fld">
+            <label for="months">겨울 개월 수</label>
+            <select id="months" class="sel">
+              <option value="3">3개월</option>
+              <option value="4" selected>4개월</option>
+            </select>
+            <p class="help">12월~3월이면 4개월, 12월~2월이면 3개월로 보세요.</p>
+          </div>
+        </div>
+        <p class="help" id="advNote" style="margin-top:10px">난방 방식을 바꾸면 단가·기본료가 그 방식의 기본값으로 돌아갑니다.</p>
+      </details>
+
+      <div class="result ht-result" aria-live="polite">
+        <div class="result-grid">
+          <div class="stat lead">
+            <span class="lbl">예상 월 난방비</span>
+            <p class="big" id="monthly">0<span class="cur">원</span></p>
+            <p class="sub" id="monthlySub">면적과 난방 방식을 확인해 주세요.</p>
+          </div>
+          <div class="kv">
+            <div class="row"><span>전용면적</span><b id="kArea">24평</b></div>
+            <div class="row"><span>난방 방식</span><b id="kType">도시가스</b></div>
+            <div class="row"><span>단열 보정</span><b id="kInsul">보통 ×1.00</b></div>
+            <div class="row"><span>면적당 단가</span><b id="kPrice">0원</b></div>
+            <div class="row total"><span>겨울 <span id="kMonths">4</span>개월 합계</span><b id="kSeason">0원</b></div>
+          </div>
+        </div>
+
+        <div class="pill-note" id="htNote">
+          <span class="ic" aria-hidden="true">💡</span>
+          <span id="htNoteText">면적을 입력하면 난방비와 절감템 효과를 계산합니다.</span>
+        </div>
+
+        <div class="ded-head">
+          <h3>절감템 4종 비교</h3>
+          <span class="sum">월 난방비 <b id="baseForSave">0원</b> 기준</span>
+        </div>
+        <div class="tw">
+          <table class="tbl">
+            <thead>
+              <tr><th>절감템</th><th>투자비</th><th>월 절감</th><th>겨울 절감</th><th>회수 기간</th></tr>
+            </thead>
+            <tbody id="itemBody">
+              <tr><td colspan="5" style="text-align:center;color:var(--mut)">면적을 입력해 주세요.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="bars" id="barBox" aria-hidden="true"></div>
+
+        <p class="cmp-note" id="comboNote" style="margin-top:10px;font-size:11.5px;color:var(--mut);line-height:1.6"></p>
+
+        <div class="acts">
+          <button type="button" class="btn full" id="copyBtn">결과 복사하기</button>
+          <button type="button" class="btn ghost" id="resetBtn">초기화</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="ad-wrap" aria-label="광고">
+      <span class="ad-kicker">ADVERTISEMENT</span>
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+
+    <div class="prose">
+      <h2><span class="n">HOW</span>이렇게 쓰세요</h2>
+      <ul class="bul">
+        <li><b>1. 전용면적을 고릅니다.</b> 아파트 24평·34평처럼 익숙한 평수로 넣으면 ㎡로 자동 환산됩니다. ㎡로만 표시된 집은 단위를 ㎡로 바꿔 넣으세요.</li>
+        <li><b>2. 난방 방식을 고릅니다.</b> 도시가스·지역난방·전기난방·기름보일러 중 하나를 누르면 그 방식의 평균 단가가 적용됩니다.</li>
+        <li><b>3. 단열 상태를 고릅니다.</b> 같은 면적이라도 단열이 취약하면 난방비가 25% 정도 더 나옵니다. 결과에서 절감템별 회수 기간을 보고 <b>회수 기간이 짧은 것부터</b> 사면 됩니다.</li>
+      </ul>
+
+      <h2><span class="n">RATE</span>계산에 쓰는 기준</h2>
+      <p>면적 1㎡당 겨울철 월 평균 요금(난방+온수, 기본료 포함)으로 잡았습니다. 실제 고지서와 차이가 나면 위쪽 <b>단가·기본료 직접 조정</b>에서 우리 집 기준으로 바꿔 보세요.</p>
+      <div class="ratebox">
+        <div class="r"><div class="k">도시가스</div><div class="v">2,500원/㎡</div></div>
+        <div class="r"><div class="k">지역난방</div><div class="v">2,150원/㎡</div></div>
+        <div class="r"><div class="k">전기난방</div><div class="v">3,600원/㎡</div></div>
+        <div class="r"><div class="k">기름보일러</div><div class="v">3,200원/㎡</div></div>
+      </div>
+      <ul class="bul">
+        <li><b>지역난방은 단가가 싸도 기본료가 큽니다.</b> 24평 기준 월 2만 원 안팎의 기본료가 붙어, 면적이 작을수록 도시가스보다 비싸질 수 있습니다.</li>
+        <li><b>전기난방은 kWh당 요금이 높아 가장 비쌉니다.</b> 같은 면적이면 도시가스의 1.4배 수준으로 잡았습니다. 심야전기·히트펌프를 쓰면 실제로는 더 낮을 수 있습니다.</li>
+        <li><b>기름보일러는 등유 가격에 따라 크게 흔들립니다.</b> 유가가 오른 해에는 표보다 훨씬 많이 나올 수 있습니다.</li>
+      </ul>
+
+      <h2><span class="n">TIP</span>절감템, 무엇부터 사야 할까</h2>
+      <ul class="bul">
+        <li><b>문풍지가 가장 먼저입니다.</b> 몇 천 원이면 창틀·문틈으로 새는 바람을 막아, 투자 회수 기간이 보통 1개월 안쪽입니다.</li>
+        <li><b>단열 뽁뽁이와 방풍 비닐은 창문 면적이 넓은 집에 효과적입니다.</b> 거실 창이 큰 아파트일수록 절감 폭이 커집니다.</li>
+        <li><b>난방 텐트는 ‘쓰는 방’을 좁히는 도구입니다.</b> 거실 전체를 24도로 올리는 대신 한 방만 20도로 유지하면 절감률이 가장 크지만, 실제로 그 방에서 생활해야 효과가 납니다.</li>
+        <li><b>4종을 모두 써도 절감률이 단순 합계만큼 늘지 않습니다.</b> 이미 막은 틈은 다른 아이템이 또 막을 수 없어서, 표의 절감률을 75% 정도로 깎아 합산했습니다.</li>
+      </ul>
+
+      <h2><span class="n">FAQ</span>자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary>24평 아파트 겨울 난방비는 보통 얼마인가요?</summary>
+          <div class="a">도시가스·보통 단열 기준으로 <b>월 20만 원 안팎</b>으로 잡았습니다. 1월처럼 추운 달은 25만~30만 원까지 오르고, 12월·3월은 그보다 적습니다. 실제 금액은 고지서의 사용량과 요금 단가로 확인하는 게 가장 정확합니다.</div>
+        </details>
+        <details>
+          <summary>왜 ㎡가 아니라 평으로 넣나요?</summary>
+          <div class="a">집을 이야기할 때는 아직 평이 익숙해서입니다. 1평 = 3.3058㎡로 환산해 계산하며, 입력란 아래에 ㎡ 환산값이 함께 표시됩니다. 단위를 ㎡로 바꿔 넣어도 결과는 같습니다.</div>
+        </details>
+        <details>
+          <summary>단열 상태는 어떻게 판단하나요?</summary>
+          <div class="a">창문을 닫아도 커튼이 흔들리거나, 창틀에 손을 대면 찬기가 느껴지면 <b>취약</b>입니다. 이중창·3중창에 단열재 시공이 되어 있으면 <b>양호</b>, 그 중간이면 <b>보통</b>으로 두세요. 취약은 난방비를 25% 더, 양호는 20% 덜 잡습니다.</div>
+        </details>
+        <details>
+          <summary>회수 기간이 1개월이면 무조건 이득인가요?</summary>
+          <div class="a">겨울 안에 투자비를 회수한다는 뜻이라 대체로 이득입니다. 다만 절감률은 집 구조·사용 습관에 따라 달라지고, 아이템을 사도 제대로 붙이지 않으면 효과가 없습니다. 설치 시간과 번거로움도 함께 보세요.</div>
+        </details>
+        <details>
+          <summary>관리비에 난방비가 포함된 집은 어떻게 계산하나요?</summary>
+          <div class="a">관리비에 포함되어 있어도 결국 같은 요금을 나눠 내는 구조입니다. 관리비 고지서의 <b>난방비·급탕비 항목</b>을 보고 단가를 직접 조정해 맞추면, 절감템 효과를 우리 집 기준으로 볼 수 있습니다.</div>
+        </details>
+        <details>
+          <summary>입력한 면적이 저장되거나 전송되나요?</summary>
+          <div class="a">아니요. 계산은 지금 보고 있는 브라우저 안에서만 이루어지고, 면적·난방 방식은 서버로 보내지 않습니다. 페이지를 새로 고치면 입력값도 사라집니다.</div>
+        </details>
+      </div>
+
+      <div class="disc">
+        <b>※ 안내</b><br>
+        이 계산기의 모든 금액은 면적·난방 방식·단열 상태를 기준으로 잡은 <b>참고용 추정치</b>입니다. 실제 난방비는 지역 요금 단가, 사용 시간, 온수 사용량, 외기 온도, 집의 향과 층에 따라 크게 달라집니다. 절감률과 투자비도 일반적인 사용 후기와 판매가를 바탕으로 한 평균값이라, 제품과 설치 환경에 따라 효과가 다를 수 있습니다.
+      </div>
+      <p class="updated">최종 확인 2026-12-11 · 매일툴</p>
+    </div>
+
+    <div class="nextup">
+      <div>
+        <h3>월급에서 얼마가 빠지는지도 궁금하다면</h3>
+        <p>연봉만 넣으면 2026년 4대보험·소득세를 뺀 월 실수령액이 바로 나옵니다.</p>
+      </div>
+      <a href="salary-calc.html">연봉 실수령액 계산기 열기 →</a>
+    </div>
+
+    <aside class="ad-wrap" aria-label="광고">
+      <span class="ad-kicker">ADVERTISEMENT</span>
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-brand">
+      <a class="brand" href="../index.html" aria-label="매일툴 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+            <rect width="28" height="28" rx="8" fill="#ffffff"/>
+            <circle cx="10" cy="10" r="2.3" fill="#141a26"/>
+            <circle cx="18" cy="10" r="2.3" fill="#2456d8"/>
+            <circle cx="10" cy="18" r="2.3" fill="#2456d8"/>
+            <circle cx="18" cy="18" r="2.3" fill="#141a26"/>
+          </svg>
+        </span>
+        <span class="brand-name">매일툴</span>
+        <span class="brand-sub">무료 생활 계산기</span>
+      </a>
+      <p class="ftr-about">매일 쓰는 계산기와 변환기를 한곳에 모았습니다. 설치 없이 브라우저에서 바로 쓰고, 입력한 값은 어디에도 남지 않습니다. 광고 수익으로 운영됩니다.</p>
+    </div>
+    <nav aria-label="툴 목록">
+      <h4>Tools</h4>
+      <ul>
+        <li><a href="yearend-card.html">연말정산 카드 소득공제</a></li>
+        <li><a href="salary-calc.html">연봉 실수령액 계산기</a></li>
+        <li><a href="heating-calc.html">겨울 난방비 계산기</a></li>
+        <li><a href="split-bill.html">모임·회식 N빵 정산기</a></li>
+        <li><a href="pyeong-calc.html">평수·단위 변환기</a></li>
+        <li><a href="ai-plan.html">AI 요금제 추천기</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="안내">
+      <h4>Info</h4>
+      <ul>
+        <li><a href="../about.html">서비스 소개</a></li>
+        <li><a href="../privacy.html">개인정보처리방침</a></li>
+        <li><a href="../about.html#contact">문의·제안</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="ftr-base">
+    <span>© 2026 매일툴. 모든 계산 결과는 참고용입니다.</span>
+    <span>입력값은 서버로 전송되지 않습니다.</span>
+  </div>
+</footer>
+
+<script src="../assets/tools.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var n = MT.n, fmt = MT.fmt, won = MT.won;
+  var PYEONG = 3.305785;
+
+  /* ==== CORE:START ==== */
+  var TYPES = {
+    gas:      { label: '도시가스',   unit: 2500, fee: 1200,  help: '도시가스 보일러 · 취사·온수 포함 기준입니다.' },
+    district: { label: '지역난방',   unit: 2150, fee: 20000, help: '지역난방은 기본료가 커서 면적이 작으면 도시가스보다 비쌀 수 있습니다.' },
+    electric: { label: '전기난방',   unit: 3600, fee: 5000,  help: '전기 패널·라디에이터 기준입니다. 심야전기·히트펌프는 실제로 더 낮습니다.' },
+    oil:      { label: '기름보일러', unit: 3200, fee: 0,     help: '등유 기준입니다. 유가에 따라 실제 금액이 크게 달라집니다.' }
+  };
+  var INSUL = {
+    good:   { label: '양호', f: 0.80, help: '새 아파트·이중창·단열재 시공이면 양호입니다.' },
+    normal: { label: '보통', f: 1.00, help: '새 아파트·이중창·단열재 시공이면 양호, 20년 이상 된 집·복도식·바람이 새는 창이면 취약입니다.' },
+    poor:   { label: '취약', f: 1.25, help: '20년 이상 된 집·복도식·창틀 바람이 새면 취약입니다.' }
+  };
+  /* 절감템: rate = 월 난방비 대비 절감률, cost = 24평 기준 투자비, scale = 면적에 비례하는지 */
+  var ITEMS = [
+    { id: 'tent',   name: '난방 텐트',    rate: 0.12, cost: 45000, scale: false, memo: '쓰는 방을 좁혀 난방 범위를 줄임' },
+    { id: 'film',   name: '방풍 비닐',    rate: 0.06, cost: 20000, scale: true,  memo: '창문·베란다 틈으로 새는 바람 차단' },
+    { id: 'draft',  name: '문풍지',       rate: 0.04, cost: 6000,  scale: true,  memo: '문틈·창틀 틈새 밀봉, 가장 저렴' },
+    { id: 'bubble', name: '단열 뽁뽁이',  rate: 0.10, cost: 30000, scale: true,  memo: '유리로 빠져나가는 복사열 차단' }
+  ];
+
+  function heatingCore(input) {
+    var pyeong = Math.max(0, Number(input.pyeong) || 0);
+    var sqm = pyeong * PYEONG;
+    var t = TYPES[input.type] || TYPES.gas;
+    var insul = INSUL[input.insul] || INSUL.normal;
+    var unit = Number(input.unit) > 0 ? Number(input.unit) : t.unit;
+    var fee = Number(input.fee) >= 0 ? Number(input.fee) : t.fee;
+    var months = Number(input.months) || 4;
+
+    var heatPart = sqm * unit * insul.f;
+    var monthly = heatPart + fee;
+    var valid = pyeong > 0;
+
+    var areaFactor = Math.min(1.8, Math.max(0.6, pyeong / 24));
+    var items = ITEMS.map(function (it) {
+      var cost = Math.round(it.cost * (it.scale ? areaFactor : 1) / 1000) * 1000;
+      var saveMonth = monthly * it.rate;
+      var saveSeason = saveMonth * months;
+      var payback = saveMonth > 0 ? cost / saveMonth : 0;
+      return {
+        id: it.id, name: it.name, memo: it.memo, rate: it.rate,
+        cost: cost, saveMonth: saveMonth, saveSeason: saveSeason, payback: payback
+      };
+    });
+
+    var rateSum = ITEMS.reduce(function (s, i) { return s + i.rate; }, 0);
+    var combRate = Math.min(0.32, rateSum * 0.75);
+    var combMonth = monthly * combRate;
+    var combSeason = combMonth * months;
+    var combCost = items.reduce(function (s, i) { return s + i.cost; }, 0);
+
+    var goodMonthly = sqm * unit * INSUL.good.f + fee;
+
+    return {
+      valid: valid, pyeong: pyeong, sqm: sqm,
+      type: t.label, typeKey: input.type, insul: insul.label, insulFactor: insul.f,
+      unit: unit, fee: fee, months: months,
+      heatPart: heatPart, monthly: monthly, season: monthly * months,
+      items: items, combRate: combRate, combMonth: combMonth, combSeason: combSeason, combCost: combCost,
+      goodMonthly: goodMonthly, insulGain: Math.max(0, monthly - goodMonthly)
+    };
+  }
+  /* ==== CORE:END ==== */
+
+  var state = { unit: 'pyeong', type: 'gas', insul: 'normal', custom: false };
+  var elArea = $('area'), elUnitPrice = $('unitPrice'), elBaseFee = $('baseFee'), elMonths = $('months');
+
+  function pyeongValue() {
+    var v = n(elArea.value);
+    return state.unit === 'pyeong' ? v : v / PYEONG;
+  }
+
+  function syncAdvFields(force) {
+    var t = TYPES[state.type];
+    if (force || !state.custom) {
+      elUnitPrice.value = fmt(t.unit);
+      elBaseFee.value = fmt(t.fee);
+    }
+  }
+
+  function paybackText(p) {
+    if (!(p > 0)) return '—';
+    if (p < 1) return '1개월 이내';
+    if (p < 10) return (Math.round(p * 10) / 10) + '개월';
+    return Math.round(p) + '개월';
+  }
+
+  function render() {
+    var pyeong = pyeongValue();
+    var r = heatingCore({
+      pyeong: pyeong, type: state.type, insul: state.insul,
+      unit: n(elUnitPrice.value), fee: n(elBaseFee.value), months: n(elMonths.value) || 4
+    });
+
+    $('areaConv').innerHTML = pyeong > 0
+      ? (Math.round(pyeong * 10) / 10) + '평 = <b>' + (Math.round(r.sqm * 10) / 10).toLocaleString('ko-KR') + '㎡</b> · 1평 = 3.3058㎡'
+      : '1평 = 3.3058㎡ · ㎡로 입력하려면 단위를 바꾸세요.';
+
+    $('monthly').innerHTML = fmt(r.monthly) + '<span class="cur">원</span>';
+    $('monthlySub').textContent = r.valid
+      ? '면적 ' + (Math.round(r.sqm * 10) / 10) + '㎡ · ' + r.type + ' · 단열 ' + r.insul
+      : '면적을 입력해 주세요.';
+
+    $('kArea').textContent = (Math.round(r.pyeong * 10) / 10) + '평 / ' + Math.round(r.sqm) + '㎡';
+    $('kType').textContent = r.type;
+    $('kInsul').textContent = r.insul + ' ×' + r.insulFactor.toFixed(2);
+    $('kPrice').textContent = won(r.unit) + '/㎡' + (r.fee > 0 ? ' + ' + fmt(r.fee) + '원' : '');
+    $('kMonths').textContent = r.months;
+    $('kSeason').textContent = won(r.season);
+    $('baseForSave').textContent = won(r.monthly);
+
+    if (!r.valid) {
+      $('itemBody').innerHTML = '<tr><td colspan="5" style="text-align:center;color:var(--mut)">면적을 입력해 주세요.</td></tr>';
+      $('barBox').innerHTML = '';
+      $('comboNote').textContent = '';
+      $('htNote').className = 'pill-note';
+      $('htNoteText').textContent = '전용면적과 난방 방식을 확인하면 난방비와 절감템 효과를 계산합니다.';
+      return r;
+    }
+
+    var rows = r.items.map(function (it) {
+      var cls = it.payback > 0 && it.payback <= 1 ? 'good' : 'mid';
+      return '<tr>' +
+        '<td class="item"><b>' + it.name + '</b><span class="r">월 ' + Math.round(it.rate * 100) + '% 절감 · ' + it.memo + '</span></td>' +
+        '<td>' + won(it.cost) + '</td>' +
+        '<td>' + won(it.saveMonth) + '</td>' +
+        '<td>' + won(it.saveSeason) + '</td>' +
+        '<td class="' + cls + '">' + paybackText(it.payback) + '</td>' +
+        '</tr>';
+    });
+    $('itemBody').innerHTML = rows.join('');
+
+    var maxSave = Math.max.apply(null, r.items.map(function (i) { return i.saveMonth; })) || 1;
+    $('barBox').innerHTML = r.items.map(function (it) {
+      var w = Math.max(3, Math.round((it.saveMonth / maxSave) * 100));
+      return '<div class="bar"><span class="n">' + it.name + '</span>' +
+        '<span class="track"><span class="fill" style="width:' + w + '%"></span></span>' +
+        '<span class="v">' + won(Math.round(it.saveMonth)) + '/월</span></div>';
+    }).join('');
+
+    $('comboNote').innerHTML = '4종을 모두 갖추면 월 약 <b>' + won(r.combMonth) + '</b>, 겨울 ' + r.months + '개월 <b>' + won(r.combSeason) +
+      '</b> 절감(중복 효과 반영, 총 투자비 ' + won(r.combCost) + ')입니다. ' +
+      (r.insulGain > 0
+        ? '같은 조건에서 단열이 ‘양호’라면 월 ' + won(r.goodMonthly) + '로, 지금보다 월 <b>' + won(r.insulGain) + '</b> 적습니다.'
+        : '지금은 단열이 양호한 상태라 단열 개선보다 요금제·사용 습관 점검이 효과적입니다.');
+
+    $('htNote').className = 'pill-note';
+    $('htNoteText').innerHTML = '<b>' + r.type + ' · ' + r.insul + ' 단열 ' + (Math.round(r.pyeong * 10) / 10) + '평 기준 월 ' + won(r.monthly) + '</b>' +
+      ' → 겨울 ' + r.months + '개월 약 ' + won(r.season) + '으로 추정됩니다. 회수 기간이 1개월 안쪽인 절감템부터 사면 확실합니다.';
+    return r;
+  }
+
+  /* 면적 단위 전환 */
+  function setUnit(next) {
+    if (next === state.unit) return;
+    var v = n(elArea.value);
+    if (next === 'sqm') elArea.value = v > 0 ? String(Math.round(v * PYEONG * 10) / 10) : '';
+    else elArea.value = v > 0 ? String(Math.round(v / PYEONG * 10) / 10) : '';
+    state.unit = next;
+    $('areaUnit').textContent = next === 'pyeong' ? '평' : '㎡';
+    $('unitPyeong').setAttribute('aria-pressed', next === 'pyeong' ? 'true' : 'false');
+    $('unitSqm').setAttribute('aria-pressed', next === 'sqm' ? 'true' : 'false');
+    render();
+  }
+  $('unitPyeong').addEventListener('click', function () { setUnit('pyeong'); });
+  $('unitSqm').addEventListener('click', function () { setUnit('sqm'); });
+
+  Array.prototype.forEach.call(document.querySelectorAll('#areaPresets .chip'), function (chip) {
+    chip.addEventListener('click', function () {
+      state.unit = 'pyeong';
+      $('areaUnit').textContent = '평';
+      $('unitPyeong').setAttribute('aria-pressed', 'true');
+      $('unitSqm').setAttribute('aria-pressed', 'false');
+      elArea.value = chip.getAttribute('data-pyeong');
+      Array.prototype.forEach.call(document.querySelectorAll('#areaPresets .chip'), function (c) {
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      render();
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('#typeChips .chip'), function (chip) {
+    chip.addEventListener('click', function () {
+      state.type = chip.getAttribute('data-type');
+      Array.prototype.forEach.call(document.querySelectorAll('#typeChips .chip'), function (c) {
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      $('typeHelp').textContent = TYPES[state.type].help;
+      state.custom = false;
+      syncAdvFields(true);
+      render();
+    });
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('#insulChips .chip'), function (chip) {
+    chip.addEventListener('click', function () {
+      state.insul = chip.getAttribute('data-insul');
+      Array.prototype.forEach.call(document.querySelectorAll('#insulChips .chip'), function (c) {
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      $('insulHelp').textContent = INSUL[state.insul].help;
+      render();
+    });
+  });
+
+  MT.bindComma(elUnitPrice, function () { state.custom = true; render(); });
+  MT.bindComma(elBaseFee, function () { state.custom = true; render(); });
+  elArea.addEventListener('input', function () {
+    elArea.value = elArea.value.replace(/[^0-9.]/g, '');
+    render();
+  });
+  elMonths.addEventListener('change', render);
+
+  $('copyBtn').addEventListener('click', function () {
+    var r = render();
+    if (!r.valid) { MT.toast('면적을 먼저 입력해 주세요.'); elArea.focus(); return; }
+    var lines = [];
+    lines.push('🔥 겨울 난방비 계산 (참고용 추정)');
+    lines.push((Math.round(r.pyeong * 10) / 10) + '평(' + Math.round(r.sqm) + '㎡) · ' + r.type + ' · 단열 ' + r.insul);
+    lines.push('▶ 예상 월 난방비 ' + won(r.monthly));
+    lines.push('▶ 겨울 ' + r.months + '개월 ' + won(r.season));
+    lines.push('');
+    lines.push('[절감템별 효과]');
+    r.items.forEach(function (it) {
+      lines.push('· ' + it.name + ' (' + won(it.cost) + '): 월 ' + won(it.saveMonth) + ' / 겨울 ' + won(it.saveSeason) + ' / 회수 ' + paybackText(it.payback));
+    });
+    lines.push('');
+    lines.push('4종 모두: 겨울 ' + won(r.combSeason) + ' 절감 (투자 ' + won(r.combCost) + ')');
+    lines.push('계산: 매일툴');
+    MT.copy(lines.join('\n'));
+  });
+
+  $('resetBtn').addEventListener('click', function () {
+    state.unit = 'pyeong';
+    $('areaUnit').textContent = '평';
+    $('unitPyeong').setAttribute('aria-pressed', 'true');
+    $('unitSqm').setAttribute('aria-pressed', 'false');
+    elArea.value = '24';
+    Array.prototype.forEach.call(document.querySelectorAll('#areaPresets .chip'), function (c) {
+      c.setAttribute('aria-pressed', 'false');
+    });
+    state.type = 'gas';
+    Array.prototype.forEach.call(document.querySelectorAll('#typeChips .chip'), function (c) {
+      c.setAttribute('aria-pressed', c.getAttribute('data-type') === 'gas' ? 'true' : 'false');
+    });
+    $('typeHelp').textContent = TYPES.gas.help;
+    state.insul = 'normal';
+    Array.prototype.forEach.call(document.querySelectorAll('#insulChips .chip'), function (c) {
+      c.setAttribute('aria-pressed', c.getAttribute('data-insul') === 'normal' ? 'true' : 'false');
+    });
+    $('insulHelp').textContent = INSUL.normal.help;
+    elMonths.value = '4';
+    state.custom = false;
+    syncAdvFields(true);
+    render();
+    elArea.focus();
+  });
+
+  syncAdvFields(true);
+  render();
+})();
+</script>
+</body>
+</html>
