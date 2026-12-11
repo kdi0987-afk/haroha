@@ -716,3 +716,182 @@ html.pwa-lock{overflow:hidden}
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
 }
+
+/* =========================================================
+   툴 상세 페이지 3.0 — 메인과 같은 파스텔 배너 · 둥근 카드
+   body[data-theme] 로 툴 색을 지정하면 배너·결과·배지가 함께 바뀝니다.
+   (색상값은 메인의 --mint/--peach/--lav/--sky/--sand 토큰 기준)
+   ========================================================= */
+body[data-theme]{
+  --theme-soft:#E6F6F0; --theme-bg:#EFFAF5; --theme-deep:#2E8E76; --theme-line:#CBEADF;
+  --theme-card1:#EAF8F2; --theme-card2:#DEF3EA;
+}
+body[data-theme="mint"]{
+  --theme-soft:var(--mint-soft); --theme-bg:var(--mint-bg); --theme-deep:var(--mint-d); --theme-line:#CBEADF;
+  --theme-card1:#EAF8F2; --theme-card2:#DEF3EA;
+}
+body[data-theme="peach"]{
+  --theme-soft:var(--peach-soft); --theme-bg:#FFF3EB; --theme-deep:var(--peach); --theme-line:#F5D8C6;
+  --theme-card1:#FFF1E8; --theme-card2:#FDE5D7;
+}
+body[data-theme="lavender"],body[data-theme="lav"]{
+  --theme-soft:var(--lav-soft); --theme-bg:#F4F1FC; --theme-deep:var(--lav); --theme-line:#DCD5F5;
+  --theme-card1:#F2F0FC; --theme-card2:#E8E4FA;
+}
+body[data-theme="sky"]{
+  --theme-soft:var(--sky-soft); --theme-bg:#EEF6FC; --theme-deep:var(--sky); --theme-line:#CFE1F4;
+  --theme-card1:#EEF5FD; --theme-card2:#E1ECFA;
+}
+body[data-theme="sand"]{
+  --theme-soft:var(--sand-soft); --theme-bg:#FBF6EA; --theme-deep:var(--sand); --theme-line:#EADFC5;
+  --theme-card1:#FCF7EE; --theme-card2:#F6EBD6;
+}
+
+/* ---------- 상단 배너 ---------- */
+.page-head .tool-banner{
+  position:relative;overflow:hidden;
+  margin:8px 0 0;padding:26px 30px 28px;
+  border-radius:28px;
+  background:linear-gradient(155deg,var(--theme-card1),var(--theme-card2));
+  border:1.5px solid var(--theme-line);
+  box-shadow:0 22px 46px -40px rgba(31,42,42,.55);
+}
+.tool-banner::before,.tool-banner::after{
+  content:"";position:absolute;border-radius:50%;pointer-events:none;
+  background:rgba(255,255,255,.5);
+}
+.tool-banner::before{width:168px;height:168px;right:-46px;top:-62px}
+.tool-banner::after{width:94px;height:94px;right:74px;bottom:-46px;background:rgba(255,255,255,.34)}
+.tool-banner > *{position:relative;z-index:1}
+.tool-banner .tool-ico{
+  width:46px;height:46px;border-radius:15px;flex:0 0 auto;
+  display:grid;place-items:center;color:var(--theme-deep);
+  background:rgba(255,255,255,.86);
+  box-shadow:0 8px 18px -14px rgba(31,42,42,.5);
+  margin-bottom:12px;
+}
+.tool-banner .tool-ico svg{width:24px;height:24px;display:block}
+.tool-banner .crumb{font-size:12.5px;color:var(--theme-deep);letter-spacing:-0.01em}
+.tool-banner .crumb a{color:var(--theme-deep);font-weight:600;opacity:.82}
+.tool-banner .crumb a:hover{opacity:1;text-decoration:underline;text-underline-offset:3px}
+.tool-banner .crumb .sep{color:var(--theme-deep);opacity:.45}
+.tool-banner .crumb .here{color:var(--ink);font-weight:700}
+.tool-banner .page-title{
+  margin-top:10px;font-family:var(--font-round);font-weight:400;
+  font-size:clamp(26px,3.4vw,38px);line-height:1.22;letter-spacing:-0.01em;color:var(--ink);
+}
+.tool-banner .page-lead{margin-top:10px;font-size:14.8px;line-height:1.72;color:var(--ink-2);max-width:780px;letter-spacing:-0.02em}
+.tool-banner .page-lead b{color:var(--ink);font-weight:700}
+.tool-banner .page-meta{margin-top:16px;gap:6px}
+.tool-banner .page-meta span{
+  background:rgba(255,255,255,.86);border:0;color:var(--theme-deep);
+  font-weight:700;font-size:11.5px;padding:5px 12px;
+}
+.tool-banner .page-meta span.ok{background:#fff;color:var(--theme-deep)}
+
+/* ---------- 둥근 입력 카드 & 크림 입력란 ---------- */
+body[data-theme] .panel{border-radius:22px;border-color:var(--line)}
+body[data-theme] .panel + .panel{margin-top:16px}
+body[data-theme] .panel-head h2{letter-spacing:-0.01em}
+body[data-theme] .panel-head h2::before{
+  content:"";display:inline-block;width:9px;height:9px;border-radius:50%;
+  background:var(--theme-deep);margin-right:9px;vertical-align:2px;opacity:.75;
+}
+body[data-theme] .ibox,body[data-theme] .sel{background:#FBFAF6}
+body[data-theme] .ibox:hover{background:#F7F3EA}
+body[data-theme] .ibox:focus-within,body[data-theme] .sel:focus{background:#fff}
+body[data-theme] .seg{background:#F4F1EA}
+body[data-theme] .seg button[aria-pressed="true"]{color:var(--theme-deep)}
+body[data-theme] .chip:hover{border-color:var(--theme-line);color:var(--theme-deep);background:var(--theme-bg)}
+body[data-theme] .chip[aria-pressed="true"]{background:var(--theme-deep);border-color:var(--theme-deep);color:#fff}
+body[data-theme] .sub-block .sec-no,
+body[data-theme] .section-no{
+  color:var(--theme-deep);background:var(--theme-soft);
+}
+
+/* ---------- 결과 카드 하이라이트 ---------- */
+body[data-theme] .result:not(.mini){
+  margin-top:24px;padding:20px;
+  border:1.5px solid var(--theme-line);border-radius:22px;
+  background:linear-gradient(160deg,var(--theme-bg),#fff 90%);
+}
+body[data-theme] .result:not(.mini) .stat{
+  background:rgba(255,255,255,.82);
+  border-color:var(--theme-line);border-radius:18px;
+}
+body[data-theme] .result:not(.mini) .stat .lbl{color:var(--theme-deep);opacity:1}
+body[data-theme] .result:not(.mini) .stat .big{color:var(--theme-deep)}
+body[data-theme] .result:not(.mini) .pill-note{margin-top:14px}
+body[data-theme] .result:not(.mini) .tw{border-radius:14px}
+/* 한 화면에 계산기가 여러 개인 툴(퍼센트)은 결과 숫자만 테마색으로 */
+body[data-theme] .result.mini .stat{background:var(--theme-bg);border-color:var(--theme-line);border-radius:18px}
+body[data-theme] .result.mini .stat .lbl{color:var(--theme-deep);opacity:1}
+body[data-theme] .result.mini .stat .big{color:var(--theme-deep)}
+body[data-theme] .cell.total .v{color:var(--theme-deep)}
+
+/* 툴 전용 카드(연말정산·AI 요금제·평수)도 같은 곡률·색으로 */
+body[data-theme] .yc{--acc:var(--theme-deep);--acc2:var(--theme-deep)}
+body[data-theme] .yc .yc-card{border-radius:22px;border-color:var(--theme-line)}
+body[data-theme] .yc .yc-inwrap,body[data-theme] .yc .yc-sel{background:#FBFAF6;border-color:var(--line-2)}
+body[data-theme] .yc .yc-inwrap:focus-within,body[data-theme] .yc .yc-sel:focus{background:#fff}
+body[data-theme] .yc .yc-eyebrow{background:var(--theme-soft);border-color:var(--theme-line);color:var(--theme-deep)}
+body[data-theme] .yc #yc-money-card{background:linear-gradient(160deg,var(--theme-bg),#fff 90%);border:1.5px solid var(--theme-line)}
+body[data-theme] .yc #yc-money-card .yc-num{font-family:var(--font-round);font-size:40px;color:var(--theme-deep);letter-spacing:-0.01em}
+body[data-theme] .yc .yc-bar i{background:var(--theme-deep)}
+body[data-theme] .yc .yc-strategy{border-color:var(--theme-line);background:var(--theme-bg)}
+body[data-theme] .yc .yc-str-icon{background:var(--theme-deep)}
+body[data-theme] .yc .yc-badge.yc-ok{background:var(--theme-soft);border-color:var(--theme-line);color:var(--theme-deep)}
+body[data-theme] .yc .yc-gauge-pct{color:var(--theme-deep)}
+body[data-theme] .yc table.yc-tbl tr.yc-final td{background:var(--theme-soft);color:var(--theme-deep)}
+body[data-theme] .yc table.yc-tbl td.yc-rate{color:var(--theme-deep)}
+
+body[data-theme] .aip{--aip-acc:var(--theme-deep);--aip-grn:var(--theme-deep)}
+body[data-theme] .aip .aip-card{border-radius:22px;border-color:var(--theme-line)}
+body[data-theme] .aip .aip-eyebrow{background:var(--theme-soft);border-color:var(--theme-line);color:var(--theme-deep)}
+body[data-theme] .aip .aip-opt{background:#FBFAF6;border-color:var(--line)}
+body[data-theme] .aip .aip-opt:hover,body[data-theme] .aip .aip-opt:focus{background:#fff;border-color:var(--theme-deep)}
+body[data-theme] .aip .aip-rescard{background:linear-gradient(160deg,var(--theme-bg),#fff 92%);border:1.5px solid var(--theme-line);border-radius:22px}
+body[data-theme] .aip .aip-rname em,body[data-theme] .aip .aip-rprice{color:var(--theme-deep)}
+body[data-theme] .aip .aip-tbl td.aip-price{color:var(--theme-deep)}
+
+body[data-theme] .py-result{
+  background:linear-gradient(160deg,var(--theme-bg),#fff 92%);
+  border:1.5px solid var(--theme-line);border-radius:18px;
+}
+body[data-theme] .py-result .txt{color:var(--theme-deep)}
+body[data-theme] .py-tabs{background:#F4F1EA;border-color:var(--line-2)}
+body[data-theme] .py-tabs button[aria-selected="true"]{color:var(--theme-deep)}
+
+/* ---------- 손글씨 한 줄 팁 ---------- */
+.tip-box{
+  margin:22px 0 0;display:flex;gap:14px;align-items:flex-start;
+  background:#FFFEF9;border:1.5px dashed #D8CFA8;border-radius:18px;
+  padding:16px 20px 14px;transform:rotate(-.4deg);
+  box-shadow:0 16px 32px -30px rgba(31,42,42,.55);
+}
+.tip-box .ti{
+  width:34px;height:34px;border-radius:50%;flex:0 0 auto;
+  display:grid;place-items:center;color:var(--theme-deep,#9A7630);
+  background:var(--yellow-soft);
+}
+.tip-box .ti svg{width:18px;height:18px}
+.tip-box .tt{
+  display:block;font-size:11px;font-weight:700;letter-spacing:.04em;
+  color:var(--theme-deep,#9A7630);margin-bottom:1px;
+}
+.tip-box p{font-family:var(--hand);font-size:24px;line-height:1.38;color:var(--ink-2);letter-spacing:0}
+
+@media (max-width:720px){
+  .page-head .tool-banner{padding:20px 20px 22px;border-radius:22px}
+  .tool-banner::before{width:120px;height:120px;right:-38px;top:-46px}
+  .tool-banner::after{width:72px;height:72px;right:40px;bottom:-38px}
+  .tool-banner .tool-ico{width:40px;height:40px;border-radius:13px;margin-bottom:9px}
+  .tool-banner .tool-ico svg{width:21px;height:21px}
+  .tool-banner .page-title{font-size:clamp(24px,6.6vw,28px);margin-top:8px}
+  .tool-banner .page-lead{font-size:14px;line-height:1.68}
+  .tool-banner .page-meta span{font-size:11px;padding:4px 10px}
+  body[data-theme] .result:not(.mini){padding:16px;border-radius:20px}
+  body[data-theme] .yc #yc-money-card .yc-num{font-size:32px}
+  .tip-box{padding:14px 16px 12px;border-radius:16px;transform:none;gap:11px}
+  .tip-box p{font-size:21px}
+}
