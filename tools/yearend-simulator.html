@@ -1030,7 +1030,8 @@ function ysCore(input){
     if (r.donation.amount > 0) parts.push('고향사랑기부 ' + manTxt(r.donation.amount) + ' → ' + manTxt(r.donation.credit));
     if (r.marriage.checked) parts.push('혼인세액공제 50만원');
     html += '<p><b>3. 세액공제</b> — ' + parts.join(', ') + '.</p>';
-    html += '<p><b>4. 결정세액</b> — 산출세액에서 근로소득세액공제와 세액공제' + (r.sme.rate > 0 ? ', 중소기업 감면 ' + manTxt(r.sme.credit) : '') + '을 뺀 금액은 <b>' + manTxt(t.decided) + '</b>이고, 여기에 지방소득세 10%를 더해 환급액을 계산했어요.</p>';
+    var minusTxt = '산출세액에서 근로소득세액공제와 세액공제' + (r.sme.rate > 0 ? ', 중소기업 감면 ' + manTxt(r.sme.credit) + '를' : '를');
+    html += '<p><b>4. 결정세액</b> — ' + minusTxt + ' 뺀 금액은 <b>' + manTxt(t.decided) + '</b>이고, 여기에 지방소득세 10%를 더해 환급액을 계산했어요.</p>';
     html += '<ul class="ref">' +
       '<li>조세특례제한법 제126조의2(신용카드 등) · <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7794" target="_blank" rel="noopener">국세청 연말정산 종합 안내</a></li>' +
       '<li>소득세법 제59조의3(연금계좌) · 제47조(근로소득공제) · 제59조(근로소득세액공제)</li>' +
