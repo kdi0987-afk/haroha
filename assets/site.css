@@ -927,3 +927,212 @@ body[data-theme] .py-tabs button[aria-selected="true"]{color:var(--theme-deep)}
   .tip-box{padding:14px 16px 12px;border-radius:16px;transform:none;gap:11px}
   .tip-box p{font-size:21px}
 }
+
+/* =========================================================
+   3.6 — AI 친구들 (ai-team.html) · 메인 슬림 섹션
+   ========================================================= */
+/* 메인: 함께 만드는 AI 친구들 */
+.ai-strip{padding-top:34px}
+.ai-strip-in{
+  display:flex;align-items:center;gap:18px;flex-wrap:wrap;
+  background:#fff;border:1.5px solid var(--line);border-radius:24px;
+  padding:18px 22px;box-shadow:var(--shadow);
+}
+.ai-strip-faces{display:flex;align-items:center;gap:18px;flex-wrap:wrap;flex:1 1 auto;min-width:0}
+.ai-strip-faces li{display:flex;align-items:center;gap:10px;min-width:0}
+.ai-strip-faces img{
+  width:54px;height:54px;border-radius:18px;object-fit:cover;flex:0 0 auto;
+  background:var(--paper-2);border:2px solid #fff;box-shadow:0 6px 14px -10px rgba(31,42,42,.55);
+}
+.ai-strip-faces b{display:block;font-family:var(--font-round);font-weight:400;font-size:16px;color:var(--ink);line-height:1.2}
+.ai-strip-faces span{display:block;font-size:11.8px;color:var(--mut);letter-spacing:-0.01em;line-height:1.35}
+.ai-strip-cta{
+  flex:0 0 auto;margin-left:auto;display:inline-flex;align-items:center;gap:7px;
+  background:var(--brand);color:#fff;font-weight:700;font-size:13.5px;
+  padding:12px 20px;border-radius:999px;white-space:nowrap;
+  box-shadow:0 3px 0 var(--mint-d);transition:transform .12s ease,box-shadow .12s ease;
+}
+.ai-strip-cta:hover{background:var(--brand);color:#fff;transform:translateY(1px);box-shadow:0 2px 0 var(--mint-d)}
+.ai-strip-cta:active{transform:translateY(3px);box-shadow:0 0 0 var(--mint-d)}
+
+/* ai-team.html 히어로 */
+.ai-hero{
+  position:relative;overflow:hidden;margin-top:26px;
+  display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:26px;
+  background:linear-gradient(100deg,#FBF7F0 30%,#F3F1FD 62%,#E9F7F1);
+  border:1.5px solid var(--line);border-radius:30px;
+  padding:32px 34px;
+}
+.ai-hero::before{
+  content:"";position:absolute;width:260px;height:260px;border-radius:50%;
+  right:-90px;top:-110px;background:rgba(255,255,255,.55);pointer-events:none;
+}
+.ai-hero-copy{position:relative;z-index:1}
+.ai-hero h1{
+  font-family:var(--font-round);font-weight:400;
+  font-size:clamp(28px,3.7vw,42px);line-height:1.26;letter-spacing:-0.01em;
+  margin:14px 0 12px;color:var(--ink);
+}
+.ai-hero h1 .hl{position:relative;z-index:0;white-space:nowrap}
+.ai-hero h1 .hl::after{
+  content:"";position:absolute;left:-2%;right:-2%;bottom:4px;height:13px;
+  background:var(--yellow);opacity:.5;border-radius:6px;z-index:-1;
+}
+.ai-hero .ai-lead{font-size:15.5px;color:var(--ink-2);line-height:1.78;letter-spacing:-0.02em;max-width:520px}
+.ai-hero .ai-lead b{color:var(--ink);font-weight:700}
+.ai-hero-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}
+.ai-hero-chips span{
+  font-size:12px;font-weight:600;color:var(--ink-2);background:rgba(255,255,255,.9);
+  border:1px solid var(--line);border-radius:999px;padding:5px 12px;letter-spacing:-0.01em;
+}
+.ai-hero-art{
+  position:relative;z-index:1;margin:0;border-radius:24px;overflow:hidden;
+  background:#FBF3E7;box-shadow:0 24px 44px -34px rgba(31,42,42,.6);
+  border:2px solid #fff;
+}
+.ai-hero-art img{display:block;width:100%;height:auto}
+
+/* 4인 카드 */
+.ai-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.ai-card{
+  --ac:#6F50DB;--ac-soft:#EFEDFB;--ac-line:#DCD5F5;--ac-bg:#F7F5FE;
+  position:relative;display:flex;flex-direction:column;
+  background:#fff;border:1.5px solid var(--line);border-radius:26px;overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.ai-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift);border-color:var(--ac-line)}
+.ai-card.ac-lav{--ac:#6F50DB;--ac-soft:#EFEDFB;--ac-line:#DCD5F5;--ac-bg:#F8F6FE}
+.ai-card.ac-mint{--ac:#2E8E76;--ac-soft:#E6F6F0;--ac-line:#CBEADF;--ac-bg:#F4FCF8}
+.ai-card.ac-teal{--ac:#1E7A72;--ac-soft:#E2F2EF;--ac-line:#C3E3DD;--ac-bg:#F3FBF9}
+.ai-card.ac-sky{--ac:#3E77B8;--ac-soft:#EAF2FB;--ac-line:#CFE1F4;--ac-bg:#F5FAFE}
+.ai-card-head{
+  display:flex;align-items:center;gap:16px;
+  padding:20px 22px 18px;background:linear-gradient(150deg,var(--ac-bg),#fff 92%);
+  border-bottom:1px solid var(--line);
+}
+.ai-face{
+  flex:0 0 auto;width:92px;height:92px;border-radius:26px;overflow:hidden;
+  background:var(--paper-2);border:3px solid #fff;box-shadow:0 12px 22px -16px rgba(31,42,42,.7);
+}
+.ai-face img{display:block;width:100%;height:100%;object-fit:cover}
+.ai-card-id{min-width:0}
+.ai-role{
+  display:inline-block;font-size:11px;font-weight:700;letter-spacing:-0.01em;
+  color:var(--ac);background:var(--ac-soft);border-radius:999px;padding:4px 11px;
+}
+.ai-card-id h3{
+  margin-top:7px;font-family:var(--font-round);font-weight:400;
+  font-size:25px;line-height:1.22;letter-spacing:-0.01em;color:var(--ink);
+}
+.ai-card-id h3 .sub{font-family:var(--font);font-size:13px;font-weight:600;color:var(--mut);margin-left:6px;letter-spacing:-0.01em}
+.ai-card-body{padding:18px 22px 22px;display:flex;flex-direction:column;gap:14px}
+.ai-one{font-size:14.5px;color:var(--ink-2);line-height:1.7;letter-spacing:-0.02em}
+.ai-one b{color:var(--ac);font-weight:700}
+.ai-lab{
+  display:flex;align-items:center;gap:7px;
+  font-size:11.5px;font-weight:700;letter-spacing:.01em;color:var(--mut);
+}
+.ai-lab::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--ac);opacity:.65}
+.ai-when{display:grid;gap:7px;counter-reset:aiw}
+.ai-when li{
+  position:relative;padding-left:24px;font-size:13.8px;color:var(--ink-2);line-height:1.62;
+  letter-spacing:-0.02em;counter-increment:aiw;
+}
+.ai-when li::before{
+  content:counter(aiw);position:absolute;left:0;top:1px;
+  width:17px;height:17px;border-radius:50%;background:var(--ac-soft);color:var(--ac);
+  font-size:10.5px;font-weight:700;display:grid;place-items:center;
+}
+.ai-ex{display:grid;gap:8px}
+.ai-ex-row{
+  display:flex;align-items:flex-start;gap:10px;
+  background:#FBFAF6;border:1.5px solid var(--line);border-radius:16px;padding:12px 13px;
+  transition:border-color .15s ease,background .15s ease;
+}
+.ai-ex-row:hover{border-color:var(--ac-line);background:#fff}
+.ai-ex-row p{
+  flex:1 1 auto;min-width:0;font-size:13.3px;line-height:1.62;color:var(--ink);
+  letter-spacing:-0.02em;word-break:keep-all;
+}
+.ai-ex-row p::before{content:"“";color:var(--ac);font-weight:700}
+.ai-ex-row p::after{content:"”";color:var(--ac);font-weight:700}
+.ai-copy{
+  flex:0 0 auto;border:0;cursor:pointer;border-radius:999px;
+  background:var(--ac-soft);color:var(--ac);font-size:11.8px;font-weight:700;
+  padding:7px 12px;letter-spacing:-0.01em;white-space:nowrap;line-height:1.2;
+  transition:background .15s ease,color .15s ease,transform .12s ease;
+}
+.ai-copy:hover{background:var(--ac);color:#fff}
+.ai-copy:active{transform:scale(.96)}
+.ai-copy.done{background:var(--ac);color:#fff}
+
+/* 역할 나눔 흐름 */
+.ai-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:6px}
+.ai-step{
+  position:relative;background:#fff;border:1.5px solid var(--line);border-radius:20px;
+  padding:18px 18px 20px;display:flex;flex-direction:column;gap:6px;
+}
+.ai-step .no{
+  font-family:var(--font-round);font-size:13px;color:var(--ac,#6F50DB);
+  background:var(--ac-soft,#EFEDFB);border-radius:999px;padding:3px 10px;align-self:flex-start;
+}
+.ai-step h3{font-family:var(--font-round);font-weight:400;font-size:17px;color:var(--ink);letter-spacing:-0.01em}
+.ai-step p{font-size:12.8px;color:var(--ink-2);line-height:1.6;letter-spacing:-0.02em}
+.ai-step:nth-child(1){--ac:#6F50DB;--ac-soft:#EFEDFB}
+.ai-step:nth-child(2){--ac:#3E77B8;--ac-soft:#EAF2FB}
+.ai-step:nth-child(3){--ac:#1E7A72;--ac-soft:#E2F2EF}
+.ai-step:nth-child(4){--ac:#2E8E76;--ac-soft:#E6F6F0}
+.ai-note{
+  margin-top:18px;display:flex;gap:11px;align-items:flex-start;
+  background:#FFFEF9;border:1.5px dashed #D8CFA8;border-radius:18px;
+  padding:15px 18px;font-size:12.8px;color:var(--ink-2);line-height:1.7;letter-spacing:-0.02em;
+}
+.ai-note b{color:var(--ink)}
+.ai-note .ic{
+  flex:0 0 auto;width:30px;height:30px;border-radius:50%;background:var(--yellow-soft);
+  display:grid;place-items:center;color:var(--amber);
+}
+.ai-note .ic svg{width:16px;height:16px}
+
+@media (max-width:1040px){
+  .ai-hero{grid-template-columns:1fr;padding:26px 24px;gap:18px}
+  .ai-hero-art{max-width:520px}
+  .ai-flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:820px){
+  .ai-grid{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .ai-strip-in{padding:16px;gap:14px;border-radius:20px}
+  .ai-strip-faces{gap:12px}
+  .ai-strip-faces li{width:calc(50% - 6px)}
+  .ai-strip-faces img{width:44px;height:44px;border-radius:14px}
+  .ai-strip-faces b{font-size:14.5px}
+  .ai-strip-faces span{font-size:11px}
+  .ai-strip-cta{margin-left:0;width:100%;justify-content:center;padding:13px 18px}
+  .ai-hero{border-radius:24px;padding:22px 18px}
+  .ai-hero h1{font-size:clamp(26px,7.4vw,32px)}
+  .ai-hero .ai-lead{font-size:14.4px;line-height:1.72}
+  .ai-card-head{padding:16px 16px 14px;gap:13px}
+  .ai-face{width:74px;height:74px;border-radius:22px}
+  .ai-card-id h3{font-size:22px}
+  .ai-card-body{padding:15px 16px 18px;gap:12px}
+  .ai-one{font-size:13.6px}
+  .ai-ex-row{padding:11px 12px}
+  .ai-ex-row p{font-size:12.8px}
+  .ai-copy{padding:6px 10px;font-size:11.2px}
+  .ai-flow{grid-template-columns:1fr}
+  .ai-step{padding:15px 16px 17px}
+}
+
+/* 3.6 — 모바일에서 넓은(wide) 툴 카드 일러스트가 화면을 넘던 문제 보정 */
+@media (max-width:720px){
+  .tool.wide .tool-art{width:84px;height:66px}
+}
+@media (max-width:420px){
+  .tool.wide .tool-art{width:74px;height:58px}
+}
+
+/* 3.6 — 앵커 이동 시 고정 헤더에 제목이 가리지 않도록 */
+.ai-hero,.section{scroll-margin-top:92px}
+@media (max-width:720px){ .ai-hero,.section{scroll-margin-top:78px} }
