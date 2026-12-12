@@ -1024,9 +1024,13 @@ function ysCore(input){
       '<li>기본한도 ' + r.card.baseLimit + '만원(총급여 7,000만원 ' + (r.gross > 7000 ? '초과' : '이하') + ') + 전통시장·대중교통 추가한도 ' + r.card.extraLimit + '만원</li>' +
       '<li>이번 계산: 한도 전 ' + manTxt(r.card.beforeLimit) + ' → 기본 ' + manTxt(r.card.baseDed) + ' + 추가 ' + manTxt(r.card.extraDed) + ' = <b>' + manTxt(r.card.deduction) + '</b></li>' +
     '</ul>';
-    html += '<p><b>2. 과세표준·산출세액</b> — 총급여에서 근로소득공제 ' + manTxt(t.earned) + ', 기본공제 150만원, 국민연금 ' + manTxt(t.pensionIns) + ', 카드 소득공제 ' + manTxt(t.card) + '를 뺐어요. 과세표준 <b>' + manTxt(t.base) + '</b>, 산출세액 <b>' + manTxt(t.amount) + '</b>, 근로소득세액공제 ' + manTxt(t.workCredit) + '.</p>';
-    html += '<p><b>3. 세액공제</b> — 연금계좌 ' + manTxt(r.pension.eligible) + ' × ' + Math.round(r.pension.rate * 100) + '% = ' + manTxt(r.pension.credit) + ', 월세 ' + manTxt(r.rent.base) + ' × ' + Math.round(r.rent.rate * 100) + '% = ' + manTxt(r.rent.credit) + ', 고향사랑기부 ' + manTxt(r.donation.amount) + ' → ' + manTxt(r.donation.credit) + ', 혼인 ' + manTxt(r.marriage.credit) + '.</p>';
-    html += '<p><b>4. 결정세액</b> — 산출세액에서 근로소득세액공제와 세액공제, 중소기업 감면(' + manTxt(r.sme.credit) + ')을 뺀 금액은 <b>' + manTxt(t.decided) + '</b>이고, 여기에 지방소득세 10%를 더해 환급액을 계산했어요.</p>';
+    html += '<p><b>2. 과세표준·산출세액</b> — 총급여에서 근로소득공제 ' + manTxt(t.earned) + ', 기본공제 150만원, 국민연금 ' + manTxt(t.pensionIns) + ', 카드 소득공제 ' + manTxt(t.card) + '을 뺐어요. 과세표준 <b>' + manTxt(t.base) + '</b>, 산출세액 <b>' + manTxt(t.amount) + '</b>, 근로소득세액공제 ' + manTxt(t.workCredit) + '.</p>';
+    var parts = ['연금계좌 ' + manTxt(r.pension.eligible) + ' × ' + Math.round(r.pension.rate * 100) + '% = ' + manTxt(r.pension.credit)];
+    if (r.rent.eligible && r.rent.base > 0) parts.push('월세 ' + manTxt(r.rent.base) + ' × ' + Math.round(r.rent.rate * 100) + '% = ' + manTxt(r.rent.credit));
+    if (r.donation.amount > 0) parts.push('고향사랑기부 ' + manTxt(r.donation.amount) + ' → ' + manTxt(r.donation.credit));
+    if (r.marriage.checked) parts.push('혼인세액공제 50만원');
+    html += '<p><b>3. 세액공제</b> — ' + parts.join(', ') + '.</p>';
+    html += '<p><b>4. 결정세액</b> — 산출세액에서 근로소득세액공제와 세액공제' + (r.sme.rate > 0 ? ', 중소기업 감면 ' + manTxt(r.sme.credit) : '') + '을 뺀 금액은 <b>' + manTxt(t.decided) + '</b>이고, 여기에 지방소득세 10%를 더해 환급액을 계산했어요.</p>';
     html += '<ul class="ref">' +
       '<li>조세특례제한법 제126조의2(신용카드 등) · <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7794" target="_blank" rel="noopener">국세청 연말정산 종합 안내</a></li>' +
       '<li>소득세법 제59조의3(연금계좌) · 제47조(근로소득공제) · 제59조(근로소득세액공제)</li>' +
