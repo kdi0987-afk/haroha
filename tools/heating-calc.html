@@ -7,7 +7,7 @@
 <meta name="google-site-verification" content="lYgCGZfiaIOv0V4HuaJ-5FvDCjOPNpDJMG3eLB77DM0" />
 <meta name="naver-site-verification" content="badabd0d2382ff455877fc1efe81e4b629bf1829" />
 <title>겨울 난방비 &amp; 절감템 계산기 — 월 난방비·회수 기간 | 하루툴</title>
-<meta name="description" content="면적·난방 방식·단열로 겨울 난방비를 추정하고 절감템 4종 회수 기간까지 비교하는 계산기.">
+<meta name="description" content="전용면적과 난방 방식, 단열 상태만 넣으면 겨울 예상 월 난방비가 나와요. 난방텐트·방풍비닐·문풍지·단열 뽁뽁이 4종의 절감액과 투자 회수 기간까지 비교해, 무엇부터 사면 좋을지 알려 드립니다.">
 <meta name="keywords" content="하루툴, 하루툴 계산기, harutool, 난방비 계산기, 겨울 난방비, 도시가스 요금 계산, 단열 뽁뽁이 효과, 난방텐트 절감, 방풍비닐, 문풍지, 전기난방 비용, 지역난방 요금">
 <meta name="theme-color" content="#FBFAF6">
 <meta name="color-scheme" content="light">
@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Pen+Script&display=swap">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=3.6">
+<link rel="stylesheet" href="../assets/site.css?v=3.7">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" sizes="180x180">
 <meta name="mobile-web-app-capable" content="yes">
@@ -95,6 +95,89 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:600}
   .area-row .seg button{flex:1 1 0}
 }
 </style>
+<!-- structured-data:breadcrumb+faq -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "하루툴",
+          "item": "https://harutool.kr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "생활·계산",
+          "item": "https://harutool.kr/index.html?cat=life"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "겨울 난방비 계산기"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "단가·기본료 직접 조정 (선택)",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "면적당 단가 원/㎡·월 원 요금이 인상됐거나 실제 고지서와 맞추고 싶을 때 바꾸세요. 기본료 원/월 원 지역난방·전기난방은 기본료 비중이 큽니다. 겨울 개월 수 3개월 4개월 12월~3월이면 4개월, 12월~2월이면 3개월로 보세요. 난방 방식을 바꾸면 단가·기본료가 그 방식의 기본값으로 돌아갑니다. 예상 월 난방비 0원 면적과 난방 방식을 확인해 주세요. 전용면적24평 난방 방식도시가스 단열 보정보통 ×1.00 면적당 단가0원 겨울 4개월 합계0원 면적을 입력하면 난방비와 절감템 효과를 계산합니다. 절감템 4종 비교 월 난방비 0원 기준 절감템투자비월 절감겨울 절감회수 기간 면적을 입력해 주세요. 결과 복사하기 초기화 한 줄 팁 절감템은 비싼 것보다 '한 겨울이면 본전'인 만 원대부터 사는 게 순서예요. AD 광고 영역 애드센스 승인 후 자동으로 표시됩니다 HOW이렇게 쓰세요 1. 전용면적을 고릅니다. 아파트 24평·34평처럼 익숙한 평수로 넣으면 ㎡로 자동 환산됩니다. ㎡로만 표시된 집은 단위를 ㎡로 바꿔 넣으세요. 2. 난방 방식을 고릅니다. 도시가스·지역난방·전기난방·기름보일러 중 하나를 누르면 그 방식의 평균 단가가 적용됩니다. 3. 단열 상태를 고릅니다. 같은 면적이라도 단열이 취약하면 난방비가 25% 정도 더 나옵니다. 결과에서 절감템별 회수 기간을 보고 회수 기간이 짧은 것부터 사면 됩니다. RATE계산에 쓰는 기준 면적 1㎡당 겨울철 월 평균 요금(난방+온수, 기본료 포함)으로 잡았습니다. 실제 고지서와 차이가 나면 위쪽 단가·기본료 직접 조정에서 우리 집 기준으로 바꿔 보세요. 도시가스2,500원/㎡ 지역난방2,150원/㎡ 전기난방3,600원/㎡ 기름보일러3,200원/㎡ 지역난방은 단가가 싸도 기본료가 큽니다. 24평 기준 월 2만 원 안팎의 기본료가 붙어, 면적이 작을수록 도시가스보다 비싸질 수 있습니다. 전기난방은 kWh당 요금이 높아 가장 비쌉니다. 같은 면적이면 도시가스의 1.4배 수준으로 잡았습니다. 심야전기·히트펌프를 쓰면 실제로는 더 낮을 수 있습니다. 기름보일러는 등유 가격에 따라 크게 흔들립니다. 유가가 오른 해에는 표보다 훨씬 많이 나올 수 있습니다. TIP절감템, 무엇부터 사야 할까 문풍지가 가장 먼저입니다. 몇 천 원이면 창틀·문틈으로 새는 바람을 막아, 투자 회수 기간이 보통 1개월 안쪽입니다. 단열 뽁뽁이와 방풍 비닐은 창문 면적이 넓은 집에 효과적입니다. 거실 창이 큰 아파트일수록 절감 폭이 커집니다. 난방 텐트는 ‘쓰는 방’을 좁히는 도구입니다. 거실 전체를 24도로 올리는 대신 한 방만 20도로 유지하면 절감률이 가장 크지만, 실제로 그 방에서 생활해야 효과가 납니다. 4종을 모두 써도 절감률이 단순 합계만큼 늘지 않습니다. 이미 막은 틈은 다른 아이템이 또 막을 수 없어서, 표의 절감률을 75% 정도로 깎아 합산했습니다. FAQ자주 묻는 질문 24평 아파트 겨울 난방비는 보통 얼마인가요? 도시가스·보통 단열 기준으로 월 20만 원 안팎으로 잡았습니다. 1월처럼 추운 달은 25만~30만 원까지 오르고, 12월·3월은 그보다 적습니다. 실제 금액은 고지서의 사용량과 요금 단가로 확인하는 게 가장 정확합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "왜 ㎡가 아니라 평으로 넣나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "집을 이야기할 때는 아직 평이 익숙해서입니다. 1평 = 3.3058㎡로 환산해 계산하며, 입력란 아래에 ㎡ 환산값이 함께 표시됩니다. 단위를 ㎡로 바꿔 넣어도 결과는 같습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "단열 상태는 어떻게 판단하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "창문을 닫아도 커튼이 흔들리거나, 창틀에 손을 대면 찬기가 느껴지면 취약입니다. 이중창·3중창에 단열재 시공이 되어 있으면 양호, 그 중간이면 보통으로 두세요. 취약은 난방비를 25% 더, 양호는 20% 덜 잡습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "회수 기간이 1개월이면 무조건 이득인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "겨울 안에 투자비를 회수한다는 뜻이라 대체로 이득입니다. 다만 절감률은 집 구조·사용 습관에 따라 달라지고, 아이템을 사도 제대로 붙이지 않으면 효과가 없습니다. 설치 시간과 번거로움도 함께 보세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "관리비에 난방비가 포함된 집은 어떻게 계산하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "관리비에 포함되어 있어도 결국 같은 요금을 나눠 내는 구조입니다. 관리비 고지서의 난방비·급탕비 항목을 보고 단가를 직접 조정해 맞추면, 절감템 효과를 우리 집 기준으로 볼 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "입력한 면적이 저장되거나 전송되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 계산은 지금 보고 있는 브라우저 안에서만 이루어지고, 면적·난방 방식은 서버로 보내지 않습니다. 페이지를 새로 고치면 입력값도 사라집니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body data-theme="peach">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -134,7 +217,7 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:600}
         <span class="here">겨울 난방비 계산기</span>
       </nav>
       <h1 class="page-title">겨울 난방비 &amp; 절감템 계산기</h1>
-      <p class="page-lead">전용면적과 난방 방식, 단열 상태만 넣으면 <b>예상 월 난방비</b>가 나옵니다. 이어서 난방텐트·방풍비닐·문풍지·단열 뽁뽁이 4종의 절감액과 <b>투자 회수 기간</b>을 비교해, 올겨울에 무엇부터 사야 할지 바로 판단하세요.</p>
+      <p class="page-lead">전용면적과 난방 방식, 단열 상태만 넣으면 <b>예상 월 난방비</b>가 나와요. 이어서 난방텐트·방풍비닐·문풍지·단열 뽁뽁이 4종의 절감액과 <b>투자 회수 기간</b>을 같이 보여 드려서, 올겨울에 무엇부터 사면 좋을지 바로 판단할 수 있어요.</p>
       <div class="page-meta">
         <span class="ok">무료</span>
         <span>로그인 없음</span>
@@ -147,7 +230,7 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:600}
     <section class="panel ht" aria-labelledby="htTitle">
       <div class="panel-head">
         <h2 id="htTitle">우리 집 조건 입력</h2>
-        <span class="hint">겨울철 평균 월 기준</span>
+        <span class="hint">겨울 한 달 평균으로 계산해요</span>
       </div>
 
       <div class="fields">
@@ -248,7 +331,7 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:600}
               <tr><th>절감템</th><th>투자비</th><th>월 절감</th><th>겨울 절감</th><th>회수 기간</th></tr>
             </thead>
             <tbody id="itemBody">
-              <tr><td colspan="5" style="text-align:center;color:var(--mut)">면적을 입력해 주세요.</td></tr>
+              <tr><td colspan="5" style="text-align:center;color:var(--mut)">면적을 넣으면 여기에 채워져요.</td></tr>
             </tbody>
           </table>
         </div>
@@ -258,8 +341,8 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:600}
         <p class="cmp-note" id="comboNote" style="margin-top:10px;font-size:11.5px;color:var(--mut);line-height:1.6"></p>
 
         <div class="acts">
-          <button type="button" class="btn full" id="copyBtn">결과 복사하기</button>
-          <button type="button" class="btn ghost" id="resetBtn">초기화</button>
+          <button type="button" class="btn full" id="copyBtn">결과 복사</button>
+          <button type="button" class="btn ghost" id="resetBtn">다시 입력</button>
         </div>
       </div>
     </section>
@@ -342,8 +425,17 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:600}
         <b>※ 안내</b><br>
         이 계산기의 모든 금액은 면적·난방 방식·단열 상태를 기준으로 잡은 <b>참고용 추정치</b>입니다. 실제 난방비는 지역 요금 단가, 사용 시간, 온수 사용량, 외기 온도, 집의 향과 층에 따라 크게 달라집니다. 절감률과 투자비도 일반적인 사용 후기와 판매가를 바탕으로 한 평균값이라, 제품과 설치 환경에 따라 효과가 다를 수 있습니다.
       </div>
-      <p class="updated">최종 확인 2026-12-11 · 하루툴</p>
+      <p class="updated">2026-12-12에 다시 확인했어요 · 하루툴</p>
     </div>
+
+    <nav class="related" aria-label="관련 계산기">
+      <h3>이것도 같이 보면 좋아요</h3>
+      <ul>
+        <li><a href="pyeong-calc.html">평수·단위 변환기</a><span>전용면적 ㎡를 평으로</span></li>
+        <li><a href="salary-calc.html">연봉 실수령액 계산기</a><span>월급에서 얼마 남는지</span></li>
+        <li><a href="split-bill.html">모임·회식 N빵 정산기</a><span>관리비 나눌 때</span></li>
+      </ul>
+    </nav>
 
     <div class="nextup">
       <div>
@@ -533,7 +625,7 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:600}
     $('baseForSave').textContent = won(r.monthly);
 
     if (!r.valid) {
-      $('itemBody').innerHTML = '<tr><td colspan="5" style="text-align:center;color:var(--mut)">면적을 입력해 주세요.</td></tr>';
+      $('itemBody').innerHTML = '<tr><td colspan="5" style="text-align:center;color:var(--mut)">면적을 넣으면 여기에 채워져요.</td></tr>';
       $('barBox').innerHTML = '';
       $('comboNote').textContent = '';
       $('htNote').className = 'pill-note';
@@ -636,7 +728,7 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:600}
 
   $('copyBtn').addEventListener('click', function () {
     var r = render();
-    if (!r.valid) { MT.toast('면적을 먼저 입력해 주세요.'); elArea.focus(); return; }
+    if (!r.valid) { MT.toast('면적을 먼저 넣어 주세요.'); elArea.focus(); return; }
     var lines = [];
     lines.push('겨울 난방비 계산 (참고용 추정)');
     lines.push((Math.round(r.pyeong * 10) / 10) + '평(' + Math.round(r.sqm) + '㎡) · ' + r.type + ' · 단열 ' + r.insul);

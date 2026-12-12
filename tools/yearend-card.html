@@ -7,7 +7,7 @@
 <meta name="google-site-verification" content="lYgCGZfiaIOv0V4HuaJ-5FvDCjOPNpDJMG3eLB77DM0" />
 <meta name="naver-site-verification" content="badabd0d2382ff455877fc1efe81e4b629bf1829" />
 <title>연말정산 카드 소득공제 계산기 — 25% 문턱·예상 환급액 — 하루툴</title>
-<meta name="description" content="카드 사용액만 넣으면 연말정산 소득공제와 예상 환급액이 바로. 25% 문턱 계산 무료 계산기.">
+<meta name="description" content="12월 카드값, 소득공제는 얼마나 될까요. 총급여와 카드 사용액만 넣으면 25% 문턱 달성률과 예상 소득공제·환급액, 남은 12월에 어떤 카드를 써야 유리한지까지 바로 나옵니다. 2026년 공제율 기준 무료 계산기.">
 <meta name="keywords" content="하루툴, 하루툴 계산기, harutool, 연말정산 계산기, 카드 소득공제, 신용카드 공제, 체크카드 공제, 25% 문턱, 13월의 월급, 절세">
 <meta name="theme-color" content="#FBFAF6">
 <meta name="color-scheme" content="light">
@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Pen+Script&display=swap">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=3.6">
+<link rel="stylesheet" href="../assets/site.css?v=3.7">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" sizes="180x180">
 <meta name="mobile-web-app-capable" content="yes">
@@ -158,6 +158,81 @@
   .yc .yc-btn{min-width:0}
 }
 </style>
+<!-- structured-data:breadcrumb+faq -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "하루툴",
+          "item": "https://harutool.kr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "금융·세금",
+          "item": "https://harutool.kr/index.html?cat=finance"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "연말정산 카드 소득공제"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "제 카드값은 1,800만원인데 공제는 왜 200만원도 안 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "소득공제는 사용액 전체가 아니라 총급여의 25%를 넘는 금액에만 적용됩니다. 총급여 5,000만원이면 1,250만원까지는 공제 대상이 아니고, 그 초과분에만 공제율(신용 15%·체크 30%·전통시장·대중교통 40%)을 곱합니다. 여기에 기본한도(총급여 7,000만원 이하 300만원)가 한 번 더 걸립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "신용카드와 체크카드, 결국 뭐가 유리한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "소득공제만 보면 체크카드·현금영수증(30%)이 신용카드(15%)의 두 배입니다. 다만 문턱(총급여 25%)을 채우는 구간은 어차피 공제에서 빠지므로, 문턱까지는 신용카드로, 넘긴 뒤부터는 체크카드·현금영수증으로 쓰는 조합이 공제 손실이 가장 적습니다. 신용카드 포인트·할인 혜택이 큰 경우에는 그 가치까지 함께 따져 보세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "전통시장·대중교통 40%는 한도가 따로 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 기본한도(300만원/250만원)를 넘는 금액 중 전통시장·대중교통(그리고 총급여 7,000만원 이하자는 문화체육) 사용분 공제액을 추가로 최대 300만원(총급여 7,000만원 초과자는 200만원)까지 더 공제합니다. 이 계산기는 추가한도까지 반영해 계산합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "부양가족이 있으면 한도가 늘어나나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 부양자녀가 있으면 기본한도가 올라갑니다(자녀 1명 350만원·2명 이상 400만원, 총급여 7,000만원 이하 기준). 이 계산기는 자녀가 없는 경우(300만원/250만원)를 기준으로 계산하므로, 자녀가 있다면 실제 공제액은 계산 결과보다 커질 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "정확한 금액은 어디서 확인하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "국세청 홈택스(손택스)의 연말정산 미리보기에서 국세청이 수집한 카드 사용액과 예상 세액을 확인할 수 있습니다. 카드사·국세청 자료는 다음 해 1월에 확정되므로, 이 계산기는 12월 중 의사결정용으로 쓰고 최종 금액은 홈택스에서 확인하세요."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body data-theme="sky">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -197,7 +272,7 @@
         <span class="here">연말정산 카드 소득공제</span>
       </nav>
       <h1 class="page-title">연말정산 카드 소득공제 계산기</h1>
-      <p class="page-lead">12월만 되면 카드값은 쌓이는데, 정작 내 소득공제가 얼마인지 모르는 경우가 많습니다. 총급여와 카드 사용액만 넣으면 25% 문턱을 넘었는지, 예상 환급액이 얼마인지, 남은 12월에 어떤 카드를 써야 유리한지 바로 나옵니다.</p>
+      <p class="page-lead">12월만 되면 카드값은 쌓이는데, 정작 내 소득공제가 얼마인지 모르는 경우가 많아요. 총급여와 카드 사용액만 넣으면 25% 문턱을 넘었는지, 예상 환급액이 얼마인지, 남은 12월엔 어떤 카드를 써야 유리한지까지 바로 나와요.</p>
       <div class="page-meta">
         <span class="ok">2026년 귀속 기준</span>
         <span>조특법 §126의2</span>
@@ -247,8 +322,8 @@
         <p class="yc-hint">전통시장·대중교통 사용액은 <b>신용·체크카드 사용액과 겹치지 않게</b> 따로 넣어 주세요. 이미 위 사용액에 포함해 적었다면 0으로 두시면 됩니다.</p>
 
         <div class="yc-acts">
-          <button type="button" class="yc-btn" id="yc-run">계산하기</button>
-          <button type="button" class="yc-btn yc-ghost" id="yc-reset">초기화</button>
+          <button type="button" class="yc-btn" id="yc-run">계산해 보기</button>
+          <button type="button" class="yc-btn yc-ghost" id="yc-reset">다시 입력</button>
         </div>
         <div class="yc-presets">
           <button type="button" class="yc-chip" data-gross="3000">총급여 3,000만</button>
@@ -353,6 +428,15 @@
         <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
       </div>
     </aside>
+
+    <nav class="related" aria-label="관련 계산기">
+      <h3>이것도 같이 보면 좋아요</h3>
+      <ul>
+        <li><a href="rent-tax.html">월세 세액공제 계산기</a><span>월세 낸 만큼 돌려받기</span></li>
+        <li><a href="pension-tax.html">연금저축·IRP 세액공제 계산기</a><span>연 900만 원까지 공제</span></li>
+        <li><a href="yearend-checklist.html">연말 마감 혜택 체크리스트</a><span>12월 31일 전에 챙길 6가지</span></li>
+      </ul>
+    </nav>
 
     <div class="nextup">
       <div>
@@ -599,7 +683,7 @@ function ycCore(input){
       sc.className = 'yc-card yc-strategy yc-strategy-off';
       list.className = 'yc-list yc-list-off';
       icon.textContent = '✏️';
-      title.textContent = '총급여를 입력해 주세요';
+      title.textContent = '총급여를 넣으면 바로 계산돼요';
       body.innerHTML = '총급여(비과세 제외)를 넣으면 문턱·공제액·전략이 한 번에 계산됩니다.';
       list.innerHTML = '<li>급여명세서나 근로소득 원천징수영수증의 <b>총급여</b> 금액을 넣으시면 됩니다.</li>';
     }

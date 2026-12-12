@@ -7,7 +7,7 @@
 <meta name="google-site-verification" content="lYgCGZfiaIOv0V4HuaJ-5FvDCjOPNpDJMG3eLB77DM0" />
 <meta name="naver-site-verification" content="badabd0d2382ff455877fc1efe81e4b629bf1829" />
 <title>퍼센트 · 할인율 · 부가세 계산기 — 1초 계산 | 하루툴</title>
-<meta name="description" content="퍼센트·할인율·부가세(10%)를 한 화면에서 바로. 금액과 숫자만 넣으면 1초 만에 계산됩니다.">
+<meta name="description" content="금액의 몇 %인지, 할인가는 얼마인지, 부가세 포함 금액은 얼마인지 한 화면에서 바로. 할인율은 할인가에서 거꾸로 계산되고, 부가세도 공급가액과 합계를 양방향으로 계산하는 무료 퍼센트 계산기입니다.">
 <meta name="keywords" content="하루툴, 하루툴 계산기, harutool, 퍼센트 계산기, 할인율 계산기, 부가세 계산기, VAT 계산, 부가세 포함 금액, 할인가 계산, 몇 프로 계산, 공급가액 역산, 세금계산서 부가세">
 <meta name="theme-color" content="#FBFAF6">
 <meta name="color-scheme" content="light">
@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Pen+Script&display=swap">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="../assets/site.css?v=3.6">
+<link rel="stylesheet" href="../assets/site.css?v=3.7">
 <link rel="manifest" href="../manifest.webmanifest">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" sizes="180x180">
 <meta name="mobile-web-app-capable" content="yes">
@@ -71,6 +71,89 @@
   .pc .grid2,.pc .grid3{grid-template-columns:1fr}
 }
 </style>
+<!-- structured-data:breadcrumb+faq -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "하루툴",
+          "item": "https://harutool.kr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "금융·세금",
+          "item": "https://harutool.kr/index.html?cat=finance"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "퍼센트·할인·부가세"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "89,000원에서 30% 할인하면 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "89,000 × 0.7 = 62,300원입니다. 아낀 금액은 26,700원입니다. 위 02번 칸에서 정가와 할인율만 바꾸면 바로 확인됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "62,300원짜리인데 몇 % 할인인지 모르겠어요.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "‘할인가 → 할인율’로 바꾸고 정가 89,000원, 할인가 62,300원을 넣으면 30%가 나옵니다. 계산식은 (89,000 − 62,300) ÷ 89,000 × 100입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "부가세 포함 110,000원이면 공급가액은 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "110,000 ÷ 1.1 = 100,000원이고 부가세는 10,000원입니다. ‘합계 → 공급가액’ 칸에 110,000을 넣으면 두 값이 함께 나옵니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "부가세율이 10%가 아닌 경우도 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "일반 과세 대상 재화·용역은 10%입니다. 면세 품목(농산물·도서 등)은 부가세가 없고, 간이과세자의 경우 업종에 따라 다른 부가세율이 적용됩니다. 이 계산기는 표준 10% 기준입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "계산 결과를 카톡으로 보낼 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "각 칸의 ‘복사하기’ 버튼을 누르면 금액과 계산식이 정리된 문구가 복사됩니다. 카카오톡·문자·메일에 그대로 붙여넣으면 됩니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "입력한 금액이 저장되거나 전송되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아니요. 모든 계산은 지금 보고 있는 브라우저 안에서만 이루어지고, 금액은 서버로 보내지 않습니다. 페이지를 새로 고치면 입력값도 사라집니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body data-theme="lavender">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -110,7 +193,7 @@
         <span class="here">퍼센트·할인·부가세</span>
       </nav>
       <h1 class="page-title">퍼센트 · 할인율 · 부가세 계산기</h1>
-      <p class="page-lead">금액의 몇 %인지, 할인가는 얼마인지, 부가세를 포함하면 얼마인지 — 세 가지 계산을 <b>한 화면에서</b> 바로 확인합니다. 할인율은 <b>양방향</b>이라 할인가만 알아도 원래 할인율을 역산할 수 있고, 부가세도 <b>공급가액 ↔ 합계</b> 양쪽으로 계산합니다.</p>
+      <p class="page-lead">금액의 몇 %인지, 할인가는 얼마인지, 부가세를 넣으면 얼마인지 — 세 가지를 <b>한 화면에서</b> 바로 확인해요. 할인율은 <b>양방향</b>이라 할인가만 알아도 원래 할인율을 거꾸로 계산할 수 있고, 부가세도 <b>공급가액 ↔ 합계</b> 양쪽으로 돼요.</p>
       <div class="page-meta">
         <span class="ok">무료</span>
         <span>로그인 없음</span>
@@ -123,14 +206,14 @@
     <section class="panel pc pc-1" aria-labelledby="pctTitle">
       <div class="panel-head">
         <h2 id="pctTitle"><span class="sec-no">01</span> 퍼센트 계산</h2>
-        <span class="hint">금액의 몇 % · A는 B의 몇 %</span>
+        <span class="hint">금액의 몇 %인지, A가 B의 몇 %인지</span>
       </div>
 
       <div class="sub-block first">
         <h3 class="sub-h">금액의 몇 %는 얼마?</h3>
         <div class="fields">
           <div class="fld">
-            <label for="pBase">금액 <span class="opt">기준이 되는 전체 금액</span></label>
+            <label for="pBase">금액 <span class="opt">기준이 되는 금액</span></label>
             <div class="ibox"><input id="pBase" type="text" inputmode="numeric" value="50,000" autocomplete="off"><span class="unit">원</span></div>
           </div>
           <div class="fld">
@@ -194,7 +277,7 @@
       </div>
 
       <div class="acts">
-        <button type="button" class="btn full" id="copyPct">퍼센트 결과 복사하기</button>
+        <button type="button" class="btn full" id="copyPct">퍼센트 결과 복사</button>
       </div>
     </section>
 
@@ -257,7 +340,7 @@
       </div>
 
       <div class="acts">
-        <button type="button" class="btn full" id="copyDisc">할인 계산 복사하기</button>
+        <button type="button" class="btn full" id="copyDisc">할인 계산 복사</button>
       </div>
     </section>
 
@@ -307,7 +390,7 @@
       </div>
 
       <div class="acts">
-        <button type="button" class="btn full" id="copyVat">부가세 계산 복사하기</button>
+        <button type="button" class="btn full" id="copyVat">부가세 계산 복사</button>
       </div>
     </section>
 
@@ -375,8 +458,17 @@
         <b>※ 안내</b><br>
         이 계산기는 표준 부가세율 10%와 원 단위 반올림을 기준으로 한 <b>참고용 계산 결과</b>입니다. 실제 세금계산서 발행 금액, 카드 결제 금액, 매장의 할인 적용 순서에 따라 1~9원가량 차이가 날 수 있습니다. 신고·정산에 쓰는 금액은 세무 담당자나 홈택스에서 다시 확인하세요.
       </div>
-      <p class="updated">최종 확인 2026-12-11 · 하루툴</p>
+      <p class="updated">2026-12-12에 다시 확인했어요 · 하루툴</p>
     </div>
+
+    <nav class="related" aria-label="관련 계산기">
+      <h3>이것도 같이 보면 좋아요</h3>
+      <ul>
+        <li><a href="split-bill.html">모임·회식 N빵 정산기</a><span>더치페이 한 번에</span></li>
+        <li><a href="parttime-calc.html">주휴수당·알바 급여 계산기</a><span>시급에서 세금 빼기</span></li>
+        <li><a href="pyeong-calc.html">평수·단위 변환기</a><span>평↔㎡, 인치, 파운드</span></li>
+      </ul>
+    </nav>
 
     <div class="nextup">
       <div>
@@ -661,7 +753,7 @@
   /* ---------- 복사 ---------- */
   $('copyPct').addEventListener('click', function () {
     var a = pctOf(n(elBase.value), Number(String(elRate.value).replace(/[^0-9.]/g, '')) || 0);
-    if (!a.valid) { MT.toast('금액과 퍼센트를 먼저 입력해 주세요.'); elBase.focus(); return; }
+    if (!a.valid) { MT.toast('금액과 퍼센트를 먼저 넣어 주세요.'); elBase.focus(); return; }
     var b = pctRatio(n(elPart.value), n(elWhole.value));
     var lines = [];
     lines.push('퍼센트 계산');
@@ -686,7 +778,7 @@
 
   $('copyVat').addEventListener('click', function () {
     var v = vatCalc(vatMode, n(elVat.value));
-    if (!v.valid) { MT.toast('금액을 먼저 입력해 주세요.'); elVat.focus(); return; }
+    if (!v.valid) { MT.toast('금액을 먼저 넣어 주세요.'); elVat.focus(); return; }
     var lines = [];
     lines.push('부가세 계산 (10%)');
     lines.push('공급가액 ' + won(v.base));
