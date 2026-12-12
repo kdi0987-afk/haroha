@@ -155,6 +155,10 @@
   ]
 }
 </script>
+<!-- GA4 방문 통계 (G-05GE6FMRL2) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-05GE6FMRL2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-05GE6FMRL2',{send_page_view:true,page_location:location.href,page_title:document.title});</script>
+<script src="/assets/analytics.js"></script>
 </head>
 <body data-theme="lavender">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -582,6 +586,7 @@
   }
 
   function calc() {
+    if (window.HT) HT.toolCalc('split-bill');
     var total = totalVal();
     var people = peopleVal();
     var how = elRound.value;

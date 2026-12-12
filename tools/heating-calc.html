@@ -178,6 +178,10 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:600}
   ]
 }
 </script>
+<!-- GA4 방문 통계 (G-05GE6FMRL2) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-05GE6FMRL2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-05GE6FMRL2',{send_page_view:true,page_location:location.href,page_title:document.title});</script>
+<script src="/assets/analytics.js"></script>
 </head>
 <body data-theme="peach">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -601,6 +605,7 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:600}
   }
 
   function render() {
+    if (window.HT) HT.toolCalc('heating-calc');
     var pyeong = pyeongValue();
     var r = heatingCore({
       pyeong: pyeong, type: state.type, insul: state.insul,

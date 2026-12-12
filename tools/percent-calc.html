@@ -154,6 +154,10 @@
   ]
 }
 </script>
+<!-- GA4 방문 통계 (G-05GE6FMRL2) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-05GE6FMRL2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-05GE6FMRL2',{send_page_view:true,page_location:location.href,page_title:document.title});</script>
+<script src="/assets/analytics.js"></script>
 </head>
 <body data-theme="lavender">
 <a class="skip" href="#main">본문 바로가기</a>
@@ -615,6 +619,7 @@
 
   /* ---------- 01 퍼센트 ---------- */
   function renderPct() {
+    if (window.HT) HT.toolCalc('percent-calc');
     var r = pctOf(n(elBase.value), Number(String(elRate.value).replace(/[^0-9.]/g, '')) || 0);
     $('pLbl').textContent = fmt(r.base) + '원의 ' + pctText(r.rate);
     $('pOut').innerHTML = fmt(r.amount) + '<span class="cur">원</span>';
@@ -658,6 +663,7 @@
 
   /* ---------- 02 할인 ---------- */
   function renderDisc() {
+    if (window.HT) HT.toolCalc('percent-calc');
     var d = discountCalc(discMode, n(elPrice.value), Number(String(elDRate.value).replace(/[^0-9.]/g, '')) || 0, n(elDSale.value));
 
     if (discMode === 'reverse') {
@@ -712,6 +718,7 @@
 
   /* ---------- 03 부가세 ---------- */
   function renderVat() {
+    if (window.HT) HT.toolCalc('percent-calc');
     var v = vatCalc(vatMode, n(elVat.value));
     $('vLabel').innerHTML = vatMode === 'reverse'
       ? '합계 금액 <span class="opt">부가세 포함 금액</span>'
