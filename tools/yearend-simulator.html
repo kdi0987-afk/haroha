@@ -552,7 +552,8 @@
         <span class="dt">※ 안내</span>
         <p><b>2026년 12월 12일 기준 · 국세청 홈택스 안내 기반 추정치이며 실제 환급액과 다를 수 있어요.</b></p>
         <p>· 부양가족·의료비·교육비·보험료·주택자금·자녀세액공제는 반영하지 않았습니다. 반영하면 실제 금액은 달라집니다.<br>
-        · 산출세액은 총급여에서 근로소득공제·기본공제 150만원·국민연금 4.5%와 위 카드 소득공제만 빼고 계산했습니다.<br>
+        · 산출세액은 총급여에서 근로소득공제·기본공제 150만원·국민연금 4.75%(2026년 보험료율 9.5%의 근로자 부담분)와 위 카드 소득공제만 빼고 계산했습니다.<br>
+        · 월세는 한 사람분만 넣었어요. 세대주와 주소를 달리하는 배우자도 별도로 월세를 내고 있다면 그 배우자분 공제(부부 합산 1,000만 원 한도)는 계산에 포함하지 않았습니다.<br>
         · 세액공제는 그해 산출세액을 넘지 못하고, 넘는 부분은 다음 해로 넘어가지 않습니다.<br>
         · 계산은 서버로 전송되지 않고 브라우저 안에서만 이뤄집니다.</p>
       </div>
@@ -680,7 +681,7 @@ function ysCore(input){
 
   /* ---- 2. 과세표준·산출세액 추정 ---- */
   var earned = earnedDeduction(gross);
-  var pensionIns = gross * 0.045;               /* 국민연금 근로자 부담 4.5% */
+  var pensionIns = gross * 0.0475;              /* 국민연금 근로자 부담 4.75% — 2026년 보험료율 9.5%(국민연금법 §88·부칙 §4) */
   var personal = 150 + pensionIns + cardDed;     /* 본인 기본공제 150만원 */
   var taxBase = valid ? Math.max(0, gross - earned - personal) : 0;
   var tax = calcTax(taxBase);
@@ -1035,6 +1036,7 @@ function ysCore(input){
     html += '<ul class="ref">' +
       '<li>조세특례제한법 제126조의2(신용카드 등) · <a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7794" target="_blank" rel="noopener">국세청 연말정산 종합 안내</a></li>' +
       '<li>소득세법 제59조의3(연금계좌) · 제47조(근로소득공제) · 제59조(근로소득세액공제)</li>' +
+      '<li>국민연금법 제88조 · 부칙 제4조(2026년 보험료율 9.5% → 근로자·사업주 각 4.75%) · <a href="https://nps.or.kr/pnsinfo/ntpsklg/getOHAF0016M0.do" target="_blank" rel="noopener">국민연금공단 연도별 보험료율</a></li>' +
       '<li>조세특례제한법 제95조의2(월세) · 제58조(고향사랑기부금) · 제92조(혼인) · 제30조(중소기업 취업자)</li>' +
       '<li><a href="https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=238938" target="_blank" rel="noopener">국세청 2026년 귀속 연말정산 종합 안내</a> · 확인일 2026-12-12</li>' +
     '</ul>';
