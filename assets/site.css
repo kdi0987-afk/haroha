@@ -229,8 +229,8 @@ button{font:inherit;color:inherit}
   color:#1F2A2A;letter-spacing:-0.01em;
 }
 .cp-banner{display:flex;justify-content:center;max-width:100%;overflow:hidden}
-.cp-banner ins{display:inline-block;max-width:100%;vertical-align:top}
-.cp-banner iframe{max-width:100%;border:0;display:block}
+.cp-banner ins{display:inline-block;vertical-align:top}
+.cp-banner iframe{border:0;display:block}
 
 /* ---------------- 툴 섹션 ---------------- */
 .section{padding:44px 0 12px}
@@ -758,9 +758,9 @@ html.pwa-lock{overflow:hidden}
   .prose h2{font-size:20px}
   .nextup{padding:20px}
   .ad-slot{min-height:92px}
-  .cp-banner-wrap{margin:26px auto 2px;padding:18px 14px 12px;border-radius:20px}
-  .cp-banner-head h2{font-size:17px}
-  .cp-banner-note{font-size:14px;margin-bottom:12px}
+  .cp-banner-wrap{margin:26px auto 2px;padding:18px 0 14px;border-radius:20px}
+  .cp-banner-head{padding:0 16px}
+  .cp-banner-note{padding:0 16px;font-size:14px;margin-bottom:12px}
   .cp-banner{justify-content:center}
   .ftr-in{padding:0 16px;gap:22px}
   .ftr-base{padding:16px 16px 0}
