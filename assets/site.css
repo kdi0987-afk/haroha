@@ -190,6 +190,7 @@ button{font:inherit;color:inherit}
 
 /* ---------------- 광고 슬롯 ---------------- */
 .ad-wrap{margin:36px 0 0}
+.ad-wrap[hidden]{display:none}   /* 애드센스 승인 전에는 빈 자리도 화면에 보이지 않게 */
 .ad-slot{
   position:relative;
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
