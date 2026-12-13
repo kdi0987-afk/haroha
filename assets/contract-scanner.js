@@ -33,7 +33,7 @@
       cat: 'labor', id: 'lab-package-pay', type: 'bad', sev: 'high', conf: 0.93,
       title: '모든 수당을 월급에 묶어 두었어요',
       re: [
-        /(모든|각종|제반|전부)\s*수당[을를]?\s*(포함|포함한|포함한다|포함됨|포함된)/,
+        /(모든|각종|제반|전부)\s*수당[^.\n]{0,6}(포함|포함한|포함한다|포함됨|포함된)/,
         /포괄\s*(임금|역산)/,
         /(급여|월급|임금)[에가]?\s*(모든|각종|제반)\s*수당/
       ],
@@ -442,7 +442,7 @@
       cat: 'freelance', id: 'fr-rights-all', type: 'bad', sev: 'warn', conf: 0.8,
       title: '모든 권리를 한 번에 넘기게 되어 있어요',
       re: [
-        /(모든|전부|일체의?)\s*(권리|저작권)[을를]?\s*(양도|이전|귀속)/
+        /(모든|전부|일체의?)\s*(권리|저작권)[^.\n]{0,14}(양도|이전|귀속)/
       ],
       why: '대가에 저작권 이전이 포함된 건지, 2차 사용 범위가 어디까지인지가 흐리면 나중에 내 작업물을 못 쓰게 됩니다.',
       q: '저작권 이전 범위와 2차 사용(포트폴리오·홍보) 범위를 정해 주실 수 있나요? 이전 대가도 대금에 포함된 건가요?',
@@ -511,7 +511,7 @@
     {
       cat: 'freelance', id: 'fr-m-inspection-criteria', kind: 'conflict', type: 'conflict', sev: 'warn', conf: 0.74,
       when: [/검수/],
-      need: [/검수[^.\n]{0,40}(기준|합격|승인|이의|[0-9]+\s*일\s*이내)/],
+      need: [/검수[^.\n]{0,40}(기준|합격|승인|이의|[0-9]+\s*일\s*이내|기한|기간)/],
       title: '검수 기준·기간이 흐려요',
       why: '검수 이야기는 있는데 기준이나 기간이 없으면, 합격 여부를 상대방 마음대로 정할 수 있게 됩니다.',
       q: '검수 기준과 기간, 기간 안에 말이 없으면 승인으로 본다는 조항을 넣어 주실 수 있나요?',
@@ -762,15 +762,16 @@
   }
 
   function won(v) {
+    var nf = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); };
     if (v >= 100000000) {
       var eok = v / 100000000;
-      return (eok % 1 === 0 ? eok : eok.toFixed(1)) + '억 원';
+      return (eok % 1 === 0 ? nf(eok) : eok.toFixed(1)) + '억 원';
     }
     if (v >= 10000) {
       var man = v / 10000;
-      return (man % 1 === 0 ? man : man.toFixed(0)) + '만 원';
+      return (man % 1 === 0 ? nf(man) : nf(Math.round(man))) + '만 원';
     }
-    return v + '원';
+    return nf(v) + '원';
   }
 
   function CSAnalyze(rawText, cat) {
