@@ -1068,8 +1068,8 @@
       el.sumKey.textContent = res.cat === 'estate' ? '부동산·임대차 점검 결과' : res.cat === 'freelance' ? '프리랜서·외주 점검 결과' : '알바·근로 점검 결과';
 
       var verdict;
-      if (c.high > 0) verdict = '그대로 서명하기 전에 ' + (c.high + c.missing + c.check) + '가지는 꼭 확인하세요.';
-      else if (c.warn + c.missing + c.check > 0) verdict = '크게 위험한 조항은 없어요. ' + (c.warn + c.missing + c.check) + '가지만 확인하면 됩니다.';
+      if (c.high > 0) verdict = '그대로 서명하기 전에 ' + total + '가지는 꼭 확인하세요.';
+      else if (total > 0) verdict = '크게 위험한 조항은 없어요. ' + total + '가지만 확인하면 됩니다.';
       else verdict = '걸리는 조항을 찾지 못했어요. 아래 재확인 항목만 보세요.';
       el.verdict.textContent = verdict;
 
@@ -1079,9 +1079,10 @@
       var items = [
         { k: 'high', n: c.high, label: '높음', sub: '꼭 물어보세요' },
         { k: 'warn', n: c.warn, label: '주의', sub: '한 번 짚고 가요' },
-        { k: 'missing', n: c.missing + c.check, label: c.check ? '누락·확인' : '필수 누락', sub: '빠진 항목' },
-        { k: 'recheck', n: c.recheck, label: '재확인', sub: '금액·제도' }
+        { k: 'missing', n: c.missing + c.check, label: c.check ? '누락·확인' : '필수 누락', sub: '빠진 항목' }
       ];
+      if (c.recheck) items.push({ k: 'recheck', n: c.recheck, label: '재확인', sub: '금액·제도' });
+      el.lights.className = 'cs-lights' + (items.length === 4 ? ' n4' : ' n3');
       el.lights.innerHTML = items.map(function (it) {
         return '<li class="cs-light ' + it.k + (it.n ? '' : ' zero') + '">' +
           '<b>' + it.n + '</b><span>' + it.label + '</span><em>' + it.sub + '</em></li>';

@@ -1,7 +1,7 @@
 /* 하루툴 Service Worker — 오프라인에서도 계산기가 열리도록 핵심 파일을 캐시합니다. */
 'use strict';
 
-var VERSION = 'harutool-v4.2.0';
+var VERSION = 'harutool-v4.3.0';
 var CACHE = VERSION;
 
 /* 설치 시 미리 받아 둘 핵심 파일 (사이트 루트 https://harutool.kr/ 기준 절대 경로) */
@@ -37,6 +37,8 @@ var CORE = [
   '/tools/holiday-2027.html',
   '/tools/salary-2027.html',
   '/tools/ai-prompt-controller.html',
+  '/tools/contract-scanner.html',
+  '/assets/contract-scanner.js',
   '/assets/og-harutool.png'
 ];
 
