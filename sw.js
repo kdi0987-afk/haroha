@@ -1,7 +1,7 @@
 /* 하루툴 Service Worker — 오프라인에서도 계산기가 열리도록 핵심 파일을 캐시합니다. */
 'use strict';
 
-var VERSION = 'harutool-v3.11.0';
+var VERSION = 'harutool-v4.0.0';
 var CACHE = VERSION;
 
 /* 설치 시 미리 받아 둘 핵심 파일 (사이트 루트 https://harutool.kr/ 기준 절대 경로) */
@@ -33,7 +33,9 @@ var CORE = [
   '/tools/percent-calc.html',
   '/tools/parttime-calc.html',
   '/tools/yearend-checklist.html',
-  '/tools/yearend-simulator.html'
+  '/tools/yearend-simulator.html',
+  '/tools/salary-2027.html',
+  '/assets/og-harutool.png'
 ];
 
 self.addEventListener('install', function (event) {
