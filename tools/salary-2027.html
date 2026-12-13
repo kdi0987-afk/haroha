@@ -634,7 +634,7 @@
       <!-- ============ 이유 ============ -->
       <section class="sc-sec" aria-labelledby="scWhyTitle">
         <h2 id="scWhyTitle">2027년에 뭐가 바뀌나</h2>
-        <p class="sc-sub">달라진 건 딱 세 가지예요. 건강보험료율은 그대로입니다.</p>
+        <p class="sc-sub">2026년 월급이 그대로라고 보고, 요율 때문에 달라지는 금액만 뽑았어요. 건강보험료율은 그대로입니다.</p>
         <ul class="sc-why" id="scWhy"></ul>
         <p class="sc-lnote">· 국민연금은 기준소득월액 <b>상·하한</b>이 있어 월 보수가 상한을 넘으면 보험료가 더 늘지 않아요. 위 금액은 상한(2025년 7월 고시 617만 원)까지만 적용했어요.<br>
         · 소득세는 2026·2027년 <b>세율표가 같다</b>고 보고, 월급이 오른 만큼만 다시 계산했어요.</p>
@@ -960,6 +960,7 @@ var SC = (function () {
     var o = { nontax: nontax(), deps: deps(), emp: state.emp };
     var a = SC.calc(g26, SC.R26, o, null);
     var b = SC.calc(g27, SC.R27, o, state.emp === 'employee' && state.eiNew ? 0.010 : null);
+    var flat = SC.calc(g26, SC.R27, o, state.emp === 'employee' && state.eiNew ? 0.010 : null);
     var target = a.net;
 
     /* 손익분기: net27(r) >= net26 이 되는 최소 r */
@@ -976,7 +977,7 @@ var SC = (function () {
       }
       brk = hi;
     }
-    return { g26: g26, g27: g27, a: a, b: b, brk: brk, target: target };
+    return { g26: g26, g27: g27, a: a, b: b, flat: flat, brk: brk, target: target };
   }
 
   /* ---------- 그리기 ---------- */
@@ -1065,12 +1066,12 @@ var SC = (function () {
       el('scScaleDot').style.left = Math.min(100, pctNow * 10) + '%';
     }
 
-    /* 인상 0%일 때의 손실을 함께 보여 줌 */
-    var o = { nontax: nontax(), deps: deps(), emp: state.emp };
-    var flat = SC.calc(gross26(), SC.R27, o, state.emp === 'employee' && state.eiNew ? 0.010 : null);
-    var loss = flat.net - r.a.net;
-    note.innerHTML = '인상을 하나도 못 받으면 2027년 실수령은 <b>' + won(Math.abs(loss)) + (loss <= 0 ? ' 늘어요' : ' 줄어요') + '</b>. ' +
-      '국민연금 ' + (state.emp === 'employee' ? '4.75→5.0%' : '9.5→10.0%') + ', 장기요양 13.14→13.90%가 반영된 결과예요.';
+    /* 인상 0%일 때의 차이 — 같은 월급에 2027년 요율만 적용 */
+    var loss = r.flat.net - r.a.net;
+    note.innerHTML = (Math.abs(loss) < 0.5
+      ? '인상을 하나도 못 받아도 2027년 실수령은 <b>거의 그대로</b>예요.'
+      : '인상을 하나도 못 받으면 2027년 실수령은 <b>' + won(Math.abs(loss)) + (loss > 0 ? ' 늘어요' : ' 줄어요') + '</b>.') +
+      ' 국민연금 ' + (state.emp === 'employee' ? '4.75→5.0%' : '9.5→10.0%') + ', 장기요양 13.14→13.90%가 반영된 결과예요.';
   }
 
   function drawTable(r) {
@@ -1099,14 +1100,15 @@ var SC = (function () {
     el('scTbl').innerHTML = html;
 
     var note = '· 비과세 식대 ' + (nontax() > 0 ? won(nontax()) : '없음') + '은 세전 월급에 포함하고 보험료·소득세 기준에서 뺐어요.';
+    note += '<br>· 월급이 올라서 금액이 같이 늘어난 항목도 있어요. 요율만 바뀐 영향은 위 ‘2027년에 뭐가 바뀌나’ 카드에 정리했어요.';
     if (state.emp === 'self') note += '<br>· 자영업자(지역가입자)는 소득세를 빼고 보험료만 비교했어요. 사업소득세는 필요경비·경비율에 따라 크게 달라집니다.';
     if (state.emp === 'free') note += '<br>· 프리랜서는 사업소득 3% + 지방소득세 0.3%를 원천징수로 뺐어요. 건강보험 피부양자라면 보험료는 0원일 수 있어요.';
     el('scTblNote').innerHTML = note;
   }
 
   function drawWhy(r) {
-    var a = r.a, b = r.b;
-    var np = b.np - a.np, lt = b.lt - a.lt, ei = b.ei - a.ei;
+    var a = r.a, f = r.flat;   /* 요율만 바뀐 영향(월급은 2026년 그대로) */
+    var np = f.np - a.np, lt = f.lt - a.lt, ei = f.ei - a.ei;
     var list = [
       {
         k: '국민연금',
@@ -1116,22 +1118,22 @@ var SC = (function () {
         p: state.emp === 'employee' ? '직장인은 절반만 부담해요.' : '지역가입자는 전액 본인이 냅니다.'
       },
       {
-        k: '장기요양',
-        t: '13.14% → 13.90%',
-        m: (Math.abs(lt) < 0.5 ? '변동 없음' : signed(lt) + ' / 월'),
-        flat: Math.abs(lt) < 0.5,
-        p: '건강보험료에 곱해지니 건보료가 그대로여도 오릅니다.'
-      },
-      {
         k: '건강보험',
         t: '3.595% 동결',
         m: '변동 없음',
         flat: true,
         p: '2027년에도 요율이 그대로예요.'
+      },
+      {
+        k: '장기요양',
+        t: '13.14% → 13.90%',
+        m: (Math.abs(lt) < 0.5 ? '변동 없음' : signed(lt) + ' / 월'),
+        flat: Math.abs(lt) < 0.5,
+        p: '건강보험료에 곱해지니 건보료가 그대로여도 오릅니다.'
       }
     ];
     if (state.emp === 'employee') {
-      list.splice(3, 0, {
+      list.push({
         k: '고용보험',
         t: state.eiNew ? '0.9% → 1.0%' : '0.9% 그대로',
         m: (Math.abs(ei) < 0.5 ? '변동 없음' : signed(ei) + ' / 월'),
