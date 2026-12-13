@@ -45,7 +45,9 @@ function run(){
     document.getElementById('out').textContent = JSON.stringify({top: top, atBottom: bottom}, null, 1);
     /* 다시 위로: 배지 보이는 상태로 결과 카드 위치까지 화면 이동 */
     paper.scrollTop = 0;
-    var y = wrap.getBoundingClientRect().top + (d.scrollingElement || d.documentElement).scrollTop - 470;
+    var qp = new URLSearchParams(location.search);
+    var off = parseInt(qp.get('y') || '470', 10);
+    var y = wrap.getBoundingClientRect().top + (d.scrollingElement || d.documentElement).scrollTop - off;
     (d.scrollingElement || d.documentElement).scrollTop = y;
   }, 500);
 }
