@@ -246,22 +246,24 @@
 }
 .pc-live i{width:5px;height:5px;border-radius:50%;background:var(--brand);display:inline-block}
 .pc-len{margin-left:auto;font-size:10.5px;color:var(--mut-2);font-variant-numeric:tabular-nums}
-.pc-paper-wrap{position:relative;min-width:0}
-.pc-paper-wrap::after{
+.pc-paper-wrap{min-width:0}
+.pc-paper-frame{position:relative;min-width:0}
+.pc-paper-frame::after{
   content:"";position:absolute;left:1px;right:1px;bottom:1px;height:40px;border-radius:0 0 15px 15px;
   background:linear-gradient(180deg,rgba(255,253,247,0),#FFFDF7 82%);
   pointer-events:none;opacity:0;transition:opacity .18s ease;
 }
-.pc-paper-wrap.has-more::after{opacity:1}
+.pc-paper-wrap.has-more .pc-paper-frame::after{opacity:1}
+/* 스크롤 안내: 프롬프트 상자 글자를 가리지 않도록 박스 바깥 아래에 둔다 */
 .pc-more{
-  position:absolute;right:9px;bottom:6px;z-index:1;font-size:10px;font-weight:700;color:var(--mut);
-  background:rgba(255,253,247,.94);border:1px solid var(--line);border-radius:7px;padding:2px 7px;
-  opacity:0;transition:opacity .18s ease;pointer-events:none;letter-spacing:-0.01em;
+  display:flex;align-items:center;justify-content:center;gap:3px;height:17px;margin-top:5px;
+  font-size:10px;font-weight:700;color:var(--mut);
+  opacity:0;visibility:hidden;transition:opacity .18s ease;letter-spacing:-0.01em;
 }
-.pc-paper-wrap.has-more .pc-more{opacity:1}
+.pc-paper-wrap.has-more .pc-more{opacity:1;visibility:visible}
 .pc-paper{
   position:relative;background:#FFFDF7;border:1px solid var(--line);border-radius:16px;
-  padding:15px 15px 14px 17px;max-height:356px;overflow:auto;-webkit-overflow-scrolling:touch;
+  padding:15px 15px 18px 17px;max-height:356px;overflow:auto;-webkit-overflow-scrolling:touch;
 }
 .pc-paper::before{
   content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:var(--brand);opacity:.75;
@@ -298,6 +300,7 @@
   margin-left:auto;background:#fff;border:1px solid #F3DCCB;border-radius:999px;
   padding:5px 10px;font-size:11px;font-weight:800;color:#A9552A;white-space:nowrap;
 }
+.pc-time-note{margin-top:8px;font-size:10px;color:#A9805F;letter-spacing:-0.01em;line-height:1.5}
 
 /* 버튼 */
 .pc-actions{margin-top:14px}
@@ -324,7 +327,10 @@
 .pc-ai a small{font-size:9.5px;font-weight:500;color:var(--mut-2)}
 .pc-ai a:hover small{color:var(--mint-d)}
 .pc-copy-hint{margin-top:8px;font-size:10.5px;color:var(--mut-2);line-height:1.6;text-align:center}
+.pc-copy-hint+.pc-copy-hint{margin-top:3px}
 .pc-copy-hint b{color:var(--ink-2);font-weight:700}
+.pc-copy-hint .brk{color:var(--mint-d);font-weight:800;letter-spacing:0}
+.ad-wrap[hidden]{display:none}
 
 .pc-tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line)}
 .pc-tool{
@@ -539,7 +545,9 @@
         </div>
 
         <div class="pc-paper-wrap" id="pcPaperWrap">
-          <div class="pc-paper" id="pcPrompt"></div>
+          <div class="pc-paper-frame">
+            <div class="pc-paper" id="pcPrompt"></div>
+          </div>
           <span class="pc-more" id="pcMore" aria-hidden="true">아래로 스크롤 ↓</span>
         </div>
         <span class="pc-hand-copy">결과가 아쉬우면 톤만 바꿔 보세요. 의외로 크게 달라져요.</span>
@@ -555,6 +563,7 @@
             <div class="pc-tm hl"><span>AI와 함께하면</span><b id="pcMinAI">5<small>분</small></b></div>
             <span class="pc-savepill" id="pcMinSave">35분 절약</span>
           </div>
+          <p class="pc-time-note">작업별 평균 기준 대략적인 추정치예요</p>
         </div>
 
         <div class="pc-actions">
@@ -573,6 +582,7 @@
               <i style="background:#4285F4" aria-hidden="true"></i>Gemini <small>열기</small>
             </a>
           </div>
+          <p class="pc-copy-hint">복사 후 <span class="brk">[대괄호]</span> 빈칸만 내 내용으로 채워 주세요.</p>
           <p class="pc-copy-hint" id="pcCopyHint">복사한 뒤 <b>Ctrl+V</b>(휴대폰은 길게 눌러 붙여넣기)만 하면 돼요.</p>
         </div>
 
@@ -628,7 +638,8 @@
       </div>
     </section>
 
-    <aside class="ad-wrap" aria-label="광고">
+    <!-- 애드센스 승인 전에는 빈 광고 박스가 화면에 보이지 않도록 hidden 처리. 승인 후 hidden 속성만 지우면 표시됩니다. -->
+    <aside class="ad-wrap" aria-label="광고" hidden>
       <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
         <span class="ad-tag">AD</span>
         <span class="ad-note">광고 영역</span>
@@ -778,7 +789,7 @@ var PC_DATA = {
     { id: 'firm',   label: '단호하지만 매너 있게' }
   ],
   goals: [
-    { id: 'send',    label: '수정 없이 바로 보내기',  sentence: '바로 복사해 보낼 수 있는 완성본으로 써 주세요. [ ] 같은 빈칸은 남기지 마세요.' },
+    { id: 'send',    label: '바로 보낼 수 있게 완성하기', sentence: '바로 보내도 될 만큼 완성도 있게 써 주세요. 제가 채워야 할 자리는 [대괄호]로 표시해 주세요.' },
     { id: 'draft',   label: '뼈대·아이디어 초안 잡기', sentence: '완성본보다 뼈대와 아이디어 위주로, 제가 고쳐 쓸 여지를 남겨 주세요.' },
     { id: 'compare', label: '장단점 비교해 결정하기',  sentence: '선택지를 나란히 놓고 장단점과 추천을 함께 정리해 주세요.' },
     { id: 'easy',    label: '비전공자도 쉽게 이해하기', sentence: '전문용어를 풀어 쓰고 비유를 곁들여, 처음 보는 사람도 이해하게 써 주세요.' }
@@ -1223,6 +1234,13 @@ function pcCopyPrompt(btn) {
 }
 
 /* ---------- 이벤트 ---------- */
+/* 상황(카테고리·템플릿)이 바뀌면 이전 한 줄 입력이 새 프롬프트에 섞이지 않도록 비운다 */
+function pcClearTopic() {
+  if (!(pcState.topic || '').trim()) return false;
+  pcState.topic = '';
+  pcEl('pcTopic').value = '';
+  return true;
+}
 function pcBind() {
   pcEl('pcCats').addEventListener('click', function (e) {
     var btn = e.target.closest ? e.target.closest('[data-cat]') : null;
@@ -1232,9 +1250,11 @@ function pcBind() {
     var first = PC_DATA.templates.filter(function (t) { return t.cat === cat; })[0];
     pcState.cat = cat;
     if (first) pcSetTemplate(first.id, true);
+    var cleared = pcClearTopic();
     pcUsed();
     pcRenderAll();
     pcSaveLast();
+    if (cleared) pcToast('상황이 바뀌어 한 줄 입력은 비웠어요. 새 상황에 맞게 다시 적어 주세요.');
     pcTrack('prompt_category', { category: cat });
   });
 
@@ -1242,9 +1262,11 @@ function pcBind() {
     var btn = e.target.closest ? e.target.closest('[data-tpl]') : null;
     if (!btn) return;
     pcSetTemplate(btn.getAttribute('data-tpl'), true);
+    var cleared = pcClearTopic();
     pcUsed();
     pcRenderAll();
     pcSaveLast();
+    if (cleared) pcToast('상황이 바뀌어 한 줄 입력은 비웠어요. 새 상황에 맞게 다시 적어 주세요.');
   });
 
   pcEl('pcTones').addEventListener('click', function (e) {
