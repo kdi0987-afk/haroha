@@ -9,11 +9,11 @@
   body{margin:0;padding:20px;background:#333;font-family:monospace;color:#fff}
   .row{display:flex;gap:20px;align-items:flex-start}
   iframe{width:390px;height:844px;border:0;background:#fff}
-  #out{white-space:pre-wrap;font-size:12px;background:#111;padding:12px;margin-top:12px;max-width:760px}
+  #out{white-space:pre-wrap;font-size:11px;background:#111;padding:8px;max-width:390px;margin:8px 0 0}
 </style>
 </head>
 <body>
-<div class="row"><iframe id="f" src="ai-prompt-controller.html?cb=390check"></iframe></div>
+<div class="row"><iframe id="f" src="ai-prompt-controller.html?cb=390check2"></iframe></div>
 <pre id="out">loading…</pre>
 <script>
 function run(){
@@ -26,33 +26,30 @@ function run(){
   var wrap = d.getElementById('pcPaperWrap');
   var pr = paper.getBoundingClientRect(), mr = more.getBoundingClientRect();
   var docW = d.documentElement.scrollWidth, cliW = d.documentElement.clientWidth;
-  var ad = d.querySelector('.ad-wrap');
-  // scroll to bottom and re-measure
+  var top = {
+    viewportW: cliW, docScrollW: docW, horizontalScroll: docW > cliW,
+    badgeBelowBox: mr.top >= pr.bottom,
+    badgeVisible: w.getComputedStyle(more).visibility,
+    hasMore: wrap.classList.contains('has-more')
+  };
   paper.scrollTop = paper.scrollHeight;
-  paper.dispatchEvent(new w.Event('scroll'));
   setTimeout(function(){
-    var pr2 = paper.getBoundingClientRect(), mr2 = more.getBoundingClientRect();
-    var lastP = paper.lastElementChild;
-    var lr = lastP ? lastP.getBoundingClientRect() : null;
-    var res = {
-      viewportW: cliW,
-      docScrollW: docW,
-      horizontalScroll: docW > cliW,
-      atTop_badgeBelowBox: mr.top >= pr.bottom,
-      atTop_badgeBottom: Math.round(mr.bottom),
-      atTop_paperBottom: Math.round(pr.bottom),
-      accentBottomBeforeScroll: Math.round(window.getComputedStyle(paper,'::before').bottom ? 0 : 0),
-      scrolledWrapHasMore: wrap.classList.contains('has-more'),
-      scrolledBadgeOpacity: w.getComputedStyle(more).opacity,
-      scrolledLastLineBottom: lr ? Math.round(lr.bottom) : null,
-      scrolledPaperBottom: Math.round(pr2.bottom),
+    var pr2 = paper.getBoundingClientRect();
+    var last = paper.lastElementChild, lr = last ? last.getBoundingClientRect() : null;
+    var bottom = {
+      hasMore: wrap.classList.contains('has-more'),
+      badgeOpacity: w.getComputedStyle(more).opacity,
       lastLineAbovePaperBottom: lr ? (lr.bottom <= pr2.bottom - 2) : null,
-      adDisplay: ad ? w.getComputedStyle(ad).display : 'none'
+      gap: lr ? Math.round(pr2.bottom - lr.bottom) : null
     };
-    document.getElementById('out').textContent = JSON.stringify(res, null, 1);
-  }, 300);
+    document.getElementById('out').textContent = JSON.stringify({top: top, atBottom: bottom}, null, 1);
+    /* 다시 위로: 배지 보이는 상태로 결과 카드 위치까지 화면 이동 */
+    paper.scrollTop = 0;
+    var y = wrap.getBoundingClientRect().top + (d.scrollingElement || d.documentElement).scrollTop - 470;
+    (d.scrollingElement || d.documentElement).scrollTop = y;
+  }, 500);
 }
-window.addEventListener('load', function(){ setTimeout(run, 500); });
+window.addEventListener('load', function(){ setTimeout(run, 800); });
 </script>
 </body>
 </html>
