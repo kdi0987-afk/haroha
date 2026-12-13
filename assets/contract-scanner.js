@@ -857,6 +857,7 @@
         var m;
         while ((m = g.exec(text)) !== null) {
           if (m[0].length < 2) { g.lastIndex++; continue; }
+          if (text.charAt(m.index - 1) === '(' && text.charAt(m.index + m[0].length) === ')') continue;
           if (r.neg !== false && isNegated(text, m.index, m[0].length)) continue;
           found.push({ start: m.index, end: m.index + m[0].length });
           if (found.length >= 4) break;
@@ -1044,7 +1045,7 @@
       renderList(res);
       el.empty.hidden = true;
       el.allWrap.hidden = false;
-      if (el.note) { el.note.hidden = false; el.note.textContent = res.note || ''; }
+      if (el.note) { el.note.textContent = res.note || ''; el.note.hidden = !res.note; }
 
       if (window.HT && window.HT.toolCalc) window.HT.toolCalc('contract-scanner');
       if (window.HT && window.HT.event) {
