@@ -276,6 +276,7 @@
 .hv-mon .big{font-family:var(--font-num);font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1.15;margin-top:1px;display:block;font-variant-numeric:tabular-nums}
 .hv-mon .big small{font-size:11px;font-weight:700;color:var(--mut);margin-left:1px}
 .hv-mon .dt{font-size:10.5px;color:var(--mut);display:block;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hv-mon .alt{font-size:10.5px;color:var(--mint-d);font-weight:700;display:block;margin-top:3px;padding-top:3px;border-top:1px dashed var(--line-soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hv-mon.off .big{color:var(--mut-2)}
 
 /* ---------- 4. 달력 시뮬레이터 ---------- */
@@ -929,16 +930,25 @@ var HV = (function () {
   }
 
   function pickList(mode, n) {
-    var list = recs().filter(function (r) { return r.total >= 4; });
-    list.sort(mode === 'long'
-      ? function (x, y) { return y.total - x.total || x.leave - y.leave || y.ratio - x.ratio; }
-      : function (x, y) { return y.ratio - x.ratio || y.total - x.total || x.cost - y.cost || x.s - y.s; });
+    var all = recs().filter(function (r) { return r.total >= 4; });
+    var list = all;
+    if (mode === 'long') {
+      /* '길게' — 오래 쉬는 순서대로, 다만 연차 1일당 2.2일은 남는 조합만 먼저 */
+      var good = all.filter(function (r) { return r.ratio >= 2.2; });
+      good.sort(function (x, y) { return y.total - x.total || x.leave - y.leave; });
+      var rest = all.filter(function (r) { return r.ratio < 2.2; });
+      rest.sort(function (x, y) { return y.total - x.total || x.leave - y.leave; });
+      list = good.concat(rest);
+    } else {
+      list = all.slice().sort(function (x, y) { return y.ratio - x.ratio || y.total - x.total || x.cost - y.cost || x.s - y.s; });
+    }
     var out = [], keySeen = {}, mcount = {};
+    var perMonth = mode === 'long' ? 1 : 2; /* 길게 볼 땐 달마다 하나씩 골라 여러 달을 보여 줌 */
     for (var k = 0; k < list.length && out.length < n; k++) {
       var r = list[k];
       var kk = r.sm + '|' + r.total + '|' + r.leave;
       if (keySeen[kk]) continue;
-      if ((mcount[r.sm] || 0) >= 2) continue;
+      if ((mcount[r.sm] || 0) >= perMonth) continue;
       keySeen[kk] = 1; mcount[r.sm] = (mcount[r.sm] || 0) + 1;
       out.push(r);
     }
@@ -948,6 +958,11 @@ var HV = (function () {
   function monthBest(m) {
     var list = recs().filter(function (r) { return r.sm === m && r.total >= 3; });
     list.sort(function (x, y) { return y.ratio - x.ratio || y.total - x.total || x.cost - y.cost || x.s - y.s; });
+    return list[0] || null;
+  }
+  function monthLong(m) {
+    var list = recs().filter(function (r) { return r.sm === m && r.total >= 5 && r.ratio >= 2.2; });
+    list.sort(function (x, y) { return y.total - x.total || x.leave - y.leave; });
     return list[0] || null;
   }
 
@@ -1065,10 +1080,12 @@ var HV = (function () {
         continue;
       }
       var on = applied(r);
+      var lng = monthLong(m);
+      var alt = (lng && lng.total > r.total + 1) ? '<span class="alt">최대 ' + lng.total + '일 · 연차 ' + lng.leave + '일</span>' : '';
       html += '<button type="button" class="hv-mon' + (on ? ' on' : '') + '" data-s="' + r.sIdx + '" data-e="' + r.eIdx + '">' +
         '<span class="m">' + m + '월</span>' +
         '<span class="big">' + r.total + '<small>일</small></span>' +
-        '<span class="dt">연차 ' + r.leave + '일 · ' + md(r.s) + '~' + md(r.e) + '</span>' +
+        '<span class="dt">연차 ' + r.leave + '일 · ' + md(r.s) + '~' + md(r.e) + '</span>' + alt +
         '</button>';
     }
     box.innerHTML = html;
