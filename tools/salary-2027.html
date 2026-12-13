@@ -626,7 +626,7 @@
       <!-- ============ 표 ============ -->
       <section class="sc-sec" aria-labelledby="scTblTitle">
         <h2 id="scTblTitle">어디서 얼마나 빠지나</h2>
-        <p class="sc-sub">같은 월급이라도 2027년 요율로는 이렇게 달라져요.</p>
+        <p class="sc-sub">2026년과 2027년 명세서를 항목별로 나란히 놓았어요.</p>
         <div class="sc-tbl" id="scTbl"></div>
         <p class="sc-lnote" id="scTblNote"></p>
       </section>
@@ -1099,7 +1099,9 @@ var SC = (function () {
     html += '<div class="sc-tr net"><span class="c1">실수령액</span><span class="c2">' + won(a.net) + '</span><span class="c3">' + won(b.net) + '</span><span class="c4' + (b.net - a.net < 0 ? ' up' : ' down') + '">' + signed(b.net - a.net) + '</span></div>';
     el('scTbl').innerHTML = html;
 
-    var note = '· 비과세 식대 ' + (nontax() > 0 ? won(nontax()) : '없음') + '은 세전 월급에 포함하고 보험료·소득세 기준에서 뺐어요.';
+    var note = nontax() > 0
+      ? '· 비과세 식대 ' + won(nontax()) + '은 세전 월급에 포함하고 보험료·소득세 기준에서 뺐어요.'
+      : '· 시급 모드는 식대 비과세 없이 계산했어요.';
     note += '<br>· 월급이 올라서 금액이 같이 늘어난 항목도 있어요. 요율만 바뀐 영향은 위 ‘2027년에 뭐가 바뀌나’ 카드에 정리했어요.';
     if (state.emp === 'self') note += '<br>· 자영업자(지역가입자)는 소득세를 빼고 보험료만 비교했어요. 사업소득세는 필요경비·경비율에 따라 크게 달라집니다.';
     if (state.emp === 'free') note += '<br>· 프리랜서는 사업소득 3% + 지방소득세 0.3%를 원천징수로 뺐어요. 건강보험 피부양자라면 보험료는 0원일 수 있어요.';
@@ -1119,7 +1121,7 @@ var SC = (function () {
       },
       {
         k: '건강보험',
-        t: '3.595% 동결',
+        t: (state.emp === 'employee' ? '3.595%' : '7.19%') + ' 동결',
         m: '변동 없음',
         flat: true,
         p: '2027년에도 요율이 그대로예요.'
