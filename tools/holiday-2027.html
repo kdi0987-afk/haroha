@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-1852052389156098">
+<meta name="google-site-verification" content="lYgCGZfiaIOv0V4HuaJ-5FvDCjOPNpDJMG3eLB77DM0" />
+<meta name="naver-site-verification" content="badabd0d2382ff455877fc1efe81e4b629bf1829" />
+<title>2027년 연차 붙여쓰기 계산기 — 연차 1일로 6일 쉬는 황금연휴 조합 — 하루툴</title>
+<meta name="description" content="2027년 공휴일 24일(대체공휴일 7일)을 반영해, 내 연차로 가장 길게 쉬는 조합을 자동으로 찾아 줍니다. 추석에 하루만 쓰면 6일, 5월에 하루만 쓰면 5일. 달력에서 날짜를 눌러 내 연차를 직접 배치해 보세요.">
+<meta name="keywords" content="2027 연차, 연차 붙여쓰기, 2027 공휴일, 2027 대체공휴일, 2027 황금연휴, 연차 계산기, 2027 설날 연휴, 2027 추석 연휴, 2027년 달력, 징검다리 연휴, 연차 계획, 노동절 공휴일, 제헌절 공휴일, 근로자의 날, 월력요항, 하루툴">
+<meta name="ht-tool" content="holiday-2027">
+<meta name="theme-color" content="#FBFAF6">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://harutool.kr/tools/holiday-2027.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="하루툴">
+<meta property="og:title" content="2027년, 연차 며칠로 최대 며칠 쉴 수 있을까요? — 하루툴">
+<meta property="og:description" content="2027년은 공휴일이 설날·추석·5월에 몰려 있어요. 연차 1일로 6일 쉬는 9월 조합부터, 4일로 10일 쉬는 10월까지 자동으로 찾아 드립니다.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://harutool.kr/tools/holiday-2027.html">
+<meta property="og:image" content="https://harutool.kr/assets/og-harutool.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="하루툴 — 2027년 연차 붙여쓰기 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://harutool.kr/assets/og-harutool.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Pen+Script&display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/site.css?v=3.7">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" sizes="180x180">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="하루툴">
+<script src="../assets/pwa.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "url": "https://harutool.kr/tools/holiday-2027.html",
+  "name": "2027년 연차 붙여쓰기 계산기",
+  "applicationCategory": "UtilityApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko-KR",
+  "description": "2027년 법정공휴일과 대체공휴일을 반영해 내 연차로 가장 길게 쉬는 조합을 찾아 주고, 달력에서 연차를 직접 배치해 총 연휴 일수를 계산합니다.",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "2027년 공휴일은 모두 며칠인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2027년 관공서 공휴일은 일요일을 뺀 날짜로 24일이고, 이 가운데 대체공휴일이 7일입니다. 주 5일제로 일하는 직장인 기준으로는 토요일 52일을 더한 뒤 토요일과 겹치는 공휴일 5일을 빼서 실제로 쉬는 날이 119일입니다. 우주항공청이 발표한 「2027년 월력요항」의 숫자와 같습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "2027년 설날 연휴와 추석 연휴는 언제인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "설날은 음력 1월 1일인 2월 7일 일요일이고, 연휴는 2월 6일 토요일부터 2월 8일 월요일까지입니다. 설날이 일요일과 겹쳐 2월 9일 화요일이 대체공휴일이라 사실상 2월 6일부터 9일까지 나흘을 쉽니다. 추석은 9월 15일 수요일이고 연휴는 9월 14일 화요일부터 16일 목요일까지 사흘입니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "연차 하루로 가장 길게 쉬는 날은 언제인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "2027년에는 9월 13일 월요일 하루만 연차를 쓰면 9월 11일 토요일부터 16일 목요일까지 6일을 쉬고, 9월 17일 금요일 하루를 쓰면 9월 14일부터 19일까지 6일을 쉽니다. 설날 2월 5일 금요일이나 5월 4일 화요일도 하루로 5일을 만들 수 있습니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "노동절과 제헌절도 공휴일인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 2026년 4월 「관공서의 공휴일에 관한 규정」이 개정되면서 노동절(5월 1일)과 제헌절(7월 17일)이 관공서 공휴일이 됐습니다. 2027년에는 5월 1일이 토요일이라 5월 3일 월요일이 대체공휴일이고, 7월 17일도 토요일이라 7월 19일 월요일이 대체공휴일입니다. 다만 회사가 근로자의 날을 별도로 쉬지 않는다면 위 계산기의 토글을 꺼 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "근로자의 날 토글은 왜 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "5월 1일 노동절은 관공서 공휴일이지만, 회사 취업규칙에 따라 실제로 쉬지 않는 곳이 아직 많습니다. 토글을 끄면 5월 1일과 그 대체공휴일인 5월 3일을 공휴일에서 빼고 계산합니다. 그래서 5월 연차 조합이 달라집니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "계산 결과와 회사 휴무일이 다른 이유는?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "이 계산기는 관공서 공휴일 기준입니다. 회사가 토요일을 근무일로 쓰거나, 창립기념일·하계휴가 같은 자체 휴무일을 두면 결과가 달라집니다. 선거일과 정부가 그때그때 정하는 임시공휴일은 미리 알 수 없어 넣지 않았습니다. 회사 공지를 함께 확인해 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "연차를 다 못 써서 소멸되면 어떻게 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "근로기준법상 연차휴가는 1년간 쓰지 않으면 소멸하고, 사용자가 근로자의 연차 사용을 촉진하지 않았다면 미사용 연차에 대해 연차휴가근로수당을 지급해야 합니다. 회사 규정에 따라 이월이나 보상 처리가 다르니 인사팀에 확인하는 게 정확합니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "하루툴", "item": "https://harutool.kr/" },
+    { "@type": "ListItem", "position": 2, "name": "생활·날짜", "item": "https://harutool.kr/index.html?cat=life" },
+    { "@type": "ListItem", "position": 3, "name": "2027년 연차 붙여쓰기 계산기" }
+  ]
+}
+</script>
+<style>
+/* 2027 연차 붙여쓰기 계산기 — 크림 바탕 · 헤어라인 · 큰 숫자 */
+.hv{
+  --line-soft:#F4EFE5; --line-2:#E3DBC9;
+  color:var(--ink);font-size:16px;line-height:1.7;letter-spacing:-0.015em;word-break:keep-all;
+}
+.hv *{box-sizing:border-box}
+.hv h2{
+  font-family:var(--font-round);font-weight:400;font-size:22px;line-height:1.4;
+  margin:0 0 4px;letter-spacing:-0.01em;color:var(--ink);
+}
+.hv .hv-sub{font-size:13.5px;color:var(--mut);margin:0 0 14px;line-height:1.65}
+.hv .hv-card{background:#fff;border:1px solid var(--line);border-radius:20px}
+
+/* ---------- 머리 ---------- */
+.hv-head{padding:30px 0 2px}
+.hv-head .page-title{margin-top:14px;font-size:clamp(26px,4.4vw,38px);line-height:1.32}
+.hv-mark{position:relative;white-space:nowrap;z-index:0}
+.hv-mark::after{
+  content:"";position:absolute;left:-1%;right:-1%;bottom:5px;height:10px;
+  background:#CDEBDD;border-radius:7px;z-index:-1;transform:rotate(-1.1deg);
+}
+.hv-lead{margin-top:12px;font-size:16px;line-height:1.78;color:var(--ink-2);max-width:660px}
+.hv-lead b{color:var(--ink);font-weight:700}
+.hv-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:16px;align-items:center}
+.hv-meta span{font-size:12px;font-weight:600;color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+.hv-meta span.ok{color:var(--mint-d);border-color:#CBEADF;background:var(--mint-bg)}
+.hv-hand{
+  font-family:var(--hand);font-size:21px;line-height:1.25;color:var(--mint-d);
+  display:inline-block;transform:rotate(-2deg);margin:14px 0 0 2px;
+}
+
+/* ---------- 1. 내 연차 ---------- */
+.hv-in{margin-top:26px;padding:20px 20px 16px}
+.hv-in-head{display:flex;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.hv-in-head > div{flex:1 1 auto;min-width:0}
+.hv-in-head h2{font-size:20px}
+.hv-in-head .hv-sub{margin:2px 0 0}
+.hv-amt{display:flex;align-items:flex-end;gap:10px;border-bottom:1.5px solid var(--line-2);padding:6px 0 8px;margin-top:10px;max-width:300px}
+.hv-amt:focus-within{border-bottom-color:var(--mint)}
+.hv-amt input{
+  flex:1 1 auto;width:100%;min-width:0;border:0;background:transparent;outline:0;
+  font-family:var(--font-num);font-size:clamp(30px,7vw,42px);font-weight:800;color:var(--ink);
+  padding:0;letter-spacing:-0.03em;font-variant-numeric:tabular-nums;
+  -moz-appearance:textfield;appearance:textfield;
+}
+.hv-amt input::-webkit-outer-spin-button,.hv-amt input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.hv-amt .u{flex:0 0 auto;font-size:16px;font-weight:700;color:var(--mut);padding-bottom:7px}
+.hv-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.hv-chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  font-family:inherit;font-size:12px;font-weight:600;border-radius:999px;padding:6px 11px;cursor:pointer;
+  transition:border-color .15s,color .15s,background .15s;
+}
+.hv-chip:hover{border-color:#CBEADF;color:var(--mint-d);background:var(--mint-bg)}
+.hv-chip.on{border-color:var(--mint);color:var(--mint-d);background:var(--mint-bg)}
+
+.hv-chk{display:flex;align-items:center;gap:12px;padding:13px 0 3px;cursor:pointer;position:relative;border-top:1px solid var(--line-soft);margin-top:14px}
+.hv-chk input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.hv-box{
+  flex:0 0 auto;width:24px;height:24px;border:1.5px solid var(--line-2);border-radius:8px;background:#fff;
+  display:grid;place-items:center;transition:background .16s,border-color .16s,transform .12s;
+}
+.hv-box svg{width:13px;height:13px;stroke:#fff;stroke-width:3.2;fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:0;transition:opacity .14s}
+.hv-chk:active .hv-box{transform:scale(.94)}
+.hv-chk input:checked + .hv-box{background:var(--mint);border-color:var(--mint)}
+.hv-chk input:checked + .hv-box svg{opacity:1}
+.hv-chk input:focus-visible + .hv-box{box-shadow:0 0 0 4px rgba(58,168,138,.18)}
+.hv-chk .tx{flex:1 1 auto;min-width:0}
+.hv-chk .tx b{display:block;font-size:14px;font-weight:600;color:var(--ink-2)}
+.hv-chk .tx em{display:block;font-style:normal;font-size:11.5px;color:var(--mut-2);margin-top:2px;line-height:1.55}
+.hv-chk input:checked ~ .tx b{color:var(--ink)}
+
+/* ---------- 2. 요약 ---------- */
+.hv-out{margin-top:16px;padding:20px 20px 16px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow)}
+.hv-kicker{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--mint-d);letter-spacing:.02em}
+.hv-kicker .dot{width:6px;height:6px;border-radius:50%;background:var(--mint);display:inline-block}
+.hv-kicker .stamp{margin-left:auto;font-weight:600;color:var(--mut-2);letter-spacing:0}
+.hv-one{margin-top:12px;font-size:clamp(17px,2.6vw,20px);line-height:1.55;font-weight:600;color:var(--ink)}
+.hv-one b{font-weight:800;color:var(--mint-d);font-variant-numeric:tabular-nums}
+.hv-one .n{font-family:var(--font-num);font-size:1.32em;font-weight:800;color:var(--ink);letter-spacing:-0.03em}
+
+.hv-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:14px}
+.hv-stat{border:1px solid var(--line);border-radius:14px;padding:11px 12px 10px;background:#FFFDF8;min-width:0}
+.hv-stat .k{font-size:11.5px;font-weight:700;color:var(--mut-2);letter-spacing:.01em;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hv-stat .v{font-family:var(--font-num);font-size:clamp(19px,4.4vw,24px);font-weight:800;color:var(--ink);letter-spacing:-0.04em;font-variant-numeric:tabular-nums;line-height:1.2;margin-top:2px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hv-stat .v small{font-size:12px;font-weight:700;color:var(--mut);margin-left:1px}
+.hv-stat.hl{background:var(--mint-bg);border-color:#CBEADF}
+.hv-stat.hl .v{color:var(--mint-d)}.hv-stat.warn{background:var(--peach-soft);border-color:#F3D6C4}
+.hv-stat.warn .v{color:var(--peach)}
+
+.hv-out-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid var(--line-soft)}
+.hv-out-foot p{flex:1 1 200px;font-size:11.5px;color:var(--mut-2);line-height:1.55;margin:0}
+.hv-copy{
+  flex:0 0 auto;display:inline-flex;align-items:center;gap:7px;
+  border:0;background:var(--ink);color:#fff;font-family:inherit;font-size:14px;font-weight:700;
+  border-radius:12px;padding:12px 16px;cursor:pointer;min-height:46px;
+  transition:transform .12s,background .15s;
+}
+.hv-copy:hover{background:#2E3B3B}
+.hv-copy:active{transform:translateY(1px)}
+.hv-copy svg{width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- 3. 황금연휴 조합 ---------- */
+.hv-sec{margin-top:28px}
+.hv-seg{display:flex;gap:5px;margin:2px 0 0;flex-wrap:wrap}
+.hv-seg button{
+  border:1px solid var(--line-2);background:#fff;color:var(--mut);font-family:inherit;
+  font-size:12.5px;font-weight:700;border-radius:999px;padding:8px 13px;cursor:pointer;min-height:38px;
+  transition:background .15s,color .15s,border-color .15s;
+}
+.hv-seg button[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+
+.hv-best{margin-top:12px;display:grid;gap:8px}
+.hv-row{
+  display:grid;grid-template-columns:72px minmax(0,1fr) auto;align-items:center;gap:12px;
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;
+  text-align:left;font-family:inherit;cursor:pointer;width:100%;
+  transition:border-color .14s,background .14s,transform .12s;
+}
+.hv-row:hover{border-color:#CBEADF;background:#FDFFFD}
+.hv-row:active{transform:translateY(1px)}
+.hv-row.on{border-color:var(--mint);background:var(--mint-bg)}
+.hv-row .days{font-family:var(--font-num);font-size:27px;font-weight:800;line-height:1;letter-spacing:-0.05em;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.hv-row .days small{font-size:12px;font-weight:700;color:var(--mut);margin-left:1px;letter-spacing:0}
+.hv-row .txt{min-width:0}
+.hv-row .txt b{display:block;font-size:13.5px;font-weight:700;color:var(--ink);letter-spacing:-0.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hv-row .txt span{display:block;font-size:11.5px;color:var(--mut);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hv-pill{
+  flex:0 0 auto;font-size:11.5px;font-weight:700;color:var(--mint-d);background:#fff;
+  border:1px solid #CBEADF;border-radius:999px;padding:5px 10px;white-space:nowrap;
+}
+.hv-row.on .hv-pill{background:var(--mint);border-color:var(--mint);color:#fff}
+
+.hv-mons{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+@media (min-width:721px){
+  .hv-stats{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+.hv-mon{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 11px 9px;
+  text-align:left;font-family:inherit;cursor:pointer;min-width:0;
+  transition:border-color .14s,background .14s,transform .12s;
+}
+.hv-mon:hover{border-color:#CBEADF;background:#FDFFFD}
+.hv-mon:active{transform:translateY(1px)}
+.hv-mon.on{border-color:var(--mint);background:var(--mint-bg)}
+.hv-mon .m{font-size:11.5px;font-weight:700;color:var(--mut-2);display:block}
+.hv-mon .big{font-family:var(--font-num);font-size:22px;font-weight:800;color:var(--ink);letter-spacing:-0.04em;line-height:1.15;margin-top:1px;display:block;font-variant-numeric:tabular-nums}
+.hv-mon .big small{font-size:11px;font-weight:700;color:var(--mut);margin-left:1px}
+.hv-mon .dt{font-size:10.5px;color:var(--mut);display:block;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hv-mon.off .big{color:var(--mut-2)}
+
+/* ---------- 4. 달력 시뮬레이터 ---------- */
+.hv-cal-card{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px 14px 12px}
+.hv-cal-wrap{margin-top:12px}
+@media (min-width:900px){
+  .hv-cal-wrap{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:12px;align-items:start}
+  .hv-cal-card{margin-top:0}
+  .hv-plan{margin-top:0}
+}
+.hv-caltop{display:flex;align-items:center;gap:8px;margin-bottom:10px}
+.hv-caltop .now{font-family:var(--font-round);font-size:19px;color:var(--ink);letter-spacing:-0.01em}
+.hv-caltop .now em{font-style:normal;font-size:12px;font-family:var(--font);font-weight:600;color:var(--mut);margin-left:6px}
+.hv-nav{display:flex;gap:4px;margin-left:auto}
+.hv-nav button{
+  width:34px;height:34px;border:1px solid var(--line-2);background:#fff;border-radius:10px;
+  display:grid;place-items:center;cursor:pointer;color:var(--ink-2);
+}
+.hv-nav button:hover{border-color:var(--mint);color:var(--mint-d)}
+.hv-nav button svg{width:14px;height:14px;stroke:currentColor;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+.hv-mtabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none;padding-bottom:6px;margin:0 -2px 6px}
+.hv-mtabs::-webkit-scrollbar{display:none}
+.hv-mtab{
+  flex:0 0 auto;border:1px solid transparent;background:#F7F4EC;color:var(--mut);
+  font-family:inherit;font-size:12.5px;font-weight:700;border-radius:999px;padding:7px 11px;cursor:pointer;
+  position:relative;min-height:36px;
+}
+.hv-mtab[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.hv-mtab i{position:absolute;top:6px;right:6px;width:4px;height:4px;border-radius:50%;background:var(--peach);display:none}
+.hv-mtab.has i{display:block}
+.hv-mtab[aria-pressed="true"] i{background:var(--yellow)}
+
+@media (min-width:900px){
+  .hv-mtabs{flex-wrap:wrap;overflow:visible;padding-bottom:0}
+}
+
+.hv-dows,.hv-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px}
+.hv-dows div{text-align:center;font-size:11px;font-weight:700;color:var(--mut-2);padding:2px 0 6px}
+.hv-dows div:first-child{color:#C0576F}
+.hv-dows div:last-child{color:var(--sky)}
+.hv-cell{
+  position:relative;aspect-ratio:1/1;border:0;background:transparent;border-radius:11px;
+  font-family:inherit;font-size:13.5px;font-weight:600;color:var(--ink-2);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;
+  cursor:default;padding:0;-webkit-tap-highlight-color:transparent;
+  transition:background .12s,color .12s,transform .1s;
+}
+.hv-cell.sun{color:#C0576F}
+.hv-cell.sat{color:var(--sky)}
+.hv-cell.hol{background:var(--peach-soft);color:var(--peach);font-weight:700}
+.hv-cell.hol.sub{background:#FBEDE2}
+.hv-cell.tap{cursor:pointer}
+.hv-cell.tap:hover{background:var(--mint-bg)}
+.hv-cell.tap:active{transform:scale(.94)}
+.hv-cell.leave{background:var(--mint);color:#fff;font-weight:800;box-shadow:0 6px 12px -9px rgba(46,142,118,.95)}
+.hv-cell.leave:hover{background:var(--mint-d)}
+.hv-cell.blank{visibility:hidden}
+.hv-cell .tag{position:absolute;bottom:3px;left:0;right:0;text-align:center;font-size:8.5px;font-weight:700;letter-spacing:-0.02em;line-height:1;color:inherit;opacity:.85;white-space:nowrap;overflow:hidden}
+.hv-cell.leave .tag{color:#fff}
+
+.hv-calnote{margin-top:10px;padding-top:10px;border-top:1px solid var(--line-soft);font-size:12px;color:var(--mut);line-height:1.6}
+.hv-calnote b{color:var(--ink-2);font-weight:700}
+.hv-calnote .hl{color:var(--mint-d);font-weight:700}
+.hv-holchips{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+.hv-holchips span{
+  font-size:11px;font-weight:600;color:var(--peach);background:var(--peach-soft);
+  border-radius:8px;padding:3px 8px;white-space:nowrap;
+}
+.hv-holchips span.s{color:#A9612F;background:#F6E7DA}
+
+.hv-legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;font-size:11px;color:var(--mut)}
+.hv-legend i{display:inline-block;width:11px;height:11px;border-radius:4px;margin-right:4px;vertical-align:-1px}
+
+/* 내 계획 */
+.hv-plan{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px 16px 14px}
+.hv-plan-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.hv-plan-top .lb{font-size:12px;font-weight:700;color:var(--mut)}.hv-plan-top .lb b{color:var(--ink)}
+.hv-plan-top .tot{margin-left:auto;font-size:13px;font-weight:700;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.hv-plan-top .tot b{font-family:var(--font-num);font-size:17px;color:var(--mint-d);letter-spacing:-0.03em}
+.hv-plan-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.hv-plan-list button{
+  display:inline-flex;align-items:center;gap:5px;border:1px solid #CBEADF;background:var(--mint-bg);color:var(--mint-d);
+  font-family:inherit;font-size:12.5px;font-weight:700;border-radius:999px;padding:6px 9px 6px 11px;cursor:pointer;min-height:34px;
+}
+.hv-plan-list button:hover{background:#DFF5EA}
+.hv-plan-list button svg{width:11px;height:11px;stroke:currentColor;stroke-width:2.4;fill:none;stroke-linecap:round}
+.hv-empty{font-size:12px;color:var(--mut-2);margin-top:9px;line-height:1.6}
+.hv-plan-foot{display:flex;gap:8px;margin-top:12px;padding-top:11px;border-top:1px solid var(--line-soft);flex-wrap:wrap}
+.hv-mini{
+  border:1px solid var(--line-2);background:#fff;color:var(--mut);font-family:inherit;
+  font-size:12px;font-weight:600;border-radius:999px;padding:7px 13px;cursor:pointer;min-height:36px;
+}
+.hv-mini:hover{border-color:var(--mint);color:var(--mint-d);background:var(--mint-bg)}
+
+/* 공휴일 표 */
+.hv-tbl{margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.hv-tbl table{width:100%;border-collapse:collapse;font-size:13px}
+.hv-tbl th,.hv-tbl td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line-soft);vertical-align:middle}
+.hv-tbl th{font-size:11.5px;font-weight:700;color:var(--mut-2);background:#FDFCF8;letter-spacing:.01em}
+.hv-tbl tr:last-child td{border-bottom:0}
+.hv-tbl td.dt{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums;white-space:nowrap}
+.hv-tbl td.nm{color:var(--ink-2)}
+.hv-tbl td.tg{text-align:right;white-space:nowrap}
+.hv-tbl .bd{font-size:10.5px;font-weight:700;border-radius:6px;padding:2px 7px;background:var(--line-soft);color:var(--mut)}
+.hv-tbl .bd.sub{background:var(--peach-soft);color:var(--peach)}
+.hv-tbl .bd.lab{background:#EAF2FB;color:var(--sky)}
+
+/* FAQ */
+.hv-faq{display:grid;gap:8px;margin:16px 0 0}
+.hv-faq details{background:#fff;border:1.5px solid var(--line);border-radius:16px;overflow:hidden;transition:border-color .15s ease}
+.hv-faq details:hover{border-color:#DCD3BF}
+.hv-faq summary{
+  display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;
+  padding:15px 17px;font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-0.02em;
+}
+.hv-faq summary::-webkit-details-marker{display:none}
+.hv-faq summary::after{content:"+";color:var(--mint-d);font-weight:500;font-size:19px;line-height:1;flex:0 0 auto;margin-left:auto}
+.hv-faq details[open] summary::after{content:"–"}
+.hv-faq .a{padding:0 17px 16px;font-size:13.5px;color:var(--ink-2);line-height:1.9;border-top:1px dashed var(--line);padding-top:13px;margin-top:2px;letter-spacing:-0.02em}
+.hv-faq .a b{color:var(--ink)}
+
+.hv-disc{margin-top:22px;padding:14px 16px;background:#FDFCF8;border:1px solid var(--line);border-radius:16px;font-size:11.5px;color:var(--mut);line-height:1.75}
+.hv-disc b{color:var(--ink-2)}
+
+.hv-tip{display:flex;gap:12px;align-items:flex-start;margin-top:16px;padding:14px 16px;background:#FDF6E9;border:1px solid #F1E3C8;border-radius:16px}
+.hv-tip .ti{flex:0 0 auto;width:26px;height:26px;border-radius:9px;background:#F6E3BC;color:var(--amber);display:grid;place-items:center}
+.hv-tip .ti svg{width:14px;height:14px;stroke:currentColor;stroke-width:2.1;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.hv-tip .tt{display:block;font-size:11px;font-weight:700;color:var(--amber);letter-spacing:.03em}
+.hv-tip p{font-size:13px;color:var(--ink-2);line-height:1.65;margin-top:2px}
+
+/* 하단 바 */
+.hv-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;
+  background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);
+  padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:10px;align-items:center;
+}
+.hv-bar.is-on{display:flex}
+.hv-bar .sl{flex:1 1 auto;min-width:0}
+.hv-bar .sl em{display:block;font-style:normal;font-size:11px;font-weight:600;color:var(--mut)}
+.hv-bar .sl b{display:block;font-family:var(--font-num);font-size:17px;font-weight:800;color:var(--ink);letter-spacing:-0.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hv-bar button{
+  flex:0 0 auto;border:0;background:var(--ink);color:#fff;font-family:inherit;font-size:13.5px;font-weight:700;
+  border-radius:12px;padding:11px 15px;min-height:44px;cursor:pointer;
+}
+
+@media (max-width:720px){
+  .hv-row{grid-template-columns:62px minmax(0,1fr) auto;gap:10px;padding:11px 12px}
+  .hv-row .days{font-size:24px}
+  .hv-mons{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hv-tbl table{font-size:12.5px}
+  .hv-tbl th,.hv-tbl td{padding:8px 10px}
+  .hv-hand{display:none}
+  .hv-page{padding-bottom:70px}
+}
+@media (max-width:430px){
+  .hv-mons{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hv-cell{font-size:12.5px;border-radius:9px}
+  .hv-cal-card{padding:12px 10px 10px}
+  .hv-in,.hv-out{padding-left:16px;padding-right:16px}
+}
+</style>
+<!-- GA4 방문 통계 (G-05GE6FMRL2) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-05GE6FMRL2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-05GE6FMRL2',{send_page_view:true,page_location:location.href,page_title:document.title});</script>
+<script src="/assets/analytics.js"></script>
+</head>
+<body class="hv-page">
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="../index.html" aria-label="하루툴 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+          <rect width="28" height="28" rx="8" fill="#1F2A2A"/>
+          <circle cx="10" cy="10" r="2.3" fill="#ffffff"/>
+          <circle cx="18" cy="10" r="2.3" fill="#FFFFFF"/>
+          <circle cx="10" cy="18" r="2.3" fill="#FFFFFF"/>
+          <circle cx="18" cy="18" r="2.3" fill="#ffffff"/>
+        </svg>
+      </span>
+      <span class="brand-name">하루툴</span>
+      <span class="brand-sub">매일을 더 쉽게</span>
+    </a>
+    <nav class="hdr-nav" aria-label="주요 메뉴">
+      <a href="../index.html#tools">툴 모아보기</a>
+      <a href="../ai-team.html">AI 친구들</a>
+      <a href="../about.html">소개</a>
+      <a class="hdr-cta" href="#hv-in">연차 계산</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap narrow">
+
+    <div class="page-head hv-head">
+      <nav class="crumb" aria-label="위치">
+        <a href="../index.html">홈</a><span class="sep" aria-hidden="true">/</span>
+        <a href="../index.html?cat=life">생활·날짜</a><span class="sep" aria-hidden="true">/</span>
+        <span class="here">2027년 연차 붙여쓰기</span>
+      </nav>
+      <h1 class="page-title">2027년, 연차 <span class="hv-mark">며칠로 몇 일</span><br>쉴 수 있을까요</h1>
+      <p class="hv-lead">2027년 공휴일은 <b>설날·추석·5월·10월</b>에 몰려 있어요. 연차를 어디에 하루 붙이느냐에 따라 쉬는 날이 <b>6일</b>이 되기도, <b>3일</b>이 되기도 합니다. 내 연차 일수를 넣으면 <b>가성비 좋은 조합부터 자동으로</b> 찾아 드려요.</p>
+      <p class="hv-meta">
+        <span class="ok">2027 월력요항 반영</span>
+        <span>대체공휴일 7일 포함</span>
+        <span>2026. 12. 13 확인</span>
+        <span>입력값 서버 전송 없음</span>
+      </p>
+      <span class="hv-hand">올해는 9월 추석이 제일 쏠쏠해요</span>
+    </div>
+
+    <div class="hv">
+
+      <!-- ============ 1. 내 연차 ============ -->
+      <section class="hv-card hv-in" id="hv-in" aria-labelledby="hvInTitle">
+        <div class="hv-in-head">
+          <div>
+            <h2 id="hvInTitle">내 연차는 며칠인가요</h2>
+            <p class="hv-sub">숫자만 바꾸면 아래 조합이 바로 다시 계산돼요.</p>
+          </div>
+        </div>
+
+        <div class="hv-amt">
+          <input id="hvTotal" type="text" inputmode="numeric" autocomplete="off" value="15" aria-label="내 연차 일수" aria-describedby="hvAmtHint">
+          <span class="u">일</span>
+        </div>
+        <p id="hvAmtHint" style="font-size:11.5px;color:var(--mut-2);margin-top:7px;line-height:1.6">2027년에 쓸 수 있는 연차 일수예요. 회사마다 다르니 인사 시스템에서 확인해 보세요.</p>
+        <div class="hv-chips" id="hvChips">
+          <button type="button" class="hv-chip" data-total="11">11일</button>
+          <button type="button" class="hv-chip on" data-total="15">15일</button>
+          <button type="button" class="hv-chip" data-total="20">20일</button>
+          <button type="button" class="hv-chip" data-total="25">25일</button>
+        </div>
+
+        <label class="hv-chk" for="hvLabor">
+          <input type="checkbox" id="hvLabor" checked>
+          <span class="hv-box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
+          <span class="tx">
+            <b>근로자의 날(5월 1일)도 쉬어요</b>
+            <em>2026년 4월부터 관공서 공휴일이 됐어요. 회사가 5월 1일을 안 쉬면 꺼 주세요 — 대체공휴일 5월 3일도 함께 빠집니다.</em>
+          </span>
+        </label>
+      </section>
+
+      <!-- ============ 2. 요약 ============ -->
+      <section class="hv-out" id="hv-out" aria-labelledby="hvOutTitle">
+        <p class="hv-kicker"><span class="dot" aria-hidden="true"></span><span id="hvOutTitle">내 2027년 휴가 요약</span><span class="stamp" id="hvStamp">연차 0일 기준</span></p>
+        <p class="hv-one" id="hvOne" aria-live="polite"></p>
+        <div class="hv-stats">
+          <div class="hv-stat hl"><span class="k">총 쉬는 날</span><span class="v" id="hvStatTotal">0<small>일</small></span></div>
+          <div class="hv-stat"><span class="k">쓴 연차</span><span class="v" id="hvStatUsed">0<small>일</small></span></div>
+          <div class="hv-stat"><span class="k">가장 긴 연휴</span><span class="v" id="hvStatLong">0<small>일</small></span></div>
+          <div class="hv-stat"><span class="k">3일 이상 연휴</span><span class="v" id="hvStatChain">0<small>번</small></span></div>
+        </div>
+        <div class="hv-out-foot">
+          <p id="hvOutNote">연차를 하나도 안 쓰면 119일을 쉬어요.</p>
+          <button type="button" class="hv-copy" id="hvCopy">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg>
+            내 계획 복사
+          </button>
+        </div>
+      </section>
+
+      <!-- ============ 3. 황금연휴 조합 ============ -->
+      <section class="hv-sec" id="hv-best" aria-labelledby="hvBestTitle">
+        <h2 id="hvBestTitle">연차를 어디에 쓸까요</h2>
+        <p class="hv-sub">주말·공휴일 사이를 연차로 메운 조합을 효율 순으로 골랐어요. 누르면 내 달력에 바로 담깁니다.</p>
+        <div class="hv-seg" role="group" aria-label="정렬 기준">
+          <button type="button" data-sort="value" aria-pressed="true">가성비순</button>
+          <button type="button" data-sort="long" aria-pressed="false">길게 쉬는 순</button>
+        </div>
+        <div class="hv-best" id="hvBest"></div>
+
+        <h2 style="margin-top:26px;font-size:19px">월별로 한 조합씩</h2>
+        <p class="hv-sub">그 달에서 제일 남는 장사 하나만 골랐어요.</p>
+        <div class="hv-mons" id="hvMons"></div>
+      </section>
+
+      <!-- ============ 4. 달력 시뮬레이터 ============ -->
+      <section class="hv-sec" id="hv-cal" aria-labelledby="hvCalTitle">
+        <h2 id="hvCalTitle">달력에서 직접 찍어 보기</h2>
+        <p class="hv-sub">회색이 아닌 날을 톡톡 누르면 그날이 연차가 돼요. 앞뒤 휴일과 이어져 며칠이 되는지 바로 나옵니다.</p>
+
+        <div class="hv-cal-wrap">
+        <div class="hv-cal-card">
+          <div class="hv-caltop">
+            <span class="now" id="hvCalNow">1월 <em>2027</em></span>
+            <div class="hv-nav">
+              <button type="button" id="hvPrev" aria-label="이전 달"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+              <button type="button" id="hvNext" aria-label="다음 달"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+            </div>
+          </div>
+          <div class="hv-mtabs" id="hvTabs" role="group" aria-label="월 선택"></div>
+          <div class="hv-dows" aria-hidden="true"><div>일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div>토</div></div>
+          <div class="hv-grid" id="hvGrid" role="grid" aria-label="2027년 월별 달력"></div>
+          <div class="hv-calnote" id="hvCalNote"></div>
+          <div class="hv-holchips" id="hvCalHols"></div>
+          <div class="hv-legend">
+            <span><i style="background:var(--peach-soft);border:1px solid #F3D6C4"></i>공휴일</span>
+            <span><i style="background:#FBEDE2;border:1px solid #F3D6C4"></i>대체공휴일</span>
+            <span><i style="background:var(--mint)"></i>내 연차</span>
+            <span><i style="background:#fff;border:1.5px solid var(--line-2)"></i>평일 — 눌러서 추가</span>
+          </div>
+        </div>
+        <div class="hv-plan">
+          <div class="hv-plan-top">
+            <span class="lb"><b id="hvPlanCount">0</b>일 담았어요</span>
+            <span class="tot">남은 연차 <b id="hvPlanLeft">15일</b></span>
+          </div>
+          <div class="hv-plan-list" id="hvPlanList"></div>
+          <p class="hv-empty" id="hvPlanEmpty">아직 담은 연차가 없어요. 위 추천을 누르거나 달력에서 날짜를 찍어 보세요.</p>
+          <div class="hv-plan-foot">
+            <button type="button" class="hv-mini" id="hvClear">전부 지우기</button>
+            <button type="button" class="hv-mini" id="hvAuto">가성비 좋은 것부터 담기</button>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <!-- ============ 5. 공휴일 표 ============ -->
+      <section class="hv-sec" aria-labelledby="hvTblTitle">
+        <h2 id="hvTblTitle">2027년 공휴일 24일</h2>
+        <p class="hv-sub">우주항공청 「2027년 월력요항」과 「관공서의 공휴일에 관한 규정」을 대조해 정리했어요. 신정·현충일은 주말과 겹쳐도 대체공휴일이 없습니다.</p>
+        <div class="hv-tbl">
+          <table>
+            <thead><tr><th>날짜</th><th>공휴일</th><th>구분</th></tr></thead>
+            <tbody id="hvTblBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <aside class="hv-tip">
+        <span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>
+        <div>
+          <span class="tt">한 줄 팁</span>
+          <p>연차는 회계연도가 아니라 <b>입사일 기준</b>으로 계산하는 회사가 많아요. 내 연차가 1월에 새로 생기는지, 입사일에 생기는지 먼저 확인하면 이 계산기가 딱 맞아떨어집니다.</p>
+        </div>
+      </aside>
+
+      <aside class="ad-wrap" aria-label="광고">
+        <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+          <span class="ad-tag">AD</span>
+          <span class="ad-note">광고 영역</span>
+          <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+        </div>
+      </aside>
+
+      <!-- ============ FAQ ============ -->
+      <section class="hv-sec" aria-labelledby="hvFaqTitle">
+        <h2 id="hvFaqTitle">자주 묻는 질문</h2>
+        <div class="hv-faq">
+          <details>
+            <summary>2027년 공휴일은 모두 며칠인가요?</summary>
+            <div class="a">일요일을 뺀 <b>공휴일이 24일</b>이고, 그중 <b>대체공휴일이 7일</b>이에요. 주 5일제로 일한다면 토요일 52일을 더한 뒤 토요일과 겹치는 공휴일 5일(2월 6일·5월 1일·7월 17일·10월 9일·12월 25일)을 빼서 <b>실제로는 119일</b>을 쉽니다. 우주항공청이 발표한 「2027년 월력요항」과 같은 숫자예요.</div>
+          </details>
+          <details>
+            <summary>설날과 추석 연휴는 언제인가요?</summary>
+            <div class="a">설날은 음력 1월 1일인 <b>2월 7일(일)</b>이고 연휴는 2월 6~8일이에요. 설날이 일요일과 겹쳐 <b>2월 9일(화)이 대체공휴일</b>이라 사실상 <b>2월 6일부터 9일까지 나흘</b>을 쉽니다. 추석은 <b>9월 15일(수)</b>이고 연휴는 9월 14~16일 사흘이에요.</div>
+          </details>
+          <details>
+            <summary>연차 하루로 가장 길게 쉬는 날은요?</summary>
+            <div class="a"><b>9월 13일(월) 하루</b>만 쓰면 9월 11일(토)부터 16일(목)까지 <b>6일</b>을 쉬어요. 9월 17일(금)을 쓰면 14~19일 6일이 되고, 설날 2월 5일(금)이나 5월 4일(화)도 하루로 <b>5일</b>을 만들 수 있습니다.</div>
+          </details>
+          <details>
+            <summary>노동절과 제헌절도 공휴일인가요?</summary>
+            <div class="a">네. 2026년 4월 규정이 개정되면서 <b>노동절(5월 1일)</b>과 <b>제헌절(7월 17일)</b>이 관공서 공휴일이 됐어요. 2027년에는 둘 다 토요일이라 <b>5월 3일(월)</b>과 <b>7월 19일(월)</b>이 대체공휴일입니다. 다만 회사가 근로자의 날을 따로 쉬지 않으면 위 토글을 꺼 주세요.</div>
+          </details>
+          <details>
+            <summary>회사 휴무일과 결과가 다른 이유는요?</summary>
+            <div class="a">이 계산기는 <b>관공서 공휴일 기준</b>이에요. 토요일 근무, 창립기념일, 하계휴가 같은 회사 자체 휴무가 있으면 달라집니다. 선거일과 정부가 그때그때 정하는 <b>임시공휴일</b>은 미리 알 수 없어 넣지 않았어요.</div>
+          </details>
+          <details>
+            <summary>연차를 못 쓰고 해가 바뀌면 어떻게 되나요?</summary>
+            <div class="a">근로기준법상 연차휴가는 1년간 쓰지 않으면 소멸하고, 회사가 연차 사용을 촉진하지 않았다면 미사용 연차에 대한 <b>연차휴가근로수당</b>을 지급해야 해요. 이월이나 보상 처리는 회사 규정마다 다르니 인사팀에 확인하는 게 가장 정확합니다.</div>
+          </details>
+        </div>
+      </section>
+
+      <div class="hv-disc">
+        <b>※ 안내</b> — 2027년 공휴일은 우주항공청 「2027년 월력요항」(2026. 6. 29. 발표)과 「관공서의 공휴일에 관한 규정」 제2조·제3조를 대조해 넣었고, 음력 명절(설날 2.7 · 부처님오신날 5.13 · 추석 9.15)은 한국천문연구원 달력자료와 교차 확인했어요. 회사 취업규칙·단체협약에 따른 휴무일은 반영되지 않습니다. 담은 연차는 이 브라우저에만 저장되고 서버로 보내지 않아요.
+      </div>
+
+    </div>
+
+    <nav class="related" aria-label="관련 계산기">
+      <h3>이것도 같이 보면 좋아요</h3>
+      <ul>
+        <li><a href="salary-2027.html">2027년 월급 변화 계산기</a><span>연봉 협상 전에 실수령부터</span></li>
+        <li><a href="yearend-simulator.html">연말정산 통합 환급액</a><span>카드·연금·월세·기부 한 번에</span></li>
+        <li><a href="yearend-checklist.html">연말 마감 혜택 체크리스트</a><span>12월 31일 전에 챙길 것</span></li>
+      </ul>
+    </nav>
+
+    <div class="nextup">
+      <div>
+        <h3>2027년엔 월급도 바뀌어요</h3>
+        <p>국민연금 4.75→5.0%, 장기요양 13.14→13.90%. 실수령이 얼마나 달라지는지 확인해 보세요.</p>
+      </div>
+      <a href="salary-2027.html">2027 월급 변화 계산기 →</a>
+    </div>
+  </div>
+</main>
+
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-brand">
+      <a class="brand" href="../index.html" aria-label="하루툴 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+            <rect width="28" height="28" rx="9" fill="#3AA88A"/>
+            <circle cx="10.5" cy="10.5" r="2.2" fill="#ffffff"/>
+            <circle cx="17.5" cy="10.5" r="2.2" fill="#ffffff"/>
+            <circle cx="10.5" cy="17.5" r="2.2" fill="#ffffff"/>
+            <circle cx="17.5" cy="17.5" r="2.2" fill="#ffffff"/>
+          </svg>
+        </span>
+        <span class="brand-name">하루툴</span>
+        <span class="brand-sub">매일을 더 쉽게</span>
+      </a>
+      <p class="ftr-about">매일 쓰는 계산기와 변환기를 한곳에 모았습니다. 설치 없이 브라우저에서 바로 쓰고, 입력한 값은 어디에도 남지 않습니다. 광고 수익으로 운영됩니다.</p>
+    </div>
+    <nav aria-label="툴 목록">
+      <h4>Tools</h4>
+      <ul>
+        <li><a href="holiday-2027.html">2027 연차 붙여쓰기 계산기</a></li>
+        <li><a href="salary-2027.html">2027 월급 변화 계산기</a></li>
+        <li><a href="yearend-simulator.html">연말정산 통합 환급액</a></li>
+        <li><a href="yearend-card.html">연말정산 카드 소득공제</a></li>
+        <li><a href="rent-tax.html">월세 세액공제 계산기</a></li>
+        <li><a href="pension-tax.html">연금저축·IRP 세액공제</a></li>
+        <li><a href="salary-calc.html">연봉 실수령액 계산기</a></li>
+        <li><a href="percent-calc.html">퍼센트·할인·부가세 계산기</a></li>
+        <li><a href="parttime-calc.html">주휴수당·알바 급여 계산기</a></li>
+        <li><a href="heating-calc.html">겨울 난방비 계산기</a></li>
+        <li><a href="split-bill.html">모임·회식 N빵 정산기</a></li>
+        <li><a href="pyeong-calc.html">평수·단위 변환기</a></li>
+        <li><a href="ai-plan.html">AI 요금제 추천기</a></li>
+        <li><a href="yearend-checklist.html">연말 마감 혜택 체크리스트</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="안내">
+      <h4>Info</h4>
+      <ul>
+        <li><a href="../ai-team.html">AI 친구들 소개</a></li>
+        <li><a href="../about.html">서비스 소개</a></li>
+        <li><a href="../privacy.html">개인정보처리방침</a></li>
+        <li><a href="../about.html#contact">문의·제안</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="ftr-base">
+    <span>© 2026 하루툴. 모든 계산 결과는 참고용입니다.</span>
+    <span>입력값은 서버로 전송되지 않습니다.</span>
+  </div>
+</footer>
+
+<div class="hv-bar" id="hvBar">
+  <div class="sl">
+    <em id="hvBarLb">2027년 총 쉬는 날</em>
+    <b id="hvBarNum">0일</b>
+  </div>
+  <button type="button" id="hvBarBtn">계획 복사</button>
+</div>
+<div class="toast" id="hvToast" role="status" aria-live="polite"></div>
+
+<script src="../assets/tools.js"></script>
+<script>
+/* ===== 2027 연차 붙여쓰기 계산 — 핵심 로직 ===== */
+var HV = (function () {
+  'use strict';
+
+  /* ---------- 2027년 법정공휴일 (우주항공청 월력요항 · 관공서의 공휴일에 관한 규정 제2조) ---------- */
+  var HOL = [
+    { d: '2027-01-01', n: '신정' },
+    { d: '2027-02-06', n: '설날 연휴' },
+    { d: '2027-02-07', n: '설날' },
+    { d: '2027-02-08', n: '설날 연휴' },
+    { d: '2027-02-09', n: '대체공휴일', f: '설날' },
+    { d: '2027-03-01', n: '삼일절' },
+    { d: '2027-05-01', n: '노동절', labor: true },
+    { d: '2027-05-03', n: '대체공휴일', f: '노동절', labor: true },
+    { d: '2027-05-05', n: '어린이날' },
+    { d: '2027-05-13', n: '부처님오신날' },
+    { d: '2027-06-06', n: '현충일' },
+    { d: '2027-07-17', n: '제헌절' },
+    { d: '2027-07-19', n: '대체공휴일', f: '제헌절' },
+    { d: '2027-08-15', n: '광복절' },
+    { d: '2027-08-16', n: '대체공휴일', f: '광복절' },
+    { d: '2027-09-14', n: '추석 연휴' },
+    { d: '2027-09-15', n: '추석' },
+    { d: '2027-09-16', n: '추석 연휴' },
+    { d: '2027-10-03', n: '개천절' },
+    { d: '2027-10-04', n: '대체공휴일', f: '개천절' },
+    { d: '2027-10-09', n: '한글날' },
+    { d: '2027-10-11', n: '대체공휴일', f: '한글날' },
+    { d: '2027-12-25', n: '성탄절' },
+    { d: '2027-12-27', n: '대체공휴일', f: '성탄절' }
+  ];
+  var HOLMAP = {};
+  HOL.forEach(function (h) { HOLMAP[h.d] = h; });
+
+  var YEAR = 2027;
+  var DOW = ['일', '월', '화', '수', '목', '금', '토'];
+  var MON = ['1월', '2월', '3월', '4월', '5월', '6월', '7월', '8월', '9월', '10월', '11월', '12월'];
+  var KEY = 'hu:holiday2027';
+
+  function p2(n) { return (n < 10 ? '0' : '') + n; }
+  function dn(y, m, d) { return Date.UTC(y, m - 1, d) / 86400000; }
+  function str(t) {
+    var x = new Date(t * 86400000);
+    return x.getUTCFullYear() + '-' + p2(x.getUTCMonth() + 1) + '-' + p2(x.getUTCDate());
+  }
+  function md(t) { var x = new Date(t * 86400000); return (x.getUTCMonth() + 1) + '/' + x.getUTCDate(); }
+  function mdw(t) { var x = new Date(t * 86400000); return (x.getUTCMonth() + 1) + '/' + x.getUTCDate() + '(' + DOW[x.getUTCDay()] + ')'; }
+  function mon(t) { return new Date(t * 86400000).getUTCMonth() + 1; }
+  function day(t) { return new Date(t * 86400000).getUTCDate(); }
+  function dow(t) { return new Date(t * 86400000).getUTCDay(); }
+
+  var state = { total: 15, labor: true, leave: {}, month: 1, sort: 'value' };
+  var model = null;
+
+  /* ---------- 날짜 모델 ---------- */
+  function build() {
+    var START = dn(2026, 12, 28), END = dn(2028, 1, 3);
+    var days = [], i = 0;
+    for (var t = START; t <= END; t++) {
+      var s = str(t);
+      var h = HOLMAP[s];
+      if (h && h.labor && !state.labor) h = null;
+      var w = dow(t);
+      days.push({
+        t: t, s: s, i: i++, dow: w,
+        hol: h ? h.n : null, sub: !!(h && h.f), labor: !!(h && h.labor),
+        holFor: h && h.f ? h.f : null,
+        weekend: w === 0 || w === 6
+      });
+    }
+    var pref = [0];
+    days.forEach(function (x) {
+      pref.push(pref[pref.length - 1] + ((x.weekend || x.hol) ? 0 : 1));
+    });
+    return { days: days, pref: pref, start: START, end: END };
+  }
+
+  function byDate(s) {
+    for (var k = 0; k < model.days.length; k++) if (model.days[k].s === s) return model.days[k];
+    return null;
+  }
+  function isFree(x) { return x.weekend || !!x.hol || !!state.leave[x.s]; }
+  function isWork(x) { return !(x.weekend || !!x.hol); }
+  function workBetween(a, b) { /* day-objects inclusive */
+    if (b.i < a.i) return 0;
+    return model.pref[b.i + 1] - model.pref[a.i];
+  }
+
+  /* ---------- 계획 집계 ---------- */
+  function plan() {
+    var days = model.days;
+    var baseTotal = 0, extra = 0, used = 0;
+    var runs = [], cur = null;
+    days.forEach(function (x) {
+      var inYear = x.s.slice(0, 4) === '' + YEAR;
+      var free = isFree(x);
+      if (inYear) {
+        if (x.weekend || x.hol) baseTotal++;
+        if (state.leave[x.s]) used++;
+      }
+      if (free) {
+        if (!cur) cur = { s: x.t, e: x.t, n: 0 };
+        cur.e = x.t; cur.n++;
+      } else if (cur) { runs.push(cur); cur = null; }
+    });
+    if (cur) runs.push(cur);
+
+    var longest = runs[0];
+    runs.forEach(function (r) { if (r.n > longest.n) longest = r; });
+    var chains = runs.filter(function (r) {
+      var a = mon(r.s) === 12 && new Date(r.s * 86400000).getUTCFullYear() === YEAR;
+      return r.n >= 3 && new Date(r.s * 86400000).getUTCFullYear() === YEAR;
+    }).length;
+
+    return {
+      baseTotal: baseTotal, used: used, totalRest: baseTotal + used,
+      runs: runs, longest: longest, chains: chains
+    };
+  }
+
+  /* ---------- 추천 조합 계산 ---------- */
+  var recCache = { key: '', all: [] };
+  function recs() {
+    var ck = (state.labor ? 'L' : 'N') + '|' + Math.min(Math.max(state.total, 1), 6);
+    if (recCache.key === ck) return recCache.all;
+
+    var days = model.days, out = [], seen = {};
+    /* 휴일 덩어리(주말·공휴일 연속 구간) */
+    var blocks = [], cur = null;
+    days.forEach(function (x) {
+      if (x.weekend || x.hol) {
+        if (!cur) { cur = { s: x.i, e: x.i }; } else { cur.e = x.i; }
+      } else if (cur) { blocks.push(cur); cur = null; }
+    });
+    if (cur) blocks.push(cur);
+
+    var cap = Math.min(Math.max(state.total, 1), 6);
+    for (var i = 0; i < blocks.length; i++) {
+      for (var j = i; j < blocks.length; j++) {
+        var s0 = blocks[i].s, e0 = blocks[j].e;
+        var coreLeave = model.pref[e0 + 1] - model.pref[s0];
+        var pre = i > 0 ? (model.pref[s0] - model.pref[blocks[i - 1].e + 1]) : 0;
+        var post = j < blocks.length - 1 ? (model.pref[blocks[j + 1].s] - model.pref[e0 + 1]) : 0;
+        for (var a = 0; a <= Math.min(pre, cap); a++) {
+          for (var b = 0; b <= Math.min(post, cap); b++) {
+            var leave = a + coreLeave + b;
+            if (leave < 1 || leave > cap) continue;
+            var s = s0 - a, e = e0 + b;
+            if (s < 0 || e > days.length - 1) continue;
+            var total = e - s + 1;
+            if (total < 3) continue;
+            var ks = days[s].s + '|' + days[e].s;
+            if (seen[ks]) continue;
+            seen[ks] = 1;
+            out.push(makeRec(s, e, total, leave));
+          }
+        }
+      }
+    }
+    out = out.filter(function (r) { return r.sy === YEAR; });
+    recCache = { key: ck, all: out };
+    return out;
+  }
+
+  function makeRec(s, e, total, leave) {
+    var days = model.days, ld = [], cost = 0;
+    for (var k = s; k <= e; k++) {
+      var x = days[k];
+      if (isWork(x)) {
+        ld.push(x);
+        var d = x.dow;
+        cost += (d === 1 || d === 5) ? 0 : (d === 2 || d === 4 ? 1 : 2); /* 월·금 선호, 수요일 꼴찌 */
+      }
+    }
+    return {
+      s: days[s].t, e: days[e].t, sIdx: s, eIdx: e, total: total, leave: leave,
+      ratio: total / leave, ld: ld, cost: cost,
+      sy: new Date(days[s].t * 86400000).getUTCFullYear(),
+      sm: new Date(days[s].t * 86400000).getUTCMonth() + 1
+    };
+  }
+
+  function pickList(mode, n) {
+    var list = recs().filter(function (r) { return r.total >= 4; });
+    list.sort(mode === 'long'
+      ? function (x, y) { return y.total - x.total || x.leave - y.leave || y.ratio - x.ratio; }
+      : function (x, y) { return y.ratio - x.ratio || y.total - x.total || x.cost - y.cost || x.s - y.s; });
+    var out = [], keySeen = {}, mcount = {};
+    for (var k = 0; k < list.length && out.length < n; k++) {
+      var r = list[k];
+      var kk = r.sm + '|' + r.total + '|' + r.leave;
+      if (keySeen[kk]) continue;
+      if ((mcount[r.sm] || 0) >= 2) continue;
+      keySeen[kk] = 1; mcount[r.sm] = (mcount[r.sm] || 0) + 1;
+      out.push(r);
+    }
+    return out;
+  }
+
+  function monthBest(m) {
+    var list = recs().filter(function (r) { return r.sm === m && r.total >= 3; });
+    list.sort(function (x, y) { return y.ratio - x.ratio || y.total - x.total || x.cost - y.cost || x.s - y.s; });
+    return list[0] || null;
+  }
+
+  /* ---------- 문구 ---------- */
+  function leaveTxt(r) {
+    if (!r.ld.length) return '';
+    var a = r.ld[0], b = r.ld[r.ld.length - 1];
+    if (r.ld.length === 1) return mdw(a.t);
+    if (r.ld.length <= 3) return r.ld.map(function (x) { return md(x.t); }).join('·');
+    var sameMonth = mon(a.t) === mon(b.t);
+    return sameMonth ? md(a.t) + '~' + md(b.t) + ' 사이 ' + r.ld.length + '일' : r.ld.length + '일';
+  }
+  function whenTxt(r) {
+    var n = r.ld.length;
+    if (n === 1) return leaveTxt(r) + ' 하루만 쓰면';
+    if (n <= 3) return leaveTxt(r) + ' 연차 ' + n + '일 쓰면';
+    return '연차 ' + n + '일 쓰면';
+  }
+  function rangeTxt(r) {
+    return md(r.s) + '(' + DOW[dow(r.s)] + ')~' + md(r.e) + '(' + DOW[dow(r.e)] + ')';
+  }
+  function applied(r) {
+    if (!r.ld.length) return false;
+    for (var k = 0; k < r.ld.length; k++) if (!state.leave[r.ld[k].s]) return false;
+    return true;
+  }
+
+  /* ---------- 저장 ---------- */
+  function save() {
+    try {
+      window.localStorage.setItem(KEY, JSON.stringify({ total: state.total, labor: state.labor, leave: Object.keys(state.leave) }));
+    } catch (e) {}
+  }
+  function load() {
+    try {
+      var raw = window.localStorage.getItem(KEY);
+      if (!raw) return;
+      var o = JSON.parse(raw);
+      if (typeof o.total === 'number' && o.total >= 0 && o.total < 365) state.total = o.total;
+      if (typeof o.labor === 'boolean') state.labor = o.labor;
+      if (o.leave && o.leave.length) o.leave.forEach(function (s) { if (HOLMAP[s] === undefined && /^2027-/.test(s)) state.leave[s] = true; });
+    } catch (e) {}
+  }
+
+  /* ---------- 렌더 ---------- */
+  var el = function (id) { return document.getElementById(id); };
+
+  function renderSummary() {
+    var p = plan();
+    var left = state.total - p.used;
+    el('hvStatTotal').innerHTML = p.totalRest + '<small>일</small>';
+    el('hvStatUsed').innerHTML = p.used + '<small>일</small>';
+    el('hvStatLong').innerHTML = p.longest.n + '<small>일</small>';
+    el('hvStatChain').innerHTML = p.chains + '<small>번</small>';
+
+    var usedBox = el('hvStatUsed').parentNode;
+    usedBox.className = 'hv-stat' + (left < 0 ? ' warn' : '');
+
+    var note = el('hvOutNote');
+    var one = el('hvOne');
+    if (p.used === 0) {
+      one.innerHTML = '연차 없이도 <span class="n">' + p.baseTotal + '일</span>을 쉬어요. 연차를 얹으면 여기서 더 늘어납니다.';
+      note.innerHTML = '연차를 하나도 안 쓰면 ' + p.baseTotal + '일을 쉬어요. 주말과 공휴일만 센 숫자예요.';
+      el('hvStamp').textContent = '연차 0일 기준';
+    } else if (left < 0) {
+      one.innerHTML = '연차 <b>' + state.total + '일</b>보다 <b>' + (-left) + '일</b> 더 담았어요. 하나 빼 볼까요?';
+      note.innerHTML = '담은 연차가 내 연차보다 ' + (-left) + '일 많아요.';
+      el('hvStamp').textContent = '연차 초과';
+    } else {
+      one.innerHTML = '연차 <span class="n">' + state.total + '일</span> 중 <b>' + p.used + '일</b>을 쓰면, 2027년에 <span class="n">' + p.totalRest + '일</span>을 쉬어요.';
+      var gain = p.used ? (p.totalRest - p.baseTotal) / p.used : 0;
+      note.innerHTML = '가장 긴 연휴는 <b>' + md(p.longest.s) + '~' + md(p.longest.e) + ' ' + p.longest.n + '일</b>이고, 남은 연차는 <b>' + left + '일</b>이에요.';
+      el('hvStamp').textContent = '연차 ' + p.used + '일 사용';
+    }
+    el('hvBarNum').textContent = p.totalRest + '일';
+    el('hvPlanCount').textContent = p.used;
+    el('hvPlanLeft').textContent = left + '일';
+    el('hvPlanLeft').style.color = left < 0 ? 'var(--peach)' : '';
+  }
+
+  function renderBest() {
+    var rows = pickList(state.sort, 6);
+    var box = el('hvBest');
+    box.innerHTML = rows.map(function (r) {
+      var on = applied(r);
+      return '<button type="button" class="hv-row' + (on ? ' on' : '') + '" data-s="' + r.sIdx + '" data-e="' + r.eIdx + '">' +
+        '<span class="days">' + r.total + '<small>일</small></span>' +
+        '<span class="txt"><b>' + r.sm + '월 · ' + rangeTxt(r) + '</b>' +
+        '<span>' + whenTxt(r) + ' ' + r.total + '일 연휴</span></span>' +
+        '<span class="hv-pill">' + (on ? '담았어요' : '연차 ' + r.leave + '일') + '</span>' +
+        '</button>';
+    }).join('');
+    Array.prototype.forEach.call(box.querySelectorAll('.hv-row'), function (b) {
+      b.addEventListener('click', function () {
+        var r = recFromBtn(b);
+        if (r) toggleRec(r);
+      });
+    });
+  }
+
+  function recFromBtn(b) {
+    var s = Number(b.getAttribute('data-s')), e = Number(b.getAttribute('data-e'));
+    var all = recs();
+    for (var k = 0; k < all.length; k++) if (all[k].sIdx === s && all[k].eIdx === e) return all[k];
+    return makeRec(s, e, e - s + 1, workBetween(model.days[s], model.days[e]));
+  }
+
+  function renderMons() {
+    var box = el('hvMons');
+    var html = '';
+    for (var m = 1; m <= 12; m++) {
+      var r = monthBest(m);
+      if (!r) {
+        html += '<div class="hv-mon off"><span class="m">' + m + '월</span><span class="big">' + m + '월</span><span class="dt">공휴일 없음</span></div>';
+        continue;
+      }
+      var on = applied(r);
+      html += '<button type="button" class="hv-mon' + (on ? ' on' : '') + '" data-s="' + r.sIdx + '" data-e="' + r.eIdx + '">' +
+        '<span class="m">' + m + '월</span>' +
+        '<span class="big">' + r.total + '<small>일</small></span>' +
+        '<span class="dt">연차 ' + r.leave + '일 · ' + md(r.s) + '~' + md(r.e) + '</span>' +
+        '</button>';
+    }
+    box.innerHTML = html;
+    Array.prototype.forEach.call(box.querySelectorAll('button.hv-mon'), function (b) {
+      b.addEventListener('click', function () {
+        var r = recFromBtn(b);
+        if (!r) return;
+        toggleRec(r);
+        state.month = r.sm; renderCal(); renderTabs();
+      });
+    });
+  }
+
+  function renderTabs() {
+    var box = el('hvTabs'), html = '';
+    for (var m = 1; m <= 12; m++) {
+      var has = model.days.some(function (x) { return x.hol && mon(x.t) === m && new Date(x.t * 86400000).getUTCFullYear() === YEAR; });
+      html += '<button type="button" class="hv-mtab' + (has ? ' has' : '') + '" data-m="' + m + '" aria-pressed="' + (state.month === m) + '">' + m + '월<i></i></button>';
+    }
+    box.innerHTML = html;
+    Array.prototype.forEach.call(box.querySelectorAll('.hv-mtab'), function (b) {
+      b.addEventListener('click', function () {
+        state.month = Number(b.getAttribute('data-m'));
+        renderTabs(); renderCal();
+      });
+    });
+  }
+
+  function renderCal() {
+    var m = state.month;
+    el('hvCalNow').innerHTML = m + '월 <em>' + YEAR + '</em>';
+    var first = dn(YEAR, m, 1), last = dn(YEAR, m, new Date(Date.UTC(YEAR, m, 0)).getUTCDate());
+    var pad = dow(first);
+    var html = '';
+    for (var k = 0; k < pad; k++) html += '<div class="hv-cell blank" aria-hidden="true"></div>';
+    var holInMonth = [];
+    for (var t = first; t <= last; t++) {
+      var x = byDate(str(t));
+      if (!x) continue;
+      var cls = 'hv-cell', tag = '';
+      if (x.hol) {
+        cls += ' hol' + (x.sub ? ' sub' : '');
+        holInMonth.push(x);
+        tag = '<span class="tag">' + (x.sub ? '대체' : shortName(x.hol)) + '</span>';
+      } else if (x.dow === 0) cls += ' sun';
+      else if (x.dow === 6) cls += ' sat';
+      if (state.leave[x.s]) { cls += ' leave'; tag = '<span class="tag">연차</span>'; }
+      if (isWork(x)) cls += ' tap';
+      html += '<button type="button" class="' + cls + '" data-d="' + x.s + '"' +
+        (isWork(x) ? '' : ' disabled') + ' aria-label="' + (m + '월 ' + day(t) + '일 ' + DOW[x.dow] + '요일' + (x.hol ? ' ' + x.hol : '') + (state.leave[x.s] ? ' 연차' : '')) + '">' +
+        '<span>' + day(t) + '</span>' + tag + '</button>';
+    }
+    el('hvGrid').innerHTML = html;
+    Array.prototype.forEach.call(el('hvGrid').querySelectorAll('.hv-cell.tap'), function (b) {
+      b.addEventListener('click', function () { toggleDay(b.getAttribute('data-d')); });
+    });
+
+    /* 이 달 요약 (다른 달에서 시작해 이어지는 연휴 포함) */
+    var runs = plan().runs.filter(function (r) { return r.s <= last && r.e >= first; })
+      .sort(function (a, b) { return b.n - a.n; });
+    var best = runs[0];
+    var note = '<b>' + m + '월</b> ';
+    if (holInMonth.length) {
+      var wd = holInMonth.filter(function (x) { return x.dow !== 0 && x.dow !== 6; }).length;
+      note += '공휴일 <b>' + holInMonth.length + '일</b>' + (wd ? ' (평일 ' + wd + '일)' : '') + ' · ';
+    } else {
+      note += '공휴일 없음 · ';
+    }
+    if (best && best.n >= 3) {
+      note += '이 달 가장 긴 연휴 <span class="hl">' + md(best.s) + '~' + md(best.e) + ' ' + best.n + '일</span>';
+    } else {
+      note += '3일 넘게 이어지는 연휴는 없는 달이에요';
+    }
+    el('hvCalNote').innerHTML = note;
+    el('hvCalHols').innerHTML = holInMonth.map(function (x) {
+      return '<span class="' + (x.sub ? 's' : '') + '">' + day(x.t) + '일 ' + (x.sub ? x.holFor + ' 대체' : x.hol) + '</span>';
+    }).join('');
+  }
+
+  function shortName(n) {
+    return n.replace(' 연휴', '').replace('부처님오신날', '부처님').replace('성탄절', '성탄');
+  }
+
+  function renderPlan() {
+    var keys = Object.keys(state.leave).sort();
+    var box = el('hvPlanList');
+    box.innerHTML = keys.map(function (s) {
+      var x = byDate(s);
+      if (!x) return '';
+      return '<button type="button" data-d="' + s + '" aria-label="' + mdw(x.t) + ' 연차 빼기">' + mdw(x.t) + ' <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>';
+    }).join('');
+    el('hvPlanEmpty').style.display = keys.length ? 'none' : '';
+    Array.prototype.forEach.call(box.querySelectorAll('button'), function (b) {
+      b.addEventListener('click', function () { toggleDay(b.getAttribute('data-d')); });
+    });
+  }
+
+  function renderTable() {
+    var rows = HOL.map(function (h) {
+      var t = dn(+h.d.slice(0, 4), +h.d.slice(5, 7), +h.d.slice(8, 10));
+      var w = DOW[dow(t)];
+      var tag = h.f ? '<span class="bd sub">대체</span>' : (h.labor ? '<span class="bd lab">노동절</span>' : '<span class="bd">공휴일</span>');
+      return '<tr><td class="dt">' + (+h.d.slice(5, 7)) + '월 ' + (+h.d.slice(8, 10)) + '일 (' + w + ')</td>' +
+        '<td class="nm">' + h.n + (h.f ? ' <span style="color:var(--mut-2);font-size:11.5px">(' + h.f + ')</span>' : '') + '</td>' +
+        '<td class="tg">' + tag + '</td></tr>';
+    });
+    el('hvTblBody').innerHTML = rows.join('');
+  }
+
+  function renderAll() {
+    renderSummary(); renderBest(); renderMons(); renderCal(); renderPlan();
+  }
+
+  /* ---------- 조작 ---------- */
+  var sentCalc = false;
+  function touch() {
+    if (!sentCalc && window.HT && HT.toolCalc) { HT.toolCalc('holiday-2027'); sentCalc = true; }
+  }
+
+  function toggleDay(s) {
+    var x = byDate(s);
+    if (!x || !isWork(x)) return;
+    if (state.leave[s]) delete state.leave[s]; else state.leave[s] = true;
+    touch(); save();
+    var scrollY = window.scrollY;
+    renderSummary(); renderBest(); renderMons(); renderCal(); renderPlan();
+    window.scrollTo(0, scrollY);
+  }
+
+  function toggleRec(r) {
+    var on = applied(r);
+    r.ld.forEach(function (x) {
+      if (on) delete state.leave[x.s]; else state.leave[x.s] = true;
+    });
+    touch(); save();
+    var scrollY = window.scrollY;
+    renderSummary(); renderBest(); renderMons(); renderCal(); renderPlan();
+    window.scrollTo(0, scrollY);
+    toast(on ? '연차 ' + r.leave + '일을 뺐어요' : '연차 ' + r.leave + '일을 담았어요');
+  }
+
+  function toast(msg) {
+    var t = el('hvToast');
+    if (!t) return;
+    t.textContent = msg;
+    t.className = 'toast on';
+    window.clearTimeout(t._t);
+    t._t = window.setTimeout(function () { t.className = 'toast'; }, 2200);
+  }
+
+  function autoFill() {
+    var list = pickList('value', 4), added = 0;
+    list.forEach(function (r) {
+      if (r.leave > Math.max(1, state.total)) return;
+      r.ld.forEach(function (x) { if (!state.leave[x.s]) { state.leave[x.s] = true; added++; } });
+    });
+    if (!added) { toast('이미 다 담겨 있어요'); return; }
+    touch(); save();
+    var scrollY = window.scrollY;
+    renderSummary(); renderBest(); renderMons(); renderCal(); renderPlan();
+    window.scrollTo(0, scrollY);
+    toast('가성비 좋은 조합부터 ' + added + '일 담았어요');
+  }
+
+  function clearPlan() {
+    state.leave = {};
+    touch(); save();
+    var scrollY = window.scrollY;
+    renderSummary(); renderBest(); renderMons(); renderCal(); renderPlan();
+    window.scrollTo(0, scrollY);
+    toast('전부 지웠어요');
+  }
+
+  function summaryText() {
+    var p = plan();
+    var keys = Object.keys(state.leave).sort();
+    var left = state.total - p.used;
+    var lines = [];
+    lines.push('2027년 연차 계획 · 하루툴');
+    if (p.used) {
+      lines.push('연차 ' + state.total + '일 중 ' + p.used + '일 사용 → 총 ' + p.totalRest + '일 휴일 (연차 없이 ' + p.baseTotal + '일)');
+    } else {
+      lines.push('연차 0일 → 총 ' + p.totalRest + '일 휴일 (연차 없이 ' + p.baseTotal + '일)');
+    }
+    lines.push('가장 긴 연휴: ' + md(p.longest.s) + '(' + DOW[dow(p.longest.s)] + ')~' + md(p.longest.e) + '(' + DOW[dow(p.longest.e)] + ') ' + p.longest.n + '일');
+    lines.push('3일 이상 연휴: ' + p.chains + '번' + (left === 0 ? ' · 연차 딱 맞게 씀' : ''));
+    if (keys.length) {
+      lines.push('연차 쓰는 날: ' + keys.map(function (s) { return mdw(dn(+s.slice(0, 4), +s.slice(5, 7), +s.slice(8, 10))); }).join(', '));
+    }
+    lines.push('2027 공휴일: 1/1, 2/6~2/9, 3/1, 5/1·5/3, 5/5, 5/13, 6/6, 7/17·7/19, 8/15~8/16, 9/14~9/16, 10/3~10/4, 10/9~10/11, 12/25·12/27');
+    lines.push('https://harutool.kr/tools/holiday-2027.html');
+    return lines.join('\n');
+  }
+
+  function copyPlan() {
+    touch();
+    var txt = summaryText();
+    if (window.MT && MT.copy) MT.copy(txt, '내 계획을 복사했어요');
+    else if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { toast('내 계획을 복사했어요'); }, function () { toast('복사에 실패했어요'); });
+  }
+
+  /* ---------- 초기화 ---------- */
+  function init() {
+    load();
+    model = build();
+    /* 저장된 날짜 중 휴일·주말이 된 날은 걸러 냄 */
+    Object.keys(state.leave).forEach(function (s) {
+      var x = byDate(s);
+      if (!x || !isWork(x)) delete state.leave[s];
+    });
+
+    var inp = el('hvTotal');
+    inp.value = String(state.total);
+    el('hvLabor').checked = state.labor;
+
+    function readTotal() {
+      var v = Number(String(inp.value).replace(/[^0-9]/g, ''));
+      if (!isFinite(v)) v = 0;
+      if (v > 365) v = 365;
+      state.total = v;
+      Array.prototype.forEach.call(document.querySelectorAll('#hvChips .hv-chip'), function (b) {
+        b.classList.toggle('on', Number(b.getAttribute('data-total')) === v);
+      });
+      save();
+      renderSummary(); renderBest(); renderMons(); renderPlan();
+    }
+
+    inp.addEventListener('input', function () {
+      var digits = this.value.replace(/[^0-9]/g, '').replace(/^0+(?=\d)/, '');
+      this.value = digits;
+      readTotal();
+    });
+    inp.addEventListener('blur', function () {
+      if (this.value === '' || Number(this.value) === 0) { this.value = '0'; readTotal(); }
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll('#hvChips .hv-chip'), function (b) {
+      b.addEventListener('click', function () {
+        inp.value = b.getAttribute('data-total');
+        readTotal();
+        touch();
+      });
+    });
+
+    el('hvLabor').addEventListener('change', function () {
+      state.labor = this.checked;
+      model = build();
+      Array.prototype.forEach.call(Object.keys(state.leave), function (s) {
+        var x = byDate(s);
+        if (!x || !isWork(x)) delete state.leave[s];
+      });
+      touch(); save();
+      renderAll();
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll('.hv-seg button'), function (b) {
+      b.addEventListener('click', function () {
+        state.sort = b.getAttribute('data-sort');
+        Array.prototype.forEach.call(document.querySelectorAll('.hv-seg button'), function (x) {
+          x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+        });
+        renderBest();
+      });
+    });
+
+    el('hvPrev').addEventListener('click', function () { state.month = state.month === 1 ? 12 : state.month - 1; renderTabs(); renderCal(); });
+    el('hvNext').addEventListener('click', function () { state.month = state.month === 12 ? 1 : state.month + 1; renderTabs(); renderCal(); });
+    el('hvClear').addEventListener('click', clearPlan);
+    el('hvAuto').addEventListener('click', autoFill);
+    el('hvCopy').addEventListener('click', copyPlan);
+    el('hvBarBtn').addEventListener('click', copyPlan);
+
+    var isMobile = window.matchMedia('(max-width:720px)').matches;
+    if (isMobile) el('hvBar').className = 'hv-bar is-on';
+
+    renderTable(); renderTabs(); renderAll();
+
+    /* 계산을 처음 시작할 때 한 번만 tool_calc */
+    window.setTimeout(function () {
+      if (Object.keys(state.leave).length) touch();
+    }, 1200);
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+</body>
+</html>
