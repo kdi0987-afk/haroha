@@ -246,9 +246,22 @@
 }
 .pc-live i{width:5px;height:5px;border-radius:50%;background:var(--brand);display:inline-block}
 .pc-len{margin-left:auto;font-size:10.5px;color:var(--mut-2);font-variant-numeric:tabular-nums}
+.pc-paper-wrap{position:relative;min-width:0}
+.pc-paper-wrap::after{
+  content:"";position:absolute;left:1px;right:1px;bottom:1px;height:40px;border-radius:0 0 15px 15px;
+  background:linear-gradient(180deg,rgba(255,253,247,0),#FFFDF7 82%);
+  pointer-events:none;opacity:0;transition:opacity .18s ease;
+}
+.pc-paper-wrap.has-more::after{opacity:1}
+.pc-more{
+  position:absolute;right:9px;bottom:6px;z-index:1;font-size:10px;font-weight:700;color:var(--mut);
+  background:rgba(255,253,247,.94);border:1px solid var(--line);border-radius:7px;padding:2px 7px;
+  opacity:0;transition:opacity .18s ease;pointer-events:none;letter-spacing:-0.01em;
+}
+.pc-paper-wrap.has-more .pc-more{opacity:1}
 .pc-paper{
   position:relative;background:#FFFDF7;border:1px solid var(--line);border-radius:16px;
-  padding:15px 15px 14px 17px;max-height:330px;overflow:auto;-webkit-overflow-scrolling:touch;
+  padding:15px 15px 14px 17px;max-height:356px;overflow:auto;-webkit-overflow-scrolling:touch;
 }
 .pc-paper::before{
   content:"";position:absolute;left:0;top:14px;bottom:14px;width:3px;border-radius:0 3px 3px 0;background:var(--brand);opacity:.75;
@@ -265,7 +278,7 @@
 .pc-paper::-webkit-scrollbar{width:6px}
 .pc-paper::-webkit-scrollbar-thumb{background:#E2DAC9;border-radius:99px}
 
-.pc-hand-copy{display:block;margin-top:9px;font-family:var(--hand);font-size:18px;color:#8A9A94;transform:rotate(-1deg)}
+.pc-hand-copy{display:block;margin-top:9px;font-family:var(--hand);font-size:19.5px;color:#6F807A;transform:rotate(-1deg)}
 
 /* 절약 시간 */
 .pc-time{
@@ -381,7 +394,7 @@
   .pc-card{padding:18px 15px 16px;border-radius:20px}
   .pc-result{padding:15px 14px 14px;border-radius:20px}
   .pc-why{grid-template-columns:1fr}
-  .pc-paper{max-height:290px}
+  .pc-paper{max-height:304px}
 }
 @media (max-width:380px){
   .pc-cats{grid-template-columns:1fr}
@@ -525,7 +538,10 @@
           <span class="pc-len" id="pcLen">0자</span>
         </div>
 
-        <div class="pc-paper" id="pcPrompt"></div>
+        <div class="pc-paper-wrap" id="pcPaperWrap">
+          <div class="pc-paper" id="pcPrompt"></div>
+          <span class="pc-more" id="pcMore" aria-hidden="true">아래로 스크롤 ↓</span>
+        </div>
         <span class="pc-hand-copy">결과가 아쉬우면 톤만 바꿔 보세요. 의외로 크게 달라져요.</span>
 
         <div class="pc-time">
@@ -1021,6 +1037,15 @@ function pcPaintPrompt(text) {
   var paper = pcEl('pcPrompt');
   paper.innerHTML = out.join('');
   paper.scrollTop = 0;
+  pcCheckMore();
+}
+
+function pcCheckMore() {
+  var paper = pcEl('pcPrompt');
+  var wrap = pcEl('pcPaperWrap');
+  if (!paper || !wrap) return;
+  var more = (paper.scrollHeight - paper.clientHeight - paper.scrollTop) > 10;
+  if (more) wrap.classList.add('has-more'); else wrap.classList.remove('has-more');
 }
 
 function pcRenderResult() {
@@ -1253,6 +1278,7 @@ function pcBind() {
     pcToast('예시를 넣었어요. 내 상황에 맞게 고쳐 보세요.');
   });
 
+  pcEl('pcPrompt').addEventListener('scroll', pcCheckMore, { passive: true });
   pcEl('pcCopy').addEventListener('click', function () { pcCopyPrompt(pcEl('pcCopy')); });
   pcEl('pcBarCopy').addEventListener('click', function () {
     pcCopyText(pcPromptText(), function (ok) {
