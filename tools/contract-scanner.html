@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-1852052389156098">
+<meta name="google-site-verification" content="lYgCGZfiaIOv0V4HuaJ-5FvDCjOPNpDJMG3eLB77DM0" />
+<meta name="naver-site-verification" content="badabd0d2382ff455877fc1efe81e4b629bf1829" />
+<title>AI 계약서 독소조항 스캐너 — 알바·임대차·외주, 서명 전 3초 — 하루툴</title>
+<meta name="description" content="알바·근로, 부동산·임대차, 프리랜서·외주 계약서를 붙여넣으면 불리한 조항과 빠진 항목을 원문에 형광펜으로 표시해 줍니다. 상대방에게 보낼 수정 요청 멘트까지. 로그인 없이 무료이고, 계약서 내용은 서버로 전송되지 않아요.">
+<meta name="keywords" content="계약서 검토, 독소조항, 계약서 독소조항, 근로계약서 검토, 알바 계약서, 임대차계약서 검토, 전세 계약서, 월세 계약서, 프리랜서 계약서, 외주 용역 계약서, 계약서 체크리스트, 위약금, 포괄임금, 보증금, 검수 기한, 수정 요청, 하루툴">
+<meta name="ht-tool" content="contract-scanner">
+<meta name="theme-color" content="#FBFAF6">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://harutool.kr/tools/contract-scanner.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="하루툴">
+<meta property="og:title" content="계약서, 서명 전에 3초만 — AI 계약서 독소조항 스캐너">
+<meta property="og:description" content="붙여넣으면 불리한 조항과 빠진 항목을 원문에 표시하고, 상대에게 보낼 수정 요청 멘트까지. 알바·임대차·외주 계약서 3종. 계약서는 서버로 전송되지 않아요.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://harutool.kr/tools/contract-scanner.html">
+<meta property="og:image" content="https://harutool.kr/assets/og-harutool.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="하루툴 — AI 계약서 독소조항 스캐너">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://harutool.kr/assets/og-harutool.png">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Pen+Script&display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/site.css?v=3.7">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" sizes="180x180">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="하루툴">
+<script src="../assets/pwa.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "url": "https://harutool.kr/tools/contract-scanner.html",
+  "name": "AI 계약서·약관 3초 독소조항 스캐너",
+  "alternateName": "계약서 독소조항 검사기",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko-KR",
+  "description": "알바·근로, 부동산·임대차, 프리랜서·외주 계약서를 붙여넣으면 불리한 조항과 빠진 항목을 찾아 원문에 표시하고, 상대방에게 보낼 수정 요청 멘트까지 만들어 주는 무료 도구입니다. 계약서 원문은 브라우저 안에서만 분석됩니다.",
+  "featureList": [
+    "계약 유형 3종 (알바·근로 / 부동산·임대차 / 프리랜서·외주)",
+    "점검 규칙 50여 개로 불리 신호·필수 누락·상충 조항 찾기",
+    "원문 형광펜 하이라이트와 항목별 설명",
+    "상대방에게 보낼 수정 요청 멘트 복사",
+    "전체 점검 요약 복사",
+    "서버 전송·저장 없는 브라우저 내 분석"
+  ],
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "계약서를 붙여넣어도 안전한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "네. 붙여넣은 계약서는 서버로 전송되지 않고, 저장되지도 않습니다. 규칙과 대조하는 일은 전부 사용자의 브라우저 안에서만 이루어지고, 페이지를 닫으면 사라집니다. 하루툴은 툴 이름과 결과 건수 같은 통계만 익명으로 셉니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "이 결과를 믿고 서명해도 되나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "아니요. 이 결과는 점검 후보 안내이며 법률 자문이나 위법 확정이 아닙니다. 계약 원문과 현행법을 확인하고, 금액이나 권리가 큰 계약은 전문가 상담을 권합니다. 도구는 '여기를 물어보세요'까지 도와드립니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "어떤 계약서까지 점검할 수 있나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "알바·근로 계약서, 부동산·임대차 계약서, 프리랜서·외주 용역 계약서 3종에 맞춰 규칙을 준비했습니다. 다른 계약서도 붙여넣으면 문장 단위로 걸리는 곳은 찾아 주지만, 유형을 고르는 것이 가장 정확합니다."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "결과가 아무것도 안 나오면 안전한 계약인가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "그렇지는 않습니다. 준비된 규칙에 걸리는 문장이 없다는 뜻일 뿐, 모든 조항을 검토했다는 뜻은 아닙니다. 규칙에 없는 특약이나 업종별 관행은 직접 확인해 주세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "수정 요청 멘트는 어떻게 쓰나요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "카드의 '수정 요청 멘트 복사'를 누르면 상대방에게 그대로 보낼 수 있는 문장이 복사됩니다. 계약 상대나 중개인에게 문자·카카오톡·메일로 보내고, 필요하면 조항 번호만 바꿔 쓰세요."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "무료인가요? 로그인이 필요한가요?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "완전히 무료이고 로그인이나 회원가입이 필요 없습니다. 하루툴은 광고 수익으로 운영됩니다."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "홈", "item": "https://harutool.kr/" },
+    { "@type": "ListItem", "position": 2, "name": "AI·업무", "item": "https://harutool.kr/?cat=ai" },
+    { "@type": "ListItem", "position": 3, "name": "AI 계약서 독소조항 스캐너", "item": "https://harutool.kr/tools/contract-scanner.html" }
+  ]
+}
+</script>
+<style>
+/* =========================================================
+   AI 계약서 독소조항 스캐너 — 하루툴 3.0 크림·민트
+   ========================================================= */
+.cs-page{padding-bottom:0}
+.cs-hand{display:inline-block;margin-top:12px;font-family:var(--hand);font-size:21px;color:#2E8E76;opacity:.92;transform:rotate(-1.3deg)}
+
+/* ---------- 고정 안내 ---------- */
+.cs-warn{
+  position:sticky;top:76px;z-index:31;
+  display:flex;align-items:flex-start;gap:9px;
+  margin:14px 0 0;padding:11px 14px;
+  background:rgba(255,247,220,.95);
+  border:1.5px solid #EFDFAC;border-radius:14px;
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+  font-size:12.5px;line-height:1.55;color:#7A5A12;letter-spacing:-0.01em;
+}
+.cs-warn b{font-weight:800;color:#8A6410}
+.cs-warn svg{flex:0 0 auto;width:16px;height:16px;margin-top:2px;stroke:#B98C22;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- 레이아웃 ---------- */
+.cs{display:grid;gap:16px;margin-top:16px;scroll-margin-top:150px}
+@media (min-width:960px){
+  .cs{grid-template-columns:minmax(0,.98fr) minmax(0,1.02fr);gap:20px;align-items:start}
+  .cs-card{position:sticky;top:148px}
+}
+
+/* ---------- 입력 카드 ---------- */
+.cs-card{
+  background:#fff;border:1.5px solid var(--line);border-radius:24px;
+  padding:18px 18px 16px;box-shadow:var(--shadow);min-width:0;
+}
+.cs-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.cs-tab{
+  border:1.5px solid var(--line);background:#fff;border-radius:14px;
+  padding:9px 4px;cursor:pointer;font-family:inherit;min-height:58px;min-width:0;
+  transition:background .15s ease,border-color .15s ease,transform .12s ease;
+}
+.cs-tab:hover{border-color:#CBEADF;background:#FDFFFD}
+.cs-tab:active{transform:translateY(1px)}
+.cs-tab b{display:block;font-size:12.5px;font-weight:800;color:var(--ink);letter-spacing:-0.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-tab span{display:block;font-size:10px;color:var(--mut-2);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-tab[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);box-shadow:0 3px 0 #0E1414}
+.cs-tab[aria-pressed="true"] b{color:#fff}
+.cs-tab[aria-pressed="true"] span{color:#8FDFC7}
+
+.cs-samples{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px}
+.cs-sample-cap{font-size:11px;color:var(--mut-2);font-weight:700;letter-spacing:-0.01em}
+.cs-sample{
+  border:1.5px solid var(--line-2);background:#FBFAF6;border-radius:999px;
+  font-family:inherit;font-size:11.5px;font-weight:700;color:var(--ink-2);
+  padding:7px 11px;cursor:pointer;letter-spacing:-0.02em;min-height:34px;
+  transition:border-color .14s ease,background .14s ease,color .14s ease;
+}
+.cs-sample:hover{border-color:#CBEADF;background:var(--mint-bg);color:var(--mint-d)}
+.cs-sample.risk{color:#A9552A;border-color:#F0D6C2}
+.cs-sample.risk:hover{background:#FFF4EC;border-color:#E9BD9C;color:#8E4520}
+.cs-sample.safe{color:#2E8E76;border-color:#CBEADF}
+.cs-sample.safe:hover{background:var(--mint-bg)}
+
+.cs-ta-wrap{margin-top:10px;position:relative}
+.cs-ta{
+  width:100%;min-height:226px;resize:vertical;display:block;
+  border:1.5px solid var(--line-2);border-radius:16px;background:#FBFAF6;
+  padding:13px 14px;font-family:var(--font);font-size:14px;line-height:1.8;
+  color:var(--ink);letter-spacing:-0.01em;
+  transition:border-color .15s ease,background .15s ease,box-shadow .15s ease;
+}
+.cs-ta::placeholder{color:var(--mut-2)}
+.cs-ta:focus{outline:none;border-color:var(--brand);background:#fff;box-shadow:0 0 0 4px rgba(58,168,138,.1)}
+.cs-meta{display:flex;align-items:center;gap:8px;margin-top:7px;font-size:11px;color:var(--mut-2)}
+.cs-meta .cs-count{margin-left:auto;font-variant-numeric:tabular-nums;font-weight:700;color:var(--mut)}
+.cs-meta .cs-count.over{color:#C1355C}
+
+.cs-actions{display:grid;grid-template-columns:1fr auto;gap:8px;margin-top:12px}
+.cs-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  border:0;border-radius:14px;font-family:inherit;font-weight:800;cursor:pointer;
+  min-height:52px;letter-spacing:-0.01em;
+  transition:transform .12s ease,box-shadow .12s ease,background .15s ease,border-color .15s ease;
+}
+.cs-btn-primary{background:var(--brand);color:#fff;font-size:15.5px;box-shadow:0 4px 0 var(--mint-d)}
+.cs-btn-primary:hover{background:#43B796}
+.cs-btn-primary:active{transform:translateY(3px);box-shadow:0 1px 0 var(--mint-d)}
+.cs-btn-primary svg{width:17px;height:17px;stroke:currentColor;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.cs-btn-ghost{background:#fff;border:1.5px solid var(--line-2);color:var(--mut);font-size:13px;padding:0 15px;min-height:52px}
+.cs-btn-ghost:hover{color:var(--ink-2);border-color:#D6CBB4}
+
+.cs-privacy{
+  display:flex;align-items:flex-start;gap:7px;margin-top:11px;
+  font-size:11.5px;line-height:1.6;color:var(--mint-d);
+  background:var(--mint-bg);border:1px solid #CDEBDD;border-radius:12px;padding:9px 11px;
+}
+.cs-privacy svg{flex:0 0 auto;width:14px;height:14px;margin-top:2px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.cs-privacy b{font-weight:800}
+
+/* ---------- 결과 영역 ---------- */
+.cs-res{min-width:0}
+.cs-empty{
+  border:1.5px dashed var(--line-2);border-radius:24px;background:#FFFDF7;
+  padding:20px 18px;text-align:center;
+}
+.cs-empty b{display:block;font-family:var(--font-round);font-weight:400;font-size:18px;color:var(--ink)}
+.cs-empty p{margin-top:6px;font-size:12.5px;color:var(--mut);line-height:1.7}
+.cs-steps{display:grid;gap:8px;margin-top:14px;text-align:left}
+.cs-steps li{
+  display:flex;gap:9px;align-items:flex-start;background:#fff;border:1.5px solid var(--line);
+  border-radius:14px;padding:10px 12px;font-size:12.5px;color:var(--ink-2);line-height:1.55;
+}
+.cs-steps i{
+  flex:0 0 auto;width:20px;height:20px;border-radius:7px;background:var(--mint-soft);color:var(--mint-d);
+  font-style:normal;font-size:10.5px;font-weight:800;display:grid;place-items:center;margin-top:1px;
+}
+.cs-empty .cs-hand{font-size:19px;color:#8C9A94;margin-top:12px}
+
+.cs-sum{
+  background:linear-gradient(165deg,#fff,#FBFDFC);border:1.5px solid var(--line);
+  border-radius:24px;padding:17px 17px 15px;box-shadow:var(--shadow-lift);min-width:0;
+}
+.cs-sum.lv-high{border-color:#F2C9D3;background:linear-gradient(165deg,#FFF5F8,#fff 62%)}
+.cs-sum.lv-warn{border-color:#F1D9C2;background:linear-gradient(165deg,#FFFAF3,#fff 62%)}
+.cs-sum.lv-ok{border-color:#C9E9DC;background:linear-gradient(165deg,#F4FBF8,#fff 62%)}
+.cs-sum-k{font-size:10.5px;font-weight:800;color:var(--mut);letter-spacing:.02em}
+.cs-sum h2{font-family:var(--font-round);font-weight:400;font-size:20px;color:var(--ink);margin-top:3px;letter-spacing:-0.01em}
+.cs-verdict{margin-top:6px;font-size:13.5px;line-height:1.6;color:var(--ink-2);letter-spacing:-0.01em}
+.cs-verdict b{color:var(--ink)}
+.cs-lights{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:13px}
+.cs-light{
+  border:1.5px solid var(--line);background:#fff;border-radius:14px;
+  padding:8px 3px 7px;text-align:center;min-width:0;
+}
+.cs-light b{display:block;font-size:21px;font-weight:800;line-height:1.12;font-variant-numeric:tabular-nums;letter-spacing:-0.04em}
+.cs-light span{display:block;font-size:10.5px;font-weight:800;margin-top:2px;letter-spacing:-0.02em}
+.cs-light em{display:block;font-style:normal;font-size:9px;color:var(--mut-2);margin-top:1px;letter-spacing:-0.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cs-light.high{border-color:#F2C9D3;background:#FFF6F9}
+.cs-light.high b,.cs-light.high span{color:#C1355C}
+.cs-light.warn{border-color:#F1D9C2;background:#FFF9F2}
+.cs-light.warn b,.cs-light.warn span{color:#B4622A}
+.cs-light.missing{border-color:#DCD5F5;background:#F7F5FE}
+.cs-light.missing b,.cs-light.missing span{color:#6F50DB}
+.cs-light.recheck{border-color:#E7DFCB;background:#FBF8EF}
+.cs-light.recheck b,.cs-light.recheck span{color:#8A6A2A}
+.cs-light.zero{opacity:.45}
+.cs-footnote{margin-top:9px;font-size:10.5px;line-height:1.6;color:var(--mut)}
+.cs-legalnote{
+  margin-top:10px;font-size:11px;line-height:1.6;color:#7A6A45;
+  background:#FBF7EC;border:1px solid #EDE2C8;border-radius:11px;padding:8px 10px;
+}
+
+/* 원문 하이라이트 */
+.cs-box{border:1.5px solid var(--line);border-radius:22px;background:#FFFDF7;padding:13px;margin-top:12px;min-width:0}
+.cs-hi-head{display:flex;align-items:center;gap:8px;margin-bottom:9px}
+.cs-hi-head h3{font-family:var(--font-round);font-weight:400;font-size:15px;color:var(--ink)}
+.cs-hi-head .leg{display:flex;align-items:center;gap:4px;font-size:10px;color:var(--mut);margin-left:auto}
+.cs-hi-head .leg i{width:9px;height:9px;border-radius:3px;display:inline-block}
+.cs-hi-head .leg i.h{background:#F7B9C9}
+.cs-hi-head .leg i.w{background:#F8D79B}
+.cs-hi-toggle{
+  border:1.5px solid var(--line-2);background:#fff;color:var(--ink-2);
+  font-family:inherit;font-size:11px;font-weight:700;border-radius:999px;padding:5px 10px;cursor:pointer;
+}
+.cs-hi{
+  max-height:300px;overflow:auto;-webkit-overflow-scrolling:touch;
+  font-size:13px;line-height:2;color:var(--ink-2);letter-spacing:-0.01em;
+  overflow-wrap:anywhere;word-break:keep-all;
+  padding-right:2px;
+}
+.cs-box.is-hidden .cs-hi{display:none}
+.cs-hi::-webkit-scrollbar{width:6px}
+.cs-hi::-webkit-scrollbar-thumb{background:#E2DAC9;border-radius:99px}
+.cs-mk{background:#FBE0A6;color:#5A4512;border-radius:4px;padding:1px 2px;cursor:pointer;box-shadow:inset 0 -2px 0 #EFC96A}
+.cs-mk.h{background:#F9CFDA;color:#8C2440;box-shadow:inset 0 -2px 0 #F0A9BC}
+.cs-mk:hover{filter:saturate(120%) brightness(.98)}
+.cs-mk:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+
+/* 항목 카드 */
+.cs-list{margin-top:4px}
+.cs-item{
+  background:#fff;border:1.5px solid var(--line);border-radius:22px;
+  padding:15px 15px 13px;margin-top:10px;box-shadow:var(--shadow);min-width:0;
+  scroll-margin-top:170px;
+}
+.cs-item.sev-high{border-left:5px solid #E2577B}
+.cs-item.sev-warn{border-left:5px solid #E29A42}
+.cs-item.kind-recheck{border-left:5px solid #C8A85C;background:#FFFDF6}
+.cs-item.flash{animation:csflash 1.5s ease}
+@keyframes csflash{
+  0%,100%{box-shadow:var(--shadow)}
+  25%{box-shadow:0 0 0 4px rgba(58,168,138,.3)}
+  60%{box-shadow:0 0 0 2px rgba(58,168,138,.16)}
+}
+.cs-item-head{display:flex;align-items:flex-start;gap:8px}
+.cs-item-no{
+  flex:0 0 auto;width:22px;height:22px;border-radius:8px;background:#F4F1E9;color:var(--mut);
+  font-size:10.5px;font-weight:800;display:grid;place-items:center;margin-top:1px;font-variant-numeric:tabular-nums;
+}
+.cs-item-title{flex:1 1 auto;min-width:0;font-size:14.5px;font-weight:800;line-height:1.4;color:var(--ink);letter-spacing:-0.02em}
+.cs-chip{
+  flex:0 0 auto;font-size:10px;font-weight:800;border-radius:999px;padding:3px 8px;letter-spacing:-0.01em;
+  white-space:nowrap;
+}
+.cs-chip.chip-h{background:#FFF0F4;color:#C1355C;border:1px solid #F4C7D3}
+.cs-chip.chip-w{background:#FFF6EC;color:#B4622A;border:1px solid #F0D9C1}
+.cs-item-tags{display:flex;align-items:center;gap:6px;margin-top:7px;flex-wrap:wrap}
+.cs-tag{
+  font-size:10px;font-weight:700;color:var(--ink-2);background:#F6F3EC;border-radius:6px;padding:2px 7px;letter-spacing:-0.01em;
+}
+.cs-conf{font-size:10px;color:var(--mut-2);font-variant-numeric:tabular-nums}
+.cs-quote{
+  margin:10px 0 0;padding:9px 11px;background:#FFFAF0;border:1px solid #F0E4CB;border-left:3px solid #E2B25C;
+  border-radius:10px;font-size:12.5px;line-height:1.75;color:#6B5326;letter-spacing:-0.01em;
+  overflow-wrap:anywhere;word-break:keep-all;
+}
+.cs-sec,.cs-ask{margin-top:10px}
+.cs-sec b,.cs-ask b{display:block;font-size:10.5px;font-weight:800;letter-spacing:.01em;color:var(--mut)}
+.cs-sec p{margin-top:3px;font-size:12.5px;line-height:1.75;color:var(--ink-2);letter-spacing:-0.01em}
+.cs-ask{background:var(--mint-bg);border:1px solid #D3EDE2;border-radius:12px;padding:9px 11px}
+.cs-ask b{color:var(--mint-d)}
+.cs-ask p{margin-top:2px;font-size:12.5px;line-height:1.7;color:#255E50;letter-spacing:-0.01em}
+.cs-note{margin-top:9px;font-size:10.5px;line-height:1.6;color:var(--mut)}
+.cs-fix{
+  display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:11px;
+  border:1.5px solid var(--line-2);background:#fff;color:var(--ink-2);border-radius:12px;
+  font-family:inherit;font-size:12.5px;font-weight:800;padding:10px;min-height:44px;cursor:pointer;
+  letter-spacing:-0.01em;transition:border-color .14s ease,background .14s ease,color .14s ease;
+}
+.cs-fix:hover{border-color:var(--brand);background:var(--mint-bg);color:var(--mint-d)}
+.cs-fix:active{transform:translateY(1px)}
+.cs-fix svg{width:14px;height:14px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+
+.cs-clean{background:#fff;border:1.5px solid #CBEADF;border-radius:20px;padding:18px;text-align:center}
+.cs-clean b{display:block;font-family:var(--font-round);font-weight:400;font-size:17px;color:var(--mint-d)}
+.cs-clean p{margin-top:5px;font-size:12.5px;color:var(--ink-2);line-height:1.7}
+
+.cs-allcopy{margin-top:12px}
+.cs-allcopy .cs-btn{width:100%;min-height:50px;font-size:14px;background:var(--ink);color:#fff;box-shadow:0 4px 0 #0E1414}
+.cs-allcopy .cs-btn:active{transform:translateY(3px);box-shadow:0 1px 0 #0E1414}
+.cs-allcopy .hint{margin-top:7px;font-size:10.5px;color:var(--mut-2);text-align:center;line-height:1.6}
+
+/* ---------- 아래 설명 ---------- */
+.cs-sec-block{margin-top:34px}
+.cs-sec-head h2{font-family:var(--font-round);font-weight:400;font-size:20px;color:var(--ink);letter-spacing:-0.01em}
+.cs-sec-head p{margin-top:5px;font-size:13px;color:var(--mut);line-height:1.7}
+.cs-how{display:grid;gap:10px;margin-top:14px}
+@media (min-width:720px){.cs-how{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.cs-how article{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:15px 15px 14px}
+.cs-how .num{font-size:10px;font-weight:800;color:var(--mint-d);background:var(--mint-soft);border-radius:6px;padding:2px 7px}
+.cs-how h3{margin-top:8px;font-size:14px;font-weight:800;color:var(--ink);letter-spacing:-0.02em;line-height:1.45}
+.cs-how p{margin-top:4px;font-size:12.5px;color:var(--ink-2);line-height:1.75}
+
+.cs-why{display:grid;gap:8px;margin-top:12px}
+.cs-why li{
+  display:flex;gap:9px;background:#fff;border:1.5px solid var(--line);border-radius:14px;
+  padding:11px 13px;font-size:12.5px;line-height:1.7;color:var(--ink-2);
+}
+.cs-why li b{flex:0 0 auto;color:var(--mint-d);font-weight:800}
+
+/* ---------- 모바일 하단 바 ---------- */
+.cs-bar{
+  position:fixed;left:0;right:0;bottom:0;z-index:38;
+  display:none;align-items:center;gap:10px;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(251,250,246,.96);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  border-top:1.5px solid var(--line);
+}
+.cs-bar .tx{min-width:0;flex:1 1 auto}
+.cs-bar b{display:block;font-size:12px;font-weight:800;color:var(--ink);letter-spacing:-0.02em}
+.cs-bar span{display:block;font-size:10.5px;color:var(--mut)}
+.cs-bar button{
+  flex:0 0 auto;border:0;background:var(--ink);color:#fff;border-radius:12px;
+  font-family:inherit;font-size:12.5px;font-weight:800;padding:11px 14px;cursor:pointer;min-height:44px;
+}
+@media (max-width:720px){
+  .cs-bar:not([hidden]){display:flex}
+  .cs-page{padding-bottom:66px}
+}
+@media (max-width:720px){
+  .cs-warn{top:64px;font-size:11.5px;padding:9px 11px;border-radius:12px}
+  .cs-card{padding:15px 14px 14px;border-radius:20px}
+  .cs-ta{min-height:190px;font-size:13.5px}
+  .cs-sum{padding:15px 14px 13px;border-radius:20px}
+  .cs-lights{gap:5px}
+  .cs-light b{font-size:19px}
+  .cs-light em{display:none}
+  .cs-item{padding:14px 13px 12px;border-radius:18px}
+  .cs-item-title{font-size:14px}
+  .cs-hi{font-size:12.5px;max-height:240px}
+  .cs-warn svg{width:15px;height:15px}
+}
+</style>
+</head>
+<body class="cs-page" data-theme="mint">
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="../index.html" aria-label="하루툴 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+          <rect width="28" height="28" rx="8" fill="#1F2A2A"/>
+          <circle cx="10" cy="10" r="2.3" fill="#ffffff"/>
+          <circle cx="18" cy="10" r="2.3" fill="#ffffff"/>
+          <circle cx="10" cy="18" r="2.3" fill="#ffffff"/>
+          <circle cx="18" cy="18" r="2.3" fill="#ffffff"/>
+        </svg>
+      </span>
+      <span class="brand-name">하루툴</span>
+      <span class="brand-sub">매일을 더 쉽게</span>
+    </a>
+    <nav class="hdr-nav" aria-label="주요 메뉴">
+      <a href="../index.html#tools">툴 모아보기</a>
+      <a href="../ai-team.html">AI 친구들</a>
+      <a href="../about.html">소개</a>
+      <a class="hdr-cta" href="#csTop">계약서 점검</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap narrow">
+
+    <div class="page-head">
+      <div class="tool-banner">
+        <span class="tool-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6z"/>
+            <path d="M8.6 12.1l2.3 2.3 4.5-4.8"/>
+          </svg>
+        </span>
+        <nav class="crumb" aria-label="위치">
+          <a href="../index.html">홈</a><span class="sep" aria-hidden="true">/</span>
+          <a href="../index.html?cat=ai">AI·업무</a><span class="sep" aria-hidden="true">/</span>
+          <span class="here">AI 계약서 독소조항 스캐너</span>
+        </nav>
+        <h1 class="page-title">서명하기 전,<br>3초만 훑어보세요</h1>
+        <p class="page-lead">알바·임대차·외주 계약서를 붙여넣으면 <b>불리한 조항과 빠진 항목</b>을 찾아 원문에 형광펜으로 표시해 드려요. <b>상대방에게 보낼 수정 요청 멘트</b>까지 만들어 드립니다. 로그인 없이, 무료로.</p>
+        <p class="page-meta">
+          <span class="ok">계약 유형 3종</span>
+          <span>점검 규칙 50여 개</span>
+          <span>입력값 서버 전송 없음</span>
+          <span>2026. 12. 13 기준</span>
+        </p>
+        <span class="cs-hand">특약 한 줄이 본문을 뒤집을 수 있어요</span>
+      </div>
+    </div>
+
+    <p class="cs-warn" role="note">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5"/><path d="M12 16.5v.5"/><circle cx="12" cy="12" r="9"/></svg>
+      <span><b>이 결과는 점검 후보 안내이며 법률 자문이나 위법 확정이 아닙니다. 계약 원문과 현행법을 확인하세요.</b></span>
+    </p>
+
+    <div class="cs" id="csTop">
+
+      <!-- ================= 입력 ================= -->
+      <section class="cs-card" aria-label="계약서 입력">
+        <div class="cs-tabs" id="csTabs" role="tablist" aria-label="계약 유형"></div>
+        <div class="cs-samples" id="csSamples" role="group" aria-label="샘플 계약서"></div>
+
+        <div class="cs-ta-wrap">
+          <label class="sr" for="csText">계약서 내용</label>
+          <textarea id="csText" class="cs-ta" maxlength="12000" spellcheck="false" placeholder="알바·근로 계약서 내용을 붙여넣으세요."></textarea>
+        </div>
+        <div class="cs-meta">
+          <span id="csCount" class="cs-count">0자</span>
+          <span>붙여넣은 내용은 브라우저 안에서만 쓰여요</span>
+        </div>
+
+        <div class="cs-actions">
+          <button type="button" class="cs-btn cs-btn-primary" id="csScan">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+            계약서 점검하기
+          </button>
+          <button type="button" class="cs-btn cs-btn-ghost" id="csClear">지우기</button>
+        </div>
+
+        <p class="cs-privacy">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="3"/><path d="M8 10V7.5a4 4 0 0 1 8 0V10"/></svg>
+          <span><b>계약서 내용은 서버에 저장되지 않아요.</b> 전송도, 저장도 없이 이 브라우저 안에서만 규칙과 대조합니다.</span>
+        </p>
+        <span class="cs-hand">계약서 내용은 서버에 절대 저장되지 않아요</span>
+      </section>
+
+      <!-- ================= 결과 ================= -->
+      <section class="cs-res" aria-label="점검 결과">
+
+        <div class="cs-empty" id="csEmpty">
+          <b>아직 점검 전이에요</b>
+          <p>계약서를 붙여넣고 아래 버튼을 누르면, 걸리는 문장을 원문에 표시해 드려요.</p>
+          <ul class="cs-steps">
+            <li><i>01</i><span>계약 유형을 고르고 계약서를 붙여넣어요.</span></li>
+            <li><i>02</i><span>불리한 조항·빠진 항목·서로 다른 조건을 찾아요.</span></li>
+            <li><i>03</i><span>상대에게 보낼 수정 요청 멘트를 복사해요.</span></li>
+          </ul>
+          <span class="cs-hand">샘플로 먼저 눌러 봐도 좋아요</span>
+        </div>
+
+        <div class="cs-sum" id="csSum" hidden aria-live="polite">
+          <p class="cs-sum-k" id="csSumKey">알바·근로 점검 결과</p>
+          <h2>종합 신호등</h2>
+          <p class="cs-verdict" id="csVerdict"></p>
+          <ul class="cs-lights" id="csLights"></ul>
+          <p class="cs-footnote" id="csFootnote" hidden></p>
+        </div>
+
+        <p class="cs-legalnote" id="csNote" hidden></p>
+
+        <div class="cs-box" id="csHiBox" hidden>
+          <div class="cs-hi-head">
+            <h3>원문에서 걸린 곳</h3>
+            <span class="leg" aria-hidden="true"><i class="h"></i>높음 <i class="w"></i>주의</span>
+            <button type="button" class="cs-hi-toggle" id="csHiToggle" aria-expanded="true">접기</button>
+          </div>
+          <div class="cs-hi" id="csHi"></div>
+        </div>
+
+        <div class="cs-list" id="csList"></div>
+
+        <div class="cs-allcopy" id="csAllWrap" hidden>
+          <button type="button" class="cs-btn" id="csCopyAll">전체 점검 요약 복사</button>
+          <p class="hint">메모장이나 카톡 나에게 보내기에 붙여 두면, 상대와 이야기할 때 그대로 쓸 수 있어요.</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= 설명 ================= -->
+    <section class="cs-sec-block" aria-labelledby="csHowTitle">
+      <div class="cs-sec-head">
+        <h2 id="csHowTitle">이렇게 점검해요</h2>
+        <p>법률 판단이 아니라, 서명 전에 물어볼 것을 찾아 드리는 도구예요.</p>
+      </div>
+      <div class="cs-how">
+        <article>
+          <span class="num">01 · 규칙</span>
+          <h3>미리 준비한 점검 규칙과 문장을 대조해요</h3>
+          <p>알바·임대차·외주에서 자주 문제가 되는 문구, 꼭 있어야 하는 항목, 서로 부딪히는 조건을 규칙으로 정리해 두었어요.</p>
+        </article>
+        <article>
+          <span class="num">02 · 오탐 방지</span>
+          <h3>"포기하지 않는다"는 걸러 냅니다</h3>
+          <p>뒤에 부정 표현이 붙은 문장, 법령을 따른다고 적힌 계약은 위험으로 단정하지 않아요. 그래서 정상 계약서에 헛경고가 덜 붙습니다.</p>
+        </article>
+        <article>
+          <span class="num">03 · 다음 행동</span>
+          <h3>물어볼 말과 고칠 문장까지</h3>
+          <p>왜 확인해야 하는지, 뭐라고 물으면 되는지, 상대에게 보낼 수정 요청 문장을 카드마다 준비했어요. 복사해서 그대로 보내세요.</p>
+        </article>
+      </div>
+      <ul class="cs-why">
+        <li><b>숫자는 단정하지 않아요</b><span>최저임금·요율처럼 해마다 바뀌는 금액은 "재확인 필요"로 알려 드리고, 확인 날짜를 함께 적습니다.</span></li>
+        <li><b>특약도 같이 봐요</b><span>본문과 특약의 보증금이 다르면 따로 알려 드립니다. 특약 한 줄이 본문을 뒤집는 경우가 많아요.</span></li>
+        <li><b>모르는 건 모른다고 해요</b><span>규칙에 없는 조항은 잡지 못합니다. 결과가 없다고 안전한 계약은 아니에요.</span></li>
+      </ul>
+    </section>
+
+    <aside class="ad-wrap" aria-label="광고">
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+
+    <section class="cs-sec-block" aria-labelledby="csFaqTitle">
+      <div class="cs-sec-head">
+        <h2 id="csFaqTitle">자주 묻는 질문</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>계약서를 붙여넣어도 안전한가요?</summary>
+          <div class="a">네. 붙여넣은 계약서는 <b>서버로 전송되지 않고, 저장되지도 않습니다.</b> 규칙과 대조하는 일은 전부 브라우저 안에서만 이루어지고, 페이지를 닫으면 사라져요. 하루툴은 툴 이름과 결과 건수 같은 통계만 익명으로 셉니다.</div>
+        </details>
+        <details>
+          <summary>이 결과를 믿고 서명해도 되나요?</summary>
+          <div class="a">아니요. 이 결과는 <b>점검 후보 안내</b>이며 법률 자문이나 위법 확정이 아닙니다. 계약 원문과 현행법을 확인하고, 금액이나 권리가 큰 계약은 전문가 상담을 권해요. 이 도구는 "여기를 물어보세요"까지 도와드립니다.</div>
+        </details>
+        <details>
+          <summary>어떤 계약서까지 점검할 수 있나요?</summary>
+          <div class="a">알바·근로, 부동산·임대차, 프리랜서·외주 용역 계약서 3종에 맞춰 규칙을 준비했어요. 다른 계약서도 붙여넣으면 문장 단위로 걸리는 곳은 찾지만, <b>유형을 고르는 게 가장 정확합니다.</b></div>
+        </details>
+        <details>
+          <summary>결과가 아무것도 안 나오면 안전한 계약인가요?</summary>
+          <div class="a">그렇지는 않아요. 준비된 규칙에 걸리는 문장이 없다는 뜻일 뿐, 모든 조항을 검토했다는 뜻은 아닙니다. 규칙에 없는 특약이나 업종별 관행은 직접 확인해 주세요.</div>
+        </details>
+        <details>
+          <summary>수정 요청 멘트는 어떻게 쓰나요?</summary>
+          <div class="a">카드의 <b>수정 요청 멘트 복사</b>를 누르면 상대방에게 그대로 보낼 수 있는 문장이 복사됩니다. 문자·카카오톡·메일로 보내고, 조항 번호만 내 계약서에 맞게 바꿔 쓰세요.</div>
+        </details>
+        <details>
+          <summary>무료인가요? 로그인이 필요한가요?</summary>
+          <div class="a"><b>완전히 무료</b>이고 로그인이나 회원가입이 필요 없습니다. 하루툴은 광고 수익으로 운영됩니다.</div>
+        </details>
+      </div>
+    </section>
+
+    <nav class="related" aria-label="관련 도구">
+      <h3>이것도 같이 보면 좋아요</h3>
+      <ul>
+        <li><a href="parttime-calc.html">주휴수당 · 알바 급여 계산기</a><span>계약서에 적힌 시급으로 계산</span></li>
+        <li><a href="rent-tax.html">월세 세액공제 계산기</a><span>월세 계약했다면 연말정산</span></li>
+        <li><a href="ai-prompt-controller.html">AI 프롬프트 컨트롤러</a><span>수정 요청 문장을 더 다듬기</span></li>
+      </ul>
+    </nav>
+
+    <div class="nextup">
+      <div>
+        <h3>서명은 마지막에, 질문은 먼저</h3>
+        <p>이상한 조항은 대부분 "물어보면 고쳐 주는" 것들입니다. 카드에 있는 질문 그대로 보내 보세요.</p>
+      </div>
+      <a href="#csTop">계약서 점검하러 가기 →</a>
+    </div>
+  </div>
+</main>
+
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-brand">
+      <a class="brand" href="../index.html" aria-label="하루툴 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+            <rect width="28" height="28" rx="9" fill="#3AA88A"/>
+            <circle cx="10.5" cy="10.5" r="2.2" fill="#ffffff"/>
+            <circle cx="17.5" cy="10.5" r="2.2" fill="#ffffff"/>
+            <circle cx="10.5" cy="17.5" r="2.2" fill="#ffffff"/>
+            <circle cx="17.5" cy="17.5" r="2.2" fill="#ffffff"/>
+          </svg>
+        </span>
+        <span class="brand-name">하루툴</span>
+        <span class="brand-sub">매일을 더 쉽게</span>
+      </a>
+      <p class="ftr-about">매일 쓰는 계산기와 도구를 한곳에 모았습니다. 설치 없이 브라우저에서 바로 쓰고, 입력한 값은 어디에도 남지 않습니다. 광고 수익으로 운영됩니다.</p>
+    </div>
+    <nav aria-label="툴 목록">
+      <h4>Tools</h4>
+      <ul>
+        <li><a href="contract-scanner.html">AI 계약서 독소조항 스캐너</a></li>
+        <li><a href="ai-prompt-controller.html">AI 프롬프트 컨트롤러</a></li>
+        <li><a href="holiday-2027.html">2027 연차 붙여쓰기 계산기</a></li>
+        <li><a href="salary-2027.html">2027 월급 변화 계산기</a></li>
+        <li><a href="yearend-simulator.html">연말정산 통합 환급액</a></li>
+        <li><a href="yearend-card.html">연말정산 카드 소득공제</a></li>
+        <li><a href="rent-tax.html">월세 세액공제 계산기</a></li>
+        <li><a href="pension-tax.html">연금저축·IRP 세액공제</a></li>
+        <li><a href="salary-calc.html">연봉 실수령액 계산기</a></li>
+        <li><a href="percent-calc.html">퍼센트·할인·부가세 계산기</a></li>
+        <li><a href="parttime-calc.html">주휴수당·알바 급여 계산기</a></li>
+        <li><a href="heating-calc.html">겨울 난방비 계산기</a></li>
+        <li><a href="split-bill.html">모임·회식 N빵 정산기</a></li>
+        <li><a href="pyeong-calc.html">평수·단위 변환기</a></li>
+        <li><a href="ai-plan.html">AI 요금제 추천기</a></li>
+        <li><a href="yearend-checklist.html">연말 마감 혜택 체크리스트</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="안내">
+      <h4>Info</h4>
+      <ul>
+        <li><a href="../ai-team.html">AI 친구들 소개</a></li>
+        <li><a href="../about.html">서비스 소개</a></li>
+        <li><a href="../privacy.html">개인정보처리방침</a></li>
+        <li><a href="../about.html#contact">문의·제안</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="ftr-base">
+    <span>© 2026 하루툴. 모든 결과는 참고용입니다.</span>
+    <span>입력값은 서버로 전송되지 않습니다.</span>
+  </div>
+</footer>
+
+<div class="cs-bar" id="csBar" hidden>
+  <div class="tx" id="csBarTx"></div>
+  <button type="button" id="csBarCopy">요약 복사</button>
+</div>
+<div class="toast" id="csToast" role="status" aria-live="polite"></div>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-05GE6FMRL2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-05GE6FMRL2',{send_page_view:true,page_location:location.href,page_title:document.title});</script>
+<script src="/assets/analytics.js"></script>
+<script src="../assets/tools.js"></script>
+<script src="../assets/contract-scanner.js?v=1.0"></script>
+</body>
+</html>
