@@ -62,7 +62,7 @@
     { "@type": "Question", "name": "손익분기 인상률이 뭔가요?", "acceptedAnswer": { "@type": "Answer", "text": "2027년 요율이 오르면 월급이 그대로여도 실수령액은 줄어듭니다. 그래서 작년 실수령액과 똑같아지려면 월급이 몇 %는 올라야 하는데, 그 최소 인상률을 손익분기 인상률이라고 부릅니다. 이보다 적게 오르면 통장에 들어오는 돈은 오히려 줄어듭니다." } },
     { "@type": "Question", "name": "최저임금은 얼마나 오르나요?", "acceptedAnswer": { "@type": "Answer", "text": "2026년 시급 10,320원에서 2027년 10,700원으로 3.7% 오릅니다. 월 209시간 기준으로 2,156,880원에서 2,236,300원이 되어 한 달에 79,420원이 늘어납니다. 다만 4대보험료도 함께 오르기 때문에 실수령액 증가폭은 이보다 조금 작습니다." } },
     { "@type": "Question", "name": "자영업자·프리랜서도 계산할 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 고용 형태에서 자영업자나 프리랜서를 고르면 지역가입자 기준으로 국민연금·건강보험·장기요양보험을 전액 본인 부담으로 계산합니다. 자영업자는 소득세를 빼고 보험료만 비교하고, 프리랜서는 3.3% 원천징수까지 반영합니다." } },
-    { "@type": "Question", "name": "계산 결과와 실제 급여명세서가 다른 이유는?", "acceptedAnswer": { "@type": "Answer", "text": "이 계산기는 본인 기본공제와 국민연금만 반영한 근사치입니다. 부양가족, 의료비·교육비, 주택자금, 자녀세액공제가 있으면 소득세가 달라지고, 국민연금은 기준소득월액 상·하한에 걸리면 금액이 멈춥니다. 회사가 쓰는 간이세액표와도 소액 차이가 납니다." } }
+    { "@type": "Question", "name": "계산 결과와 실제 급여명세서가 다른 이유는?", "acceptedAnswer": { "@type": "Answer", "text": "이 계산기는 선택한 부양가족 수의 기본공제와 국민연금만 반영한 근사치입니다. 의료비·교육비, 주택자금, 자녀세액공제가 있으면 소득세가 달라지고, 국민연금은 기준소득월액 상·하한에 걸리면 금액이 멈춥니다. 회사가 쓰는 간이세액표와도 소액 차이가 납니다." } }
   ]
 }
 </script>
@@ -636,7 +636,7 @@
         <h2 id="scWhyTitle">2027년에 뭐가 바뀌나</h2>
         <p class="sc-sub">2026년 월급이 그대로라고 보고, 요율 때문에 달라지는 금액만 뽑았어요. 건강보험료율은 그대로입니다.</p>
         <ul class="sc-why" id="scWhy"></ul>
-        <p class="sc-lnote">· 국민연금은 기준소득월액 <b>상·하한</b>이 있어 월 보수가 상한을 넘으면 보험료가 더 늘지 않아요. 위 금액은 상한(2025년 7월 고시 617만 원)까지만 적용했어요.<br>
+        <p class="sc-lnote">· 국민연금은 기준소득월액 <b>상·하한</b>이 있어 월 보수가 상한을 넘으면 보험료가 더 늘지 않아요. 위 금액은 2026년 7월~2027년 6월 적용 상한(659만 원, 보건복지부고시 제2026-31호)까지만 적용했어요.<br>
         · 소득세는 2026·2027년 <b>세율표가 같다</b>고 보고, 월급이 오른 만큼만 다시 계산했어요.</p>
       </section>
 
@@ -708,7 +708,7 @@
           </details>
           <details>
             <summary>계산 결과와 실제 명세서가 다른 이유는?</summary>
-            <div class="a">이 계산기는 <b>본인 기본공제와 국민연금</b>만 반영한 근사치예요. 부양가족, 의료비·교육비, 주택자금, 자녀세액공제가 있으면 소득세가 달라지고, 국민연금은 기준소득월액 상·하한에 걸리면 금액이 멈춥니다. 회사가 쓰는 간이세액표와도 소액 차이가 나요.</div>
+            <div class="a">이 계산기는 <b>선택한 부양가족 수의 기본공제와 국민연금</b>만 반영한 근사치예요. 의료비·교육비, 주택자금, 자녀세액공제가 있으면 소득세가 달라지고, 국민연금은 기준소득월액 상·하한에 걸리면 금액이 멈춥니다. 회사가 쓰는 간이세액표와도 소액 차이가 나요.</div>
           </details>
         </div>
       </section>
@@ -718,7 +718,7 @@
         <p><b>2026년 12월 13일 기준 · 고용노동부·국민건강보험공단 고시 요율 기반 추정치이며 실제 급여명세서와 다를 수 있어요.</b></p>
         <p>· 2026년 요율: 국민연금 4.75%(9.5%의 근로자 부담분) · 건강보험 3.595% · 장기요양 건강보험료의 13.14% · 고용보험 0.9%.<br>
         · 2027년 요율: 국민연금 5.0%(10.0%의 근로자 부담분) · 건강보험 3.595% 동결 · 장기요양 건강보험료의 13.90% · 고용보험 0.9%(정부안 1.0%는 미리보기).<br>
-        · 소득세는 근로소득공제·기본공제·국민연금 소득공제만 넣은 근사치에 지방소득세 10%를 더했습니다. 부양가족·의료비·교육비·주택자금·자녀세액공제는 반영하지 않았어요.<br>
+        · 소득세는 근로소득공제·국민연금 소득공제에 본인과 선택한 부양가족 수의 기본공제만 반영하고, 의료비·교육비·주택자금·자녀세액공제는 반영하지 않았어요. 여기에 지방소득세 10%를 더했습니다.<br>
         · 해의 중간에 입사·퇴사하거나 상여금·연장근로가 있으면 실제 금액은 달라집니다.<br>
         · 계산은 서버로 전송되지 않고 지금 보는 브라우저 안에서만 이뤄집니다.</p>
       </div>
@@ -819,7 +819,7 @@
 var SC = (function () {
   'use strict';
 
-  var NP_CAP = 6170000;          /* 국민연금 기준소득월액 상한(2025.7 고시) — 안내 문구로 명시 */
+  var NP_CAP = 6590000;          /* 국민연금 기준소득월액 상한 659만 원 — 2026.7.1.~2027.6.30. 적용(보건복지부고시 제2026-31호) */
   var WEEKS = 4.345;             /* 월 평균 주수 */
   var MIN_WAGE = { y26: 10320, y27: 10700 };
   var R26 = { np: 0.0475, hi: 0.03595, lt: 0.1314, ei: 0.009 };
@@ -890,6 +890,10 @@ var SC = (function () {
       tax = T * 0.03;
       ltax = T * 0.003;
     }
+    /* 명세서처럼 항목별로 원 단위 반올림 — 표의 항목 합계·차이가 화면에 보이는 값과 정확히 맞도록 */
+    np = Math.round(np); hi = Math.round(hi); lt = Math.round(lt); ei = Math.round(ei);
+    tax = Math.round(tax); ltax = Math.round(ltax);
+
     var ins = np + hi + lt + ei;
     var ded = ins + tax + ltax;
     return {
@@ -1087,21 +1091,25 @@ var SC = (function () {
     var html = '<div class="sc-tr head"><span class="c1">항목</span><span class="c2">2026.12</span><span class="c3">2027.1</span><span class="c4">차이</span></div>';
     rows.forEach(function (row) {
       var label = row[0], v26 = row[1], v27 = row[2], sub = row[3];
-      var diff = v27 - v26;
+      var diff = Math.round(v27) - Math.round(v26);   /* 화면에 보이는 값끼리의 차이 */
       var cls = Math.abs(diff) < 0.5 ? '' : (diff > 0 ? ' up' : ' down');
       html += '<div class="sc-tr"><span class="c1">' + label + '<em>' + sub + '</em></span>' +
         '<span class="c2">' + won(v26) + '</span>' +
         '<span class="c3">' + won(v27) + '</span>' +
         '<span class="c4' + cls + '">' + (Math.abs(diff) < 0.5 ? '—' : signed(diff)) + '</span></div>';
     });
-    html += '<div class="sc-tr sum"><span class="c1">공제 합계</span><span class="c2">' + won(a.ded) + '</span><span class="c3">' + won(b.ded) + '</span><span class="c4' + (b.ded - a.ded > 0 ? ' up' : '') + '">' + signed(b.ded - a.ded) + '</span></div>';
-    html += '<div class="sc-tr"><span class="c1">세전 월급</span><span class="c2">' + won(a.gross) + '</span><span class="c3">' + won(b.gross) + '</span><span class="c4">' + signed(b.gross - a.gross) + '</span></div>';
-    html += '<div class="sc-tr net"><span class="c1">실수령액</span><span class="c2">' + won(a.net) + '</span><span class="c3">' + won(b.net) + '</span><span class="c4' + (b.net - a.net < 0 ? ' up' : ' down') + '">' + signed(b.net - a.net) + '</span></div>';
+    var dDed = Math.round(b.ded) - Math.round(a.ded);
+    var dGross = Math.round(b.gross) - Math.round(a.gross);
+    var dNet = Math.round(b.net) - Math.round(a.net);
+    html += '<div class="sc-tr sum"><span class="c1">공제 합계</span><span class="c2">' + won(a.ded) + '</span><span class="c3">' + won(b.ded) + '</span><span class="c4' + (dDed > 0 ? ' up' : (dDed < 0 ? ' down' : '')) + '">' + (dDed === 0 ? '—' : signed(dDed)) + '</span></div>';
+    html += '<div class="sc-tr"><span class="c1">세전 월급</span><span class="c2">' + won(a.gross) + '</span><span class="c3">' + won(b.gross) + '</span><span class="c4' + (dGross === 0 ? '' : (dGross > 0 ? ' up' : ' down')) + '">' + (dGross === 0 ? '—' : signed(dGross)) + '</span></div>';
+    html += '<div class="sc-tr net"><span class="c1">실수령액</span><span class="c2">' + won(a.net) + '</span><span class="c3">' + won(b.net) + '</span><span class="c4' + (dNet < 0 ? ' up' : ' down') + '">' + (dNet === 0 ? '—' : signed(dNet)) + '</span></div>';
     el('scTbl').innerHTML = html;
 
     var note = nontax() > 0
       ? '· 비과세 식대 ' + won(nontax()) + '은 세전 월급에 포함하고 보험료·소득세 기준에서 뺐어요.'
       : '· 시급 모드는 식대 비과세 없이 계산했어요.';
+    note += '<br>· 항목마다 원 단위로 반올림해 표시했고, 차이 칸은 화면에 보이는 두 값끼리 뺀 금액이에요.';
     note += '<br>· 월급이 올라서 금액이 같이 늘어난 항목도 있어요. 요율만 바뀐 영향은 위 ‘2027년에 뭐가 바뀌나’ 카드에 정리했어요.';
     if (state.emp === 'self') note += '<br>· 자영업자(지역가입자)는 소득세를 빼고 보험료만 비교했어요. 사업소득세는 필요경비·경비율에 따라 크게 달라집니다.';
     if (state.emp === 'free') note += '<br>· 프리랜서는 사업소득 3% + 지방소득세 0.3%를 원천징수로 뺐어요. 건강보험 피부양자라면 보험료는 0원일 수 있어요.';
