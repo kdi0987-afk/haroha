@@ -232,6 +232,44 @@ button{font:inherit;color:inherit}
 .cp-banner ins{display:inline-block;vertical-align:top}
 .cp-banner iframe{border:0;display:block}
 
+/* 배너가 안 뜰 때(애드블록 등) 보여 주는 대체 추천 카드 */
+.cp-banner[hidden]{display:none}
+.cp-fallback[hidden]{display:none}
+.cp-fb-lead{
+  display:flex;align-items:flex-start;gap:7px;margin:0 0 12px;
+  font-size:13.5px;line-height:1.6;color:var(--ink-2);letter-spacing:-0.01em;
+}
+.cp-fb-lead i{flex:0 0 auto;width:6px;height:6px;margin:7px 0 0;border-radius:50%;background:var(--brand)}
+.cp-fb-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cp-fb-item{
+  display:flex;align-items:flex-start;gap:11px;padding:14px 14px 14px 14px;
+  background:#fff;border:1.5px solid var(--line);border-radius:16px;color:var(--ink);
+  transition:border-color .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+.cp-fb-item:hover,.cp-fb-item:focus-visible{
+  border-color:#BFE6DA;box-shadow:var(--shadow);transform:translateY(-1px);color:var(--ink);
+}
+.cp-fb-ico{
+  flex:0 0 auto;display:grid;place-items:center;width:36px;height:36px;margin-top:1px;
+  border-radius:12px;background:var(--mint-soft);color:var(--brand-ink);
+}
+.cp-fb-ico svg{width:19px;height:19px}
+.cp-fb-txt{min-width:0;display:flex;flex-direction:column;gap:2px}
+.cp-fb-txt b{font-size:14.5px;font-weight:700;letter-spacing:-0.02em;color:var(--ink)}
+.cp-fb-txt span{font-size:12.5px;line-height:1.45;color:var(--mut);letter-spacing:-0.01em}
+.cp-fb-txt em{
+  margin-top:4px;font-style:normal;font-size:12.5px;font-weight:700;
+  letter-spacing:-0.01em;color:var(--brand-ink);
+}
+.cp-fb-item:hover .cp-fb-txt em,.cp-fb-item:focus-visible .cp-fb-txt em{
+  text-decoration:underline;text-underline-offset:3px;
+}
+@media (max-width:720px){
+  .cp-fb-lead{padding:0 16px}
+  .cp-fb-list{grid-template-columns:1fr;padding:0 16px}
+  .cp-fb-item{padding:13px}
+}
+
 /* ---------------- 툴 섹션 ---------------- */
 .section{padding:44px 0 12px}
 .section-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:18px}
