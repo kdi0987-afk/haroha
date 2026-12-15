@@ -36,3 +36,8 @@
 .cpbw-post .cp-fb-lead{font-size:12.5px}
 .cpbw-post .cp-fb-thumb{width:64px;height:64px}
 .cpbw-post .cp-fb-txt b{font-size:14px}
+/* 블로그 스킨이 링크에 밑줄·파란색을 강제하는 경우를 덮어씁니다(티스토리 Odyssey 등). */
+.cpbw a.cp-fb-item,.cpbw a.cp-fb-item:link,.cpbw a.cp-fb-item:visited{text-decoration:none !important;color:#1F2A2A !important}
+.cpbw a.cp-fb-item:hover,.cpbw a.cp-fb-item:focus,.cpbw a.cp-fb-item:active{text-decoration:none !important}
+.cpbw a.cp-fb-item .cp-fb-cta{color:#2E8F76 !important}
+.cpbw a.cp-fb-item:hover .cp-fb-cta,.cpbw a.cp-fb-item:focus-visible .cp-fb-cta{text-decoration:underline !important;text-underline-offset:3px}
