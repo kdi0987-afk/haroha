@@ -1,0 +1,143 @@
+/* 구글 블로거 — 쿠팡 추천 카드(상시 노출·상품 롤링) 임베드
+   가젯(HTML/JavaScript)에 이 한 줄만 넣으면 됩니다:
+     <script src="https://harutool.kr/assets/blogger-card.js"></script>
+   - 사이드바: 대가성 문구 + 250×250 쿠팡 배너(없으면 접힘) + 추천 카드
+   - 개별 글: 본문(.post-body) 끝에 같은 블록을 붙입니다.
+   카드 엔진·스타일은 하루툴 쪽 파일 하나를 씁니다(수정하면 세 채널에 함께 반영). */
+(function () {
+  'use strict';
+  if (window.__cpBlogger) return;
+  window.__cpBlogger = 1;
+
+  var CARD_CSS = 'https://harutool.kr/assets/card.css';
+  var ENGINE = 'https://harutool.kr/assets/recommend-card.js';
+  var NOTE = '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
+  var NOTE_STYLE = 'margin:0 0 10px;padding:8px 10px;background:#fff7e8;border:1px solid #f0d6a4;border-radius:8px;'
+    + 'font-size:14px;line-height:1.5;font-weight:600;color:#1f2a2a;text-align:left;word-break:keep-all;letter-spacing:-0.2px;';
+
+  function addCss() {
+    if (document.getElementById('cpCardCss')) return;
+    var l = document.createElement('link');
+    l.id = 'cpCardCss';
+    l.rel = 'stylesheet';
+    l.href = CARD_CSS;
+    document.head.appendChild(l);
+  }
+
+  function cardBlock(idSuffix, noteStyle, lead) {
+    var d = document.createElement('div');
+    d.className = 'cpbw';
+    d.id = 'cpbw' + idSuffix;
+    d.innerHTML = '<p class="cpbw-note" style="' + noteStyle + '">' + NOTE + '</p>'
+      + '<div class="cpbw-host" id="cpbwHost' + idSuffix + '" style="margin:0 auto;line-height:0;text-align:center"></div>'
+      + '<div class="cp-fb" id="cpbwFb' + idSuffix + '"></div>';
+    return d;
+  }
+
+  function banner(host, id, w, h) {
+    var s = document.createElement('script');
+    s.src = 'https://ads-partners.coupang.com/g.js';
+    s.onload = function () {
+      try {
+        new window.PartnersCoupang.G({
+          id: id, template: 'carousel', trackingCode: 'AF3461845',
+          subId: 'harugbl12', width: String(w), height: String(h), container: host
+        });
+      } catch (e) {}
+    };
+    s.onerror = function () { window.__cpBannerError = 1; };
+    document.head.appendChild(s);
+  }
+
+  function sidebar() {
+    var side = document.getElementById('HTML3') || (document.currentScript && document.currentScript.parentNode);
+    if (!side || document.getElementById('cpbwSide')) return;
+    var block = cardBlock('Side', NOTE_STYLE);
+    block.id = 'cpbwSide';
+    block.setAttribute('data-cp', 'sidebar');
+    side.appendChild(block);
+
+    var host = document.getElementById('cpbwHostSide');
+    host.style.width = '250px';
+    host.style.maxWidth = '100%';
+    banner(host, 1066051, 250, 250);
+
+    window.__cpCardMount({
+      wrap: block,
+      banner: host,
+      card: document.getElementById('cpbwFbSide'),
+      lead: '함께 보면 좋은 것들을 골라봤어요.',
+      tag: 'blogger_sidebar'
+    });
+  }
+
+  function post() {
+    if (!/\bitem-view\b/.test(document.body.className)) return;
+    var body = document.querySelector('.post-body') || document.querySelector('.entry-content');
+    if (!body || document.getElementById('cpbwPost')) return;
+
+    var st = document.createElement('style');
+    st.id = 'cpbwPostStyle';
+    st.appendChild(document.createTextNode(
+      '.cpbw-post{margin:30px 0 6px;padding-top:18px;border-top:1px solid #E9EEEC;clear:both;'
+      + 'font-family:"Pretendard Variable",Pretendard,-apple-system,"Malgun Gothic",sans-serif}'
+      + '.cpbw-post .cpbw-note{margin:0 0 12px;padding:8px 10px;background:#fff7e8;border:1px solid #f0d6a4;'
+      + 'border-radius:8px;font-size:14px;line-height:1.5;font-weight:600;color:#1f2a2a;text-align:left;'
+      + 'word-break:keep-all;letter-spacing:-.2px}'
+      + '.cpbw-post .cpbw-host{max-width:100%;margin:0 auto;line-height:0;text-align:center}'
+      + '.cpbw-post .cpbw-host iframe{display:block;border:0;margin:0 auto;max-width:100%}'
+      + '.cpbw-post .cpbw-host[hidden]{display:none}'
+      + '.cpbw-post .cpbw-host:not([hidden])+.cp-fb{margin-top:16px}'
+      + '.cpbw-post .cp-fb-thumb{width:64px;height:64px}'
+      + '.cpbw-post .cp-fb-txt b{font-size:14px}'
+    ));
+    document.head.appendChild(st);
+
+    var wide = (body.clientWidth || document.documentElement.clientWidth || 0) >= 700;
+    var W = wide ? 680 : 320, H = wide ? 140 : 100;
+
+    var block = cardBlock('Post', NOTE_STYLE);
+    block.className = 'cpbw cpbw-post';
+    block.id = 'cpbwPost';
+    body.appendChild(block);
+
+    var host = document.getElementById('cpbwHostPost');
+    host.style.width = W + 'px';
+    banner(host, 1066051, W, H);
+
+    window.__cpCardMount({
+      wrap: block,
+      banner: host,
+      card: document.getElementById('cpbwFbPost'),
+      lead: '이 글과 함께 보면 좋은 것들을 골라봤어요.',
+      tag: 'blogger_post'
+    });
+  }
+
+  var waiters = [];
+  function withEngine(fn) {
+    addCss();
+    if (window.__cpCardMount) { fn(); return; }
+    waiters.push(fn);
+    if (window.__cpEngineLoading) return;
+    window.__cpEngineLoading = 1;
+    var s = document.createElement('script');
+    s.src = ENGINE;
+    s.onload = function () {
+      var list = waiters.slice();
+      waiters.length = 0;
+      for (var i = 0; i < list.length; i++) {
+        if (window.__cpCardMount) list[i]();
+      }
+    };
+    document.head.appendChild(s);
+  }
+
+  function start() {
+    withEngine(sidebar);
+    withEngine(post);
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+  else start();
+})();
