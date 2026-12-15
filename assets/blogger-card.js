@@ -58,14 +58,19 @@
     side.appendChild(block);
 
     var host = document.getElementById('cpbwHostSide');
-    /* 테마에 따라 사이드바 폭이 214px(드로어)~284px입니다. 250px 배너가 들어갈 자리가 없으면 폭에 맞춰 그립니다. */
+    /* 테마에 따라 사이드바 폭이 214px(드로어)~284px입니다. 250px 배너가 물리적으로 안 들어가면
+       같은 크기로 그린 뒤 비율을 줄여 잘리지 않게 합니다. */
     var avail = block.clientWidth || side.clientWidth || 250;
     if (avail >= 250) {
       host.style.width = '250px';
       banner(host, 1066051, 250, 250);
     } else {
-      host.style.width = '100%';
-      banner(host, 1066051, '100%', 250);
+      var sc = Math.max(0.5, avail / 250);
+      host.style.width = '250px';
+      host.style.height = Math.round(250 * sc) + 'px';
+      host.style.transformOrigin = 'top left';
+      host.style.transform = 'scale(' + sc.toFixed(4) + ')';
+      banner(host, 1066051, 250, 250);
     }
 
     window.__cpCardMount({
