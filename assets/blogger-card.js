@@ -59,7 +59,7 @@
 
     var host = document.getElementById('cpbwHostSide');
     /* 테마에 따라 사이드바 폭이 214px(드로어)~284px입니다. 250px 배너가 들어갈 자리가 없으면 폭에 맞춰 그립니다. */
-    var avail = side.clientWidth || (side.parentNode && side.parentNode.clientWidth) || 250;
+    var avail = block.clientWidth || side.clientWidth || 250;
     if (avail >= 250) {
       host.style.width = '250px';
       banner(host, 1066051, 250, 250);
