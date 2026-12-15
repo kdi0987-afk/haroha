@@ -67,7 +67,6 @@
     } else {
       var sc = Math.max(0.5, avail / 250);
       host.style.width = '250px';
-      host.style.height = Math.round(250 * sc) + 'px';
       host.style.transformOrigin = 'top left';
       host.style.transform = 'scale(' + sc.toFixed(4) + ')';
       banner(host, 1066051, 250, 250);
