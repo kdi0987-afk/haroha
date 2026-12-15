@@ -135,7 +135,7 @@
     function perView() {
       var stage = card.querySelector('.cp-fb-stage');
       var w = stage ? stage.clientWidth : (document.documentElement.clientWidth || 0);
-      return w >= 640 ? 2 : 1;
+      return w >= 520 ? 2 : 1;
     }
 
     function paint() {
