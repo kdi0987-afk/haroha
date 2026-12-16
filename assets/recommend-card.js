@@ -61,6 +61,8 @@
     ledger: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8.5h6M9 12.5h6"/></svg>'
   };
 
+  var NOTE = '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.';
+
   var ARROW_L = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg>';
   var ARROW_R = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg>';
 
@@ -302,8 +304,125 @@
     };
   }
 
+  /* ============================================================
+     인라인(본문 중간·결과 직후) 컴팩트 추천 카드 1장
+     - 본문 흐름 안에 들어가므로 롤링 없이 상품 1개만 보여 줍니다.
+     - 카드 바로 위에 공정위 대가성 문구를 항상 붙입니다(카드 내부 상단).
+     - 상품 링크에는 채널 subid를 붙여 유입 경로를 구분합니다.
+     ============================================================ */
+  var MID_CSS = [
+    /* 블로그 스킨이 p·span·a 에 자체 스타일을 걸어도 카드 모양이 유지되도록, 카드 안쪽은 !important로 고정합니다. */
+    '.cpm{display:block !important;box-sizing:border-box;width:100%;max-width:420px;margin:22px auto;padding:0;',
+    'font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;',
+    'text-align:left;letter-spacing:-.2px;line-height:1.5}',
+    '.cpm--wide{max-width:100% !important;margin:18px 0 0 !important}',
+    '.cpm *{box-sizing:border-box}',
+    '.cpm .cpm-note{display:block !important;margin:0 0 8px !important;padding:8px 10px !important;background:#fff7e8 !important;',
+    'border:1px solid #f0d6a4 !important;border-radius:8px !important;font-size:13px !important;line-height:1.5 !important;',
+    'font-weight:600 !important;color:#1f2a2a !important;letter-spacing:-.2px !important;word-break:keep-all;text-align:left !important}',
+    '.cpm .cpm-ad{display:inline-block !important;margin-right:5px;padding:1px 6px 2px;border-radius:5px !important;background:#f0d6a4 !important;',
+    'color:#6b4b12 !important;font-size:10.5px !important;font-weight:800 !important;letter-spacing:.04em;vertical-align:1px}',
+    '.cpm .cpm-item{display:flex !important;align-items:center !important;gap:12px !important;width:100% !important;padding:12px !important;',
+    'background:#fff !important;border:1px solid #E6EDEA !important;border-radius:14px !important;box-shadow:0 1px 2px rgba(31,42,42,.05);',
+    'text-decoration:none !important;color:#1F2A2A !important;transition:border-color .15s,box-shadow .15s,transform .15s;min-height:0}',
+    '.cpm .cpm-item:hover,.cpm .cpm-item:focus-visible{border-color:#3AA88A !important;box-shadow:0 8px 18px -12px rgba(58,168,138,.9);transform:translateY(-1px)}',
+    '.cpm .cpm-thumb{display:flex !important;align-items:center !important;justify-content:center !important;flex:0 0 auto !important;',
+    'width:64px !important;height:64px !important;border-radius:12px !important;overflow:hidden !important;background:#EAF7F2 !important}',
+    '.cpm .cpm-thumb img{display:block !important;width:100% !important;height:100% !important;object-fit:cover !important;border:0 !important;margin:0 !important;max-width:none !important;border-radius:0 !important}',
+    '.cpm .cpm-ico{display:flex !important;align-items:center !important;justify-content:center !important;width:100% !important;height:100% !important;color:#2E8F76 !important}',
+    '.cpm .cpm-ico svg{width:26px !important;height:26px !important}',
+    '.cpm .cpm-txt{display:flex !important;flex-direction:column !important;gap:2px !important;min-width:0 !important;flex:1 1 auto !important;text-align:left !important}',
+    '.cpm .cpm-txt b{display:-webkit-box !important;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;',
+    'font-size:14px !important;line-height:1.38 !important;font-weight:700 !important;color:#1F2A2A !important;letter-spacing:-.3px;margin:0 !important;padding:0 !important}',
+    '.cpm .cpm-sub{display:-webkit-box !important;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden;',
+    'font-size:11.5px !important;line-height:1.45 !important;color:#7B8583 !important;letter-spacing:-.2px;margin:0 !important}',
+    '.cpm .cpm-cta{display:inline !important;margin-top:3px !important;font-size:12px !important;font-weight:700 !important;color:#2E8F76 !important;letter-spacing:-.2px}',
+    '.cpm .cpm-cta i{font-style:normal}',
+    '.cpm .cpm-cta-side{display:none !important}',
+    '.cpm--wide .cpm-item{padding:12px 14px !important}',
+    '.cpm--wide .cpm-txt .cpm-cta{display:none !important}',
+    '.cpm--wide .cpm-cta-side{display:inline-flex !important;align-items:center !important;gap:4px;margin-left:auto !important;flex:0 0 auto !important;',
+    'padding:9px 14px !important;border-radius:999px !important;background:#EFFAF5 !important;border:1px solid #CBEADF !important;',
+    'color:#2E8F76 !important;font-size:12.5px !important;font-weight:700 !important;white-space:nowrap;letter-spacing:-.2px}',
+    '.cpm .cpm-item:hover .cpm-cta,.cpm .cpm-item:focus-visible .cpm-cta{text-decoration:underline !important;text-underline-offset:3px}',
+    '@media (max-width:520px){.cpm--wide .cpm-cta-side{display:none !important}.cpm--wide .cpm-txt .cpm-cta{display:inline !important}}',
+    '@media (max-width:420px){.cpm{margin:18px auto}.cpm .cpm-thumb{width:56px !important;height:56px !important}',
+    '.cpm .cpm-txt b{font-size:13.5px !important}.cpm .cpm-note{font-size:12.5px !important;padding:7px 9px !important}}'
+  ].join('');
+
+  function ensureMidCss() {
+    if (document.getElementById('cpMidCss')) return;
+    var st = document.createElement('style');
+    st.id = 'cpMidCss';
+    st.appendChild(document.createTextNode(MID_CSS));
+    document.head.appendChild(st);
+  }
+
+  function hashIdx(seed) {
+    var h = 0, s = String(seed || '');
+    for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 100000;
+    /* 하단 롤링 카드의 첫 장(0·1번)과 겹치지 않게 2~5번에서 고릅니다. */
+    return 2 + (h % 4);
+  }
+
+  function withSubid(url, subid) {
+    if (!subid) return url;
+    return url + (url.indexOf('?') < 0 ? '?' : '&') + 'subid=' + encodeURIComponent(subid);
+  }
+
+  function inline(opts) {
+    opts = opts || {};
+    var host = opts.host;
+    if (!host) return null;
+    ensureMidCss();
+
+    var idx = (typeof opts.index === 'number') ? opts.index : hashIdx(opts.seed || location.pathname);
+    idx = ((idx % PRODUCTS.length) + PRODUCTS.length) % PRODUCTS.length;
+    var p = PRODUCTS[idx];
+    var tag = opts.tag || 'mid';
+
+    var media = p.img
+      ? '<img src="' + esc(p.img) + '" alt="" width="64" height="64" loading="lazy" decoding="async">'
+      : '<span class="cpm-ico">' + (ICO[p.ico] || ICO.book) + '</span>';
+
+    host.className = (host.className || '') + ' cpm' + (opts.wide ? ' cpm--wide' : '');
+    host.setAttribute('data-cp-mid-done', tag);
+    host.setAttribute('aria-label', '쿠팡 파트너스 광고');
+    host.innerHTML =
+      '<p class="cpm-note"><span class="cpm-ad">광고</span> ' + NOTE + '</p>'
+      + '<a class="cpm-item" href="' + esc(withSubid(p.u, opts.subid)) + '" target="_blank" rel="sponsored nofollow noopener">'
+        + '<span class="cpm-thumb">' + media + '</span>'
+        + '<span class="cpm-txt">'
+          + '<b>' + esc(p.t) + '</b>'
+          + '<span class="cpm-sub">' + esc(p.d) + '</span>'
+          + '<span class="cpm-cta">쿠팡에서 보기 <i aria-hidden="true">&#8594;</i></span>'
+        + '</span>'
+        + '<span class="cpm-cta cpm-cta-side">쿠팡에서 보기 <i aria-hidden="true">&#8594;</i></span>'
+      + '</a>';
+
+    var link = host.querySelector('.cpm-item');
+    if (link) {
+      link.addEventListener('click', function () { track('cp_mid_click', { banner: tag, product: idx }); });
+    }
+    if (window.IntersectionObserver) {
+      var io = new window.IntersectionObserver(function (es) {
+        for (var i = 0; i < es.length; i++) {
+          if (es[i].isIntersecting && !host.__cpSeen) {
+            host.__cpSeen = 1;
+            track('cp_mid_view', { banner: tag, product: idx });
+            io.disconnect();
+          }
+        }
+      }, { threshold: 0.4 });
+      io.observe(host);
+    }
+    return host;
+  }
+
   window.__cpCardMount = mount;
   window.__cpCardProducts = PRODUCTS;
+  window.__cpInline = inline;
+  window.__cpInlineNote = NOTE;
 
   /* 하루툴처럼 .cp-banner-wrap 마크업이 있으면 자동으로 붙습니다. */
   function auto() {
@@ -319,9 +438,50 @@
     });
   }
 
+  /* 계산 결과 바로 아래(골든존)에 붙는 카드.
+     페이지에서 [data-cp-result] 를 단 요소 뒤에 한 번만 삽입합니다.
+     data-cp-result 값(숫자)으로 상품을 고정할 수 있고, 없으면 페이지 경로로 정합니다. */
+  function autoInline() {
+    var anchors = document.querySelectorAll('[data-cp-result]');
+    for (var i = 0; i < anchors.length; i++) {
+      var el = anchors[i];
+      if (el.getAttribute('data-cp-result-done')) continue;
+      /* 결과 영역이 2단 그리드·flex 안에 있으면 카드가 세 번째 칸으로 끼어들므로,
+         바깥 블록으로 한 단계씩 올라가 본문 흐름에 붙입니다. */
+      var box = document.createElement('aside');
+      var raw = String(el.getAttribute('data-cp-result') || '').trim();
+      var idx = /^[0-9]+$/.test(raw) ? parseInt(raw, 10) : null;
+      var host = el;
+      var guard = 0;
+      while (guard++ < 4 && host.parentNode && host.parentNode.nodeType === 1 && host.parentNode !== document.body) {
+        var d = '';
+        try { d = window.getComputedStyle(host.parentNode).display || ''; } catch (e) {}
+        if (d.indexOf('grid') < 0 && d.indexOf('flex') < 0) break;
+        host = host.parentNode;
+      }
+      host.parentNode.insertBefore(box, host.nextSibling);
+      el.setAttribute('data-cp-result-done', '1');
+      inline({
+        host: box,
+        index: idx === null ? undefined : idx,
+        seed: location.pathname + '#' + i,
+        subid: 'harutool',
+        wide: true,
+        tag: 'harutool_result'
+      });
+    }
+  }
+
+  function bootInline() {
+    autoInline();
+    /* 탭·아코디언으로 결과가 나중에 DOM에 들어오는 페이지를 위해 한 번 더 확인합니다. */
+    setTimeout(autoInline, 1200);
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', auto);
+    document.addEventListener('DOMContentLoaded', function () { auto(); bootInline(); });
   } else {
     auto();
+    bootInline();
   }
 })(window, document);
