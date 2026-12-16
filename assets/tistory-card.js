@@ -124,7 +124,16 @@
     if (!body) return;
     if (body.getAttribute('data-cp-mid-done')) return;
     var where = midAnchor(body);
-    if (!where) { body.setAttribute('data-cp-mid-done', '1'); return; }
+    if (!where) {
+      /* 앱 위젯처럼 한 덩어리가 본문 대부분을 차지하는 글은 그 덩어리 뒤에 붙입니다. */
+      var kids = childList(body), lastGood = null, i;
+      for (i = 0; i < kids.length; i++) {
+        if (/cpbw/.test(String(kids[i].className || ''))) continue;
+        if ((kids[i].textContent || '').trim().length > 200) lastGood = kids[i];
+      }
+      if (!lastGood) return;
+      where = { root: body, after: lastGood };
+    }
     body.setAttribute('data-cp-mid-done', '1');
     var box = document.createElement('aside');
     box.className = 'cpbw-mid';
