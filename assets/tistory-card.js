@@ -39,7 +39,11 @@
     + '#cpbw .cp-fb-item{padding:10px;gap:10px}'
     + '#cpbw .cp-fb-thumb{width:54px;height:54px}'
     + '#cpbw .cp-fb-txt b{font-size:13px}'
-    + '}';
+    + '}'
+    + '.cpbw-mid{clear:both;margin:26px 0;padding:0;max-width:100%}'
+    + '.cpbw-mid .cpm{margin:22px 0 !important;max-width:420px}'
+    + '@media (max-width:860px){#article-view table{display:block;max-width:100%;overflow-x:auto;'
+    + '-webkit-overflow-scrolling:touch}}';
 
   function addHead(tag, attrs, id) {
     if (document.getElementById(id)) return;
@@ -49,10 +53,106 @@
     document.head.appendChild(el);
   }
 
+  /* ---------- 본문 중간(약 45% 지점) 인라인 카드 1장 ----------
+     글 본문 안에 넣어서, 첫 표 뒤나 두 번째 소제목 앞 같은 자연스러운 자리에 붙입니다.
+     한 글에 한 번만(data-cp-mid-done), 너무 짧은 글에는 넣지 않습니다. */
+  function childList(el) {
+    var kids = [], n;
+    for (n = el.firstElementChild; n; n = n.nextElementSibling) kids.push(n);
+    return kids;
+  }
+
+  function contentRoot(body) {
+    var el = body, guard = 0;
+    while (guard++ < 4) {
+      var kids = childList(el);
+      if (kids.length < 2) break;
+      /* 글 전체가 div 하나로 감싸여 있으면 그 안을 기준으로 봅니다. */
+      var total = 0, maxI = -1, maxH = 0, i, h;
+      for (i = 0; i < kids.length; i++) {
+        h = 0;
+        try { h = kids[i].getBoundingClientRect().height || 0; } catch (e) {}
+        total += h;
+        if (h > maxH) { maxH = h; maxI = i; }
+      }
+      var dominant = total > 0 && maxI >= 0 && maxH / total >= 0.55;
+      if (!dominant) {
+        if (kids.length < 3) {
+          /* 높이를 못 재는 경우(이미지 미로딩 등)는 자식 수가 많은 래퍼로 한 단계 들어갑니다. */
+          var best = -1, bestN = 0;
+          for (i = 0; i < kids.length; i++) {
+            var cn = childList(kids[i]).length;
+            if (!/^(SCRIPT|STYLE|BR|P)$/.test(kids[i].tagName) && cn > bestN) { bestN = cn; best = i; }
+          }
+          if (best < 0 || bestN < 3) break;
+          el = kids[best];
+          continue;
+        }
+        break;
+      }
+      if (childList(kids[maxI]).length < 2) break;
+      el = kids[maxI];
+    }
+    return el;
+  }
+
+  function midAnchor(body) {
+    var root = contentRoot(body);
+    var kids = childList(root), i;
+    if (kids.length < 3) return null;
+    var total = 0, lens = [], sumText = 0;
+    for (i = 0; i < kids.length; i++) {
+      var h = 0;
+      try { h = kids[i].getBoundingClientRect().height || 0; } catch (e) {}
+      if (!h) h = Math.min((kids[i].textContent || '').length, 600) * 0.4;
+      lens[i] = h;
+      total += h;
+      sumText += (kids[i].textContent || '').length;
+    }
+    if (sumText < 600 || total < 120) return null;
+    var target = total * 0.45, run = 0, pos = -1;
+    for (i = 0; i < kids.length; i++) {
+      run += lens[i];
+      if (run >= target) { pos = i; break; }
+    }
+    if (pos < 0) return null;
+    run = 0;
+    for (i = 0; i < kids.length; i++) {
+      var hasTable = kids[i].tagName === 'TABLE' || !!kids[i].querySelector('table');
+      var at = (run + lens[i]) / total;
+      if (hasTable && at >= 0.3 && at <= 0.6) return { root: root, after: kids[i] };
+      run += lens[i];
+    }
+    for (i = pos; i < kids.length; i++) if (/^H[23]$/.test(kids[i].tagName)) return { root: root, before: kids[i] };
+    for (i = pos; i >= 0; i--) if (/^H[23]$/.test(kids[i].tagName)) return { root: root, after: kids[i] };
+    return { root: root, after: kids[pos] };
+  }
+
+  function insertMid() {
+    if (!window.__cpInline) return;
+    var body = document.querySelector('#article-view .tt_article_useless_p_margin') ||
+               document.querySelector('#article-view .contents_style') ||
+               document.querySelector('.tt_article_useless_p_margin');
+    if (!body) return;
+    if (body.getAttribute('data-cp-mid-done')) return;
+    var where = midAnchor(body);
+    if (!where) { body.setAttribute('data-cp-mid-done', '1'); return; }
+    body.setAttribute('data-cp-mid-done', '1');
+    var box = document.createElement('aside');
+    box.className = 'cpbw-mid';
+    if (where.before) where.root.insertBefore(box, where.before);
+    else where.root.insertBefore(box, where.after.nextSibling);
+    window.__cpInline({
+      host: box,
+      seed: location.pathname + '#mid',
+      subid: 'harutistory',
+      tag: 'tistory_mid'
+    });
+  }
+
   function build() {
     if (document.getElementById('cpbw')) return;
     if (!/^\/(?:\d+|manage|entry)/.test(location.pathname) && !document.getElementById('article-view')) return;
-
     addHead('link', { rel: 'stylesheet', href: CARD_CSS }, 'cpCardCss');
     var st = document.createElement('style');
     st.id = 'cpbwLayout';
@@ -105,6 +205,8 @@
     g.onload = drawBanner;
     g.onerror = function () { window.__cpBannerError = 1; };
     document.head.appendChild(g);
+
+    insertMid();
 
     if (!window.__cpCardMount) {
       var e = document.createElement('script');
