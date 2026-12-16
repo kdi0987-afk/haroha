@@ -3,6 +3,7 @@
      <script src="https://harutool.kr/assets/tistory-card.js"></script>
    - 글 본문 아래에 대가성 문구 + 쿠팡 배너(폭에 맞춰 680×140 / 320×100, 없으면 접힘) + 추천 카드
    - 공감·구독(.container_postbtn)과 '다른 글'(.another_category)보다 위에 오도록 flex order 사용
+   - 롤링 상품 목록(2026-12-16 기준 10종, 고단가 4종 포함)은 하루툴 assets/recommend-card.js 하나에 있습니다.
    카드 엔진·스타일은 하루툴 쪽 파일 하나를 씁니다. */
 (function () {
   'use strict';

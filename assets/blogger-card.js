@@ -3,6 +3,8 @@
      <script src="https://harutool.kr/assets/blogger-card.js"></script>
    - 사이드바: 대가성 문구 + 250×250 쿠팡 배너(없으면 접힘) + 추천 카드
    - 개별 글: 본문(.post-body) 끝에 같은 블록을 붙입니다.
+   - 롤링 상품 목록(2026-12-16 기준 10종, 고단가 4종 포함)은 이 파일이 아니라 하루툴의
+     assets/recommend-card.js 하나에 있습니다 — 거기를 고치면 하루툴·블로거·티스토리에 함께 반영됩니다.
    카드 엔진·스타일은 하루툴 쪽 파일 하나를 씁니다(수정하면 세 채널에 함께 반영). */
 (function () {
   'use strict';
