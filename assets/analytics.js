@@ -8,6 +8,27 @@
 
   var MEASUREMENT_ID = 'G-05GE6FMRL2';
 
+  /* ---------- AI·자동 검증(헤드리스) 접속은 GA4에 집계하지 않는다 ----------
+   * navigator.webdriver === true 이거나 UA에 HeadlessChrome 이 있으면
+   * GA4 전송을 끄고(ga-disable-*), 이벤트 함수도 모두 무동작으로 만든다. */
+  function isAutomated() {
+    try {
+      if (navigator.webdriver === true) return true;
+      if (/HeadlessChrome/i.test(navigator.userAgent || '')) return true;
+    } catch (e) {}
+    return false;
+  }
+  if (isAutomated()) {
+    try { window['ga-disable-' + MEASUREMENT_ID] = true; } catch (e) {}
+    window.HT = {
+      id: MEASUREMENT_ID,
+      event: function () {},
+      toolCalc: function () {},
+      tool: function () { return null; }
+    };
+    return;
+  }
+
   /* ---------- 참여 시간(engagement_time_msec) 누적 ---------- */
   var activeMs = 0;
   var lastAt = Date.now();
