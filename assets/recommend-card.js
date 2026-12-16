@@ -1,7 +1,9 @@
 /* 쿠팡 추천 카드 — 상시 노출 + 상품 롤링 (하루툴·구글 블로거·티스토리 공통 엔진)
    - 애드블록이 없으면 위쪽 쿠팡 배너와 함께, 있으면 배너 자리를 접고 카드만 보여 줍니다.
-   - 상품 6종을 2개(모바일 1개)씩 5초마다 넘깁니다. 점·이전/다음 버튼으로 직접 넘길 수 있습니다.
-   - 공정위 대가성 문구는 카드 위(페이지 마크업)에 항상 남아 있습니다. */
+   - 상품 10종을 2개(모바일 1개)씩 5초마다 넘깁니다. 점·이전/다음 버튼으로 직접 넘길 수 있습니다.
+   - 공정위 대가성 문구는 카드 위(페이지 마크업)에 항상 남아 있습니다.
+   - 2026-12-16 고단가 4종(한일 온풍기·에어메이드 가습기·루나랩 모니터암·필립스 면도기) 추가.
+     썸네일은 하루툴이 직접 서빙하는 /naver-paste/img/thumb-*.jpg (192×192)라 외부 CDN에 기대지 않습니다. */
 (function (window, document) {
   'use strict';
 
@@ -53,6 +55,35 @@
       d: '쓴 돈 모아 연말 공제 준비',
       u: 'https://link.coupang.com/a/jrAPYX8ngO',
       ico: 'ledger'
+    },
+    /* --- 고단가 4종 (2026-12-16, 채널 기본값 발급 + 카드에서 ?subid= 로 채널 구분) --- */
+    {
+      t: '한일 PTC 무소음 온풍기',
+      d: '겨울 난방 · 스마트 히터',
+      u: 'https://link.coupang.com/a/jwoJwCbfvE',
+      img: 'https://harutool.kr/naver-paste/img/thumb-heater.jpg',
+      price: '129,000원'
+    },
+    {
+      t: '에어메이드 아쿠아마린 AMH-9002 가습기',
+      d: '9L 복합식 · 열풍 자동 건조',
+      u: 'https://link.coupang.com/a/jwoy2puSlw',
+      img: 'https://harutool.kr/naver-paste/img/thumb-airmade.jpg',
+      price: '149,000원'
+    },
+    {
+      t: '루나랩 스탠다드 싱글 모니터암',
+      d: '클램프·홀 겸용 · 9.5kg',
+      u: 'https://link.coupang.com/a/jwoFWUzB80',
+      img: 'https://harutool.kr/naver-paste/img/thumb-lunalab.jpg',
+      price: '55,750원'
+    },
+    {
+      t: '필립스 SkinIQ 5000 전기면도기',
+      d: 'S5880/33 · 선물용으로도',
+      u: 'https://link.coupang.com/a/jwoHGq8I2e',
+      img: 'https://harutool.kr/naver-paste/img/thumb-philips.jpg',
+      price: '114,820원'
     }
   ];
 
@@ -361,8 +392,8 @@
   function hashIdx(seed) {
     var h = 0, s = String(seed || '');
     for (var i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) % 100000;
-    /* 하단 롤링 카드의 첫 장(0·1번)과 겹치지 않게 2~5번에서 고릅니다. */
-    return 2 + (h % 4);
+    /* 하단 롤링 카드의 첫 장(0·1번)과 겹치지 않게 2번부터 끝까지에서 고릅니다. */
+    return 2 + (h % Math.max(1, PRODUCTS.length - 2));
   }
 
   function withSubid(url, subid) {
