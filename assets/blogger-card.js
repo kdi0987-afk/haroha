@@ -139,33 +139,21 @@
   /* 본문이 div 하나로 감싸인 스킨도 있어서, 자식이 2개 이하면 그 안으로 한 단계 들어갑니다. */
   function contentRoot(body) {
     var el = body, guard = 0;
-    while (guard++ < 4) {
+    while (guard++ < 6) {
       var kids = childList(el);
-      if (kids.length < 2) break;
-      /* 글 전체가 div 하나로 감싸여 있으면 그 안을 기준으로 봅니다. */
-      var total = 0, maxI = -1, maxH = 0, i, h;
+      if (!kids.length) break;
+      var total = 0, maxI = 0, maxH = -1, i, h;
       for (i = 0; i < kids.length; i++) {
         h = 0;
         try { h = kids[i].getBoundingClientRect().height || 0; } catch (e) {}
+        if (!h) h = Math.min((kids[i].textContent || '').length, 800) * 0.4;
         total += h;
         if (h > maxH) { maxH = h; maxI = i; }
       }
-      var dominant = total > 0 && maxI >= 0 && maxH / total >= 0.55;
-      if (!dominant) {
-        if (kids.length < 3) {
-          /* 높이를 못 재는 경우(이미지 미로딩 등)는 자식 수가 많은 래퍼로 한 단계 들어갑니다. */
-          var best = -1, bestN = 0;
-          for (i = 0; i < kids.length; i++) {
-            var cn = childList(kids[i]).length;
-            if (!/^(SCRIPT|STYLE|BR|P)$/.test(kids[i].tagName) && cn > bestN) { bestN = cn; best = i; }
-          }
-          if (best < 0 || bestN < 3) break;
-          el = kids[best];
-          continue;
-        }
-        break;
-      }
-      if (childList(kids[maxI]).length < 2) break;
+      /* 글 전체가 감싸개 div 하나에 들어 있으면 그 안을 기준으로 봅니다.
+         (자식이 1~2개뿐이거나, 한 덩어리가 60% 이상을 차지할 때) */
+      if (childList(kids[maxI]).length < 1) break;
+      if (kids.length >= 3 && (total <= 0 || maxH / total < 0.6)) break;
       el = kids[maxI];
     }
     return el;
