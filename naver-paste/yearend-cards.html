@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>연말정산 1·2편 카드 — 네이버 붙여넣기용</title>
+<title>연말정산 1·2편 쿠팡 카드 — 네이버 붙여넣기용</title>
 <style>
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -14,20 +14,23 @@ body{margin:0;background:#eef2f0;color:#22302c;font-family:'Malgun Gothic','맑�
 .topbar b{color:#8fe0c3}
 .btn{border:0;border-radius:999px;padding:7px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;background:#2f9e80;color:#fff;white-space:nowrap}
 .btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:#cfe6dd;box-shadow:inset 0 0 0 1px #3d5750}
 .shell{max-width:760px;margin:0 auto;padding:16px 14px 90px}
-.meta{display:grid;gap:10px;margin:0 auto 14px;max-width:720px;user-select:none;-webkit-user-select:none}
+.meta{display:grid;gap:10px;margin:0 auto 18px;max-width:720px;user-select:none;-webkit-user-select:none}
 .card{background:#fff;border:1px solid #dfe8e4;border-radius:14px;padding:13px 15px}
 .card .lab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 10px;font-size:11.5px;font-weight:800;color:#2f9e80;letter-spacing:.07em;margin:0 0 8px}
 .card ol{margin:0;padding-left:20px;font-size:14.5px;color:#3c4c46;line-height:1.75}
 .card ol li{margin:3px 0}
 .card .tip{margin:9px 0 0;font-size:13px;color:#7a8b84;line-height:1.6}
-.block{max-width:720px;margin:0 auto 26px}
+.block{max-width:720px;margin:0 auto 28px}
 .bhead{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0 0 10px;padding:0 2px}
 .bhead .no{display:inline-block;background:#2f9e80;color:#fff;font-size:12px;font-weight:800;letter-spacing:.04em;border-radius:999px;padding:3px 11px}
 .bhead .nm{font-size:16px;font-weight:800;color:#16241f;line-height:1.4}
 .bhead .pid{font-size:12px;color:#8a968f;letter-spacing:0}
 .bhead .btn{margin-left:auto}
+.fit{margin:-4px 2px 8px;font-size:12.5px;color:#7d8a84}
 .article{background:#fff;border:1px solid #dfe8e4;border-radius:18px;padding:20px 22px 22px;max-width:470px;margin:0 auto}
+.article.wide{max-width:720px}
 @media (max-width:520px){
   .article{padding:16px 12px 16px;border-radius:14px}
   .topbar{font-size:12.5px;padding:9px 12px}
@@ -42,7 +45,8 @@ body{margin:0;background:#eef2f0;color:#22302c;font-family:'Malgun Gothic','맑�
 <body>
 
 <div class="topbar">
-  <p class="howto">각 카드의 <b>본문 복사</b> 버튼을 누르고 네이버 스마트에디터에 붙여넣으세요. (마우스로 긁어 <b>Ctrl+C → Ctrl+V</b> 도 됩니다)</p>
+  <p class="howto">각 카드의 <b>이 카드만 복사</b>를 누르고 네이버 에디터에 <b>Ctrl+V</b> 하세요. (마우스로 긁어 <b>Ctrl+C → Ctrl+V</b> 도 됩니다)</p>
+  <a class="btn ghost" href="index.html" style="text-decoration:none">목록</a>
 </div>
 
 <div class="shell">
@@ -51,68 +55,72 @@ body{margin:0;background:#eef2f0;color:#22302c;font-family:'Malgun Gothic','맑�
     <div class="card">
       <p class="lab"><span>붙여넣는 순서</span></p>
       <ol>
-        <li><b>본문 복사</b> → 네이버 글쓰기 본문에 붙여넣기 (해당 카드 1장이 들어갑니다)</li>
+        <li><b>이 카드만 복사</b> → 네이버 글쓰기 본문에 <b>Ctrl+V</b> (해당 카드 1장 + 노란 대가성 문구)</li>
         <li>붙여넣은 뒤 <b>카드 사진</b>과 <b>쿠팡에서 보기 →</b>를 눌러 쿠팡 상품 페이지로 넘어가는지 한 번 확인</li>
-        <li>대표 이미지는 이 카드가 아니라 <b>글 위쪽 본문 사진</b>으로 지정 (카드 썸네일은 96px이라 대표로 쓰면 흐려집니다)</li>
+        <li>대표 이미지는 이 카드가 아니라 <b>글 맨 위 대표이미지</b>로 지정 (카드 썸네일은 96px → <a href="blocks.html">대표이미지 복사</a>)</li>
       </ol>
-      <p class="tip">구글 블로그(lifehoney1974.blogspot.com)에 들어간 카드와 같은 모양입니다 — 폭 420px, 왼쪽 96px 정사각 썸네일, 오른쪽 상품명·한 줄 설명·가격·쿠팡 링크. 주소는 글자로 나오지 않고 <b>사진</b>과 <b>쿠팡에서 보기 →</b>에만 걸려 있어서 네이버 가격비교 카드가 자동으로 붙지 않습니다. 가격·구성은 발행 직전에 링크를 열어 그대로인지 확인해 주세요.</p>
+      <p class="tip">카드 1장 = 420px 가로형, 왼쪽 96px 썸네일, 오른쪽 상품명·설명·가격·쿠팡 링크. 주소는 <b>사진</b>과 <b>쿠팡에서 보기 →</b>에만 걸려 있어 본문에 URL이 찍히지 않습니다. 가격·구성은 발행 직전에 링크를 열어 그대로인지 확인해 주세요.</p>
     </div>
   </div>
 
   <section class="block">
     <div class="bhead">
       <span class="no">카드 1</span>
-      <span class="nm">1편 · 연말정산 절세 가이드북</span>
+      <span class="nm">연말정산 절세 가이드북</span>
       <span class="pid">224513346739</span>
-      <button class="btn" type="button" id="copy1">본문 복사</button>
+      <button class="btn" type="button" id="copy1">이 카드만 복사</button>
     </div>
-    <article class="article" id="post1">
-      <p style="margin:0 0 10px;padding:8px 10px;background:#fff7e8;border:1px solid #f0d6a4;border-radius:8px;font-size:14px;line-height:1.5;font-weight:600;color:#1f2a2a;text-align:left;word-break:keep-all;letter-spacing:-.2px">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-      <p style="margin:0 0 10px;font-size:12.5px;line-height:1.5;color:#7B8583;letter-spacing:-.2px;text-align:left"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:#3AA88A;margin:0 7px 2px 0;vertical-align:middle"></span>이 글과 함께 보면 좋은 것들을 골라봤어요.</p>
-      <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:420px;max-width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;background:#ffffff;border:1px solid #E6EDEA;border-radius:14px;font-family:'Malgun Gothic','맑은 고딕','Apple SD Gothic Neo',sans-serif">
-        <tbody>
-          <tr>
-            <td width="107" style="width:107px;padding:11px 0 11px 11px;vertical-align:top">
-              <a href="https://link.coupang.com/a/jrAJiYF9m9" target="_blank" rel="sponsored nofollow noopener" style="display:block;text-decoration:none;border:0"><img src="https://harutool.kr/naver-paste/img/thumb-yearend-1.jpg" width="96" height="96" alt="연말정산 절세 가이드북" style="display:block;width:96px;height:96px;border:0;border-radius:12px;background:#EAF7F2"></a>
-            </td>
-            <td style="padding:11px 12px 11px 8px;vertical-align:top;text-align:left">
-              <p style="margin:0;font-size:14px;line-height:1.38;font-weight:700;color:#1F2A2A;letter-spacing:-.3px"><a href="https://link.coupang.com/a/jrAJiYF9m9" target="_blank" rel="sponsored nofollow noopener" style="color:#1F2A2A;text-decoration:none;font-weight:700">연말정산 절세 가이드북</a></p>
-              <p style="margin:3px 0 0;font-size:11.5px;line-height:1.45;color:#7B8583;letter-spacing:-.2px">바뀌는 공제 항목, 한 권으로 미리 정리</p>
-              <p style="margin:8px 0 0;font-size:11.5px;line-height:1.4;font-weight:700;letter-spacing:-.2px"><a href="https://link.coupang.com/a/jrAJiYF9m9" target="_blank" rel="sponsored nofollow noopener" style="color:#2E8F76;text-decoration:none;font-weight:700">쿠팡에서 보기 →</a></p>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </article>
+    <p class="fit">1편 · 연말정산 절세</p>
+    <div class="article">
+      <div id="u1">
+<p style="margin:0 0 10px;padding:8px 10px;background:#fff7e8;border:1px solid #f0d6a4;border-radius:8px;font-size:14px;line-height:1.5;font-weight:600;color:#1f2a2a;text-align:left;word-break:keep-all;letter-spacing:-.2px">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:420px;max-width:100%;margin:0;border-collapse:separate;border-spacing:0;table-layout:fixed;background:#ffffff;border:1px solid #E6EDEA;border-radius:14px;font-family:'Malgun Gothic','맑은 고딕','Apple SD Gothic Neo',sans-serif">
+  <tbody>
+    <tr>
+      <td width="107" style="width:107px;padding:11px 0 11px 11px;vertical-align:top">
+        <a href="https://link.coupang.com/a/jrAJiYF9m9" target="_blank" rel="sponsored nofollow noopener" style="display:block;text-decoration:none;border:0"><img src="https://harutool.kr/naver-paste/img/thumb-yearend-1.jpg" width="96" height="96" alt="연말정산 절세 가이드북" style="display:block;width:96px;height:96px;border:0;border-radius:12px;background:#EAF7F2"></a>
+      </td>
+      <td style="padding:11px 12px 11px 8px;vertical-align:top;text-align:left">
+        <p style="margin:0;font-size:14px;line-height:1.38;font-weight:700;color:#1F2A2A;letter-spacing:-.3px"><a href="https://link.coupang.com/a/jrAJiYF9m9" target="_blank" rel="sponsored nofollow noopener" style="color:#1F2A2A;text-decoration:none;font-weight:700">연말정산 절세 가이드북</a></p>
+        <p style="margin:3px 0 0;font-size:11.5px;line-height:1.45;color:#7B8583;letter-spacing:-.2px">바뀌는 공제 항목, 한 권으로 미리 정리</p>
+        <p style="margin:8px 0 0;font-size:11.5px;line-height:1.4;font-weight:700;letter-spacing:-.2px"><a href="https://link.coupang.com/a/jrAJiYF9m9" target="_blank" rel="sponsored nofollow noopener" style="color:#2E8F76;text-decoration:none;font-weight:700">쿠팡에서 보기 →</a></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+      </div>
+    </div>
   </section>
-
   <section class="block">
     <div class="bhead">
       <span class="no">카드 2</span>
-      <span class="nm">2편 · 2027년 가계부</span>
+      <span class="nm">2027년 가계부 부자되기 프로젝트</span>
       <span class="pid">224513349002</span>
-      <button class="btn" type="button" id="copy2">본문 복사</button>
+      <button class="btn" type="button" id="copy2">이 카드만 복사</button>
     </div>
-    <article class="article" id="post2">
-      <p style="margin:0 0 10px;padding:8px 10px;background:#fff7e8;border:1px solid #f0d6a4;border-radius:8px;font-size:14px;line-height:1.5;font-weight:600;color:#1f2a2a;text-align:left;word-break:keep-all;letter-spacing:-.2px">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-      <p style="margin:0 0 10px;font-size:12.5px;line-height:1.5;color:#7B8583;letter-spacing:-.2px;text-align:left"><span style="display:inline-block;width:6px;height:6px;border-radius:50%;background:#3AA88A;margin:0 7px 2px 0;vertical-align:middle"></span>이 글과 함께 보면 좋은 것들을 골라봤어요.</p>
-      <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:420px;max-width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;background:#ffffff;border:1px solid #E6EDEA;border-radius:14px;font-family:'Malgun Gothic','맑은 고딕','Apple SD Gothic Neo',sans-serif">
-        <tbody>
-          <tr>
-            <td width="107" style="width:107px;padding:11px 0 11px 11px;vertical-align:top">
-              <a href="https://link.coupang.com/a/jrAPYX8ngO" target="_blank" rel="sponsored nofollow noopener" style="display:block;text-decoration:none;border:0"><img src="https://harutool.kr/naver-paste/img/thumb-yearend-2.jpg" width="96" height="96" alt="2027년 가계부 부자되기 프로젝트" style="display:block;width:96px;height:96px;border:0;border-radius:12px;background:#EAF7F2"></a>
-            </td>
-            <td style="padding:11px 12px 11px 8px;vertical-align:top;text-align:left">
-              <p style="margin:0;font-size:14px;line-height:1.38;font-weight:700;color:#1F2A2A;letter-spacing:-.3px"><a href="https://link.coupang.com/a/jrAPYX8ngO" target="_blank" rel="sponsored nofollow noopener" style="color:#1F2A2A;text-decoration:none;font-weight:700">2027년 가계부 부자되기 프로젝트</a></p>
-              <p style="margin:3px 0 0;font-size:11.5px;line-height:1.45;color:#7B8583;letter-spacing:-.2px">핑크 · 1개</p>
-              <p style="margin:4px 0 0;font-size:12px;line-height:1.4;letter-spacing:-.3px"><em style="font-style:normal;font-size:12.5px;font-weight:800;color:#DD4B39;letter-spacing:-.3px">12%</em> <strong style="font-size:13.5px;font-weight:800;color:#1F2A2A;letter-spacing:-.3px">9,440원</strong> <s style="font-size:11px;font-weight:600;color:#96A09E">10,800원</s></p>
-              <p style="margin:6px 0 0;font-size:11.5px;line-height:1.4;font-weight:700;letter-spacing:-.2px"><a href="https://link.coupang.com/a/jrAPYX8ngO" target="_blank" rel="sponsored nofollow noopener" style="color:#2E8F76;text-decoration:none;font-weight:700">쿠팡에서 보기 →</a></p>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </article>
+    <p class="fit">2편 · 카드 소득공제·청약</p>
+    <div class="article">
+      <div id="u2">
+<p style="margin:0 0 10px;padding:8px 10px;background:#fff7e8;border:1px solid #f0d6a4;border-radius:8px;font-size:14px;line-height:1.5;font-weight:600;color:#1f2a2a;text-align:left;word-break:keep-all;letter-spacing:-.2px">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<table border="0" cellpadding="0" cellspacing="0" role="presentation" style="width:420px;max-width:100%;margin:0;border-collapse:separate;border-spacing:0;table-layout:fixed;background:#ffffff;border:1px solid #E6EDEA;border-radius:14px;font-family:'Malgun Gothic','맑은 고딕','Apple SD Gothic Neo',sans-serif">
+  <tbody>
+    <tr>
+      <td width="107" style="width:107px;padding:11px 0 11px 11px;vertical-align:top">
+        <a href="https://link.coupang.com/a/jrAPYX8ngO" target="_blank" rel="sponsored nofollow noopener" style="display:block;text-decoration:none;border:0"><img src="https://harutool.kr/naver-paste/img/thumb-yearend-2.jpg" width="96" height="96" alt="2027년 가계부 부자되기 프로젝트" style="display:block;width:96px;height:96px;border:0;border-radius:12px;background:#EAF7F2"></a>
+      </td>
+      <td style="padding:11px 12px 11px 8px;vertical-align:top;text-align:left">
+        <p style="margin:0;font-size:14px;line-height:1.38;font-weight:700;color:#1F2A2A;letter-spacing:-.3px"><a href="https://link.coupang.com/a/jrAPYX8ngO" target="_blank" rel="sponsored nofollow noopener" style="color:#1F2A2A;text-decoration:none;font-weight:700">2027년 가계부 부자되기 프로젝트</a></p>
+        <p style="margin:3px 0 0;font-size:11.5px;line-height:1.45;color:#7B8583;letter-spacing:-.2px">핑크 · 1개</p>
+        <p style="margin:4px 0 0;font-size:12px;line-height:1.4;letter-spacing:-.3px"><em style="font-style:normal;font-size:12.5px;font-weight:800;color:#DD4B39;letter-spacing:-.3px">12%</em> <strong style="font-size:13.5px;font-weight:800;color:#1F2A2A;letter-spacing:-.3px">9,440원</strong> <s style="font-size:11px;font-weight:600;color:#96A09E">10,800원</s></p>
+        <p style="margin:6px 0 0;font-size:11.5px;line-height:1.4;font-weight:700;letter-spacing:-.2px"><a href="https://link.coupang.com/a/jrAPYX8ngO" target="_blank" rel="sponsored nofollow noopener" style="color:#2E8F76;text-decoration:none;font-weight:700">쿠팡에서 보기 →</a></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+      </div>
+    </div>
   </section>
+
 
 </div>
 
@@ -124,7 +132,6 @@ body{margin:0;background:#eef2f0;color:#22302c;font-family:'Malgun Gothic','맑�
     btn.textContent = msg;
     setTimeout(function(){ btn.textContent = t; }, 1500);
   }
-  /* 예전 방식: 선택 영역 → execCommand('copy'). 인라인 스타일 그대로 HTML이 복사됩니다. */
   function selectCopy(el){
     var sel = window.getSelection();
     var range = document.createRange();
@@ -135,35 +142,66 @@ body{margin:0;background:#eef2f0;color:#22302c;font-family:'Malgun Gothic','맑�
     sel.removeAllRanges();
     return ok;
   }
-  /* 우선 방식: text/html + text/plain 을 한 번에 클립보드에 씁니다. */
-  function richCopy(el){
+  function writeRich(html, text){
     if (!navigator.clipboard || !window.ClipboardItem || !navigator.clipboard.write) return null;
     try {
-      var item = new ClipboardItem({
-        'text/html': new Blob([el.innerHTML], {type:'text/html'}),
-        'text/plain': new Blob([el.innerText], {type:'text/plain'})
-      });
-      return navigator.clipboard.write([item]);
+      return navigator.clipboard.write([new ClipboardItem({
+        'text/html': new Blob([html], {type:'text/html'}),
+        'text/plain': new Blob([text], {type:'text/plain'})
+      })]);
     } catch(e){ return null; }
   }
-  function bind(btnId, postId){
+  function copyNode(el){
+    var p = writeRich(el.innerHTML, el.innerText);
+    if (p && p.then) {
+      return p.then(function(){ return true; }, function(){ return selectCopy(el); });
+    }
+    return Promise.resolve(selectCopy(el));
+  }
+  function copyHTML(html, text){
+    var p = writeRich(html, text);
+    return p ? p.then(function(){ return true; }, function(){ return false; })
+             : Promise.resolve(false);
+  }
+  function bindRich(btnId, targetId){
+    var btn = document.getElementById(btnId);
+    var el = document.getElementById(targetId);
+    if (!btn || !el) return;
+    btn.setAttribute('data-label', btn.textContent);
+    btn.addEventListener('click', function(){
+      copyNode(el).then(function(ok){ flash(btn, ok ? '복사됨 ✓' : 'Ctrl+A → Ctrl+C'); });
+    });
+  }
+  function bindSet(btnId, ids){
     var btn = document.getElementById(btnId);
     if (!btn) return;
     btn.setAttribute('data-label', btn.textContent);
     btn.addEventListener('click', function(){
-      var el = document.getElementById(postId);
-      var p = richCopy(el);
-      if (p && p.then){
-        p.then(function(){ flash(btn, '복사됨 ✓'); },
-          function(){ flash(btn, selectCopy(el) ? '복사됨 ✓' : 'Ctrl+A → Ctrl+C'); });
-      } else {
-        flash(btn, selectCopy(el) ? '복사됨 ✓' : 'Ctrl+A → Ctrl+C');
+      var html = '', text = '';
+      ids.forEach(function(id){
+        var el = document.getElementById(id);
+        if (el) { html += el.innerHTML + '\n'; text += el.innerText + '\n'; }
+      });
+      copyHTML(html, text).then(function(ok){ flash(btn, ok ? '복사됨 ✓' : '복사 실패 — Ctrl+A → Ctrl+C'); });
+    });
+  }
+  function bindText(btnId, text){
+    var btn = document.getElementById(btnId);
+    if (!btn) return;
+    btn.setAttribute('data-label', btn.textContent);
+    btn.addEventListener('click', function(){
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function(){ flash(btn, '주소 복사됨 ✓'); },
+          function(){ flash(btn, '복사 실패'); });
       }
     });
   }
-  bind('copy1','post1');
-  bind('copy2','post2');
+  window.PASTE = {bindRich: bindRich, bindSet: bindSet, bindText: bindText, copyNode: copyNode};
 })();
+</script>
+<script>
+  PASTE.bindRich('copy1', 'u1');
+  PASTE.bindRich('copy2', 'u2');
 </script>
 </body>
 </html>
