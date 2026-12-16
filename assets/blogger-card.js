@@ -229,6 +229,26 @@
       subid: 'harugbl12',
       tag: 'blogger_mid'
     });
+    settleMid(body, box);
+  }
+
+  /* 이미지가 늦게 로딩되면 본문 높이가 바뀌어 카드가 끝으로 밀릴 수 있어서,
+     load 뒤 한 번만 자리를 다시 잡습니다(이미 30~65% 안이면 그대로). */
+  function settleMid(body, box) {
+    function fix() {
+      if (!document.body.contains(box)) return;
+      var h = body.offsetHeight;
+      if (!h) return;
+      var at = (box.getBoundingClientRect().top + window.scrollY - (body.getBoundingClientRect().top + window.scrollY)) / h;
+      if (at >= 0.28 && at <= 0.68) return;
+      var where = midAnchor(body);
+      if (!where) return;
+      if (where.before) where.root.insertBefore(box, where.before);
+      else where.root.insertBefore(box, where.after.nextSibling);
+    }
+    if (document.readyState === 'complete') setTimeout(fix, 500);
+    else window.addEventListener('load', function () { setTimeout(fix, 500); });
+    setTimeout(fix, 4000);
   }
 
   var waiters = [];

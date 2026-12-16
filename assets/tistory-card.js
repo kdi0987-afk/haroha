@@ -148,6 +148,24 @@
       subid: 'harutistory',
       tag: 'tistory_mid'
     });
+    settleMid(body, box);
+  }
+
+  function settleMid(body, box) {
+    function fix() {
+      if (!document.body.contains(box)) return;
+      var h = body.offsetHeight;
+      if (!h) return;
+      var at = (box.getBoundingClientRect().top + window.scrollY - (body.getBoundingClientRect().top + window.scrollY)) / h;
+      if (at >= 0.28 && at <= 0.68) return;
+      var where = midAnchor(body);
+      if (!where) return;
+      if (where.before) where.root.insertBefore(box, where.before);
+      else where.root.insertBefore(box, where.after.nextSibling);
+    }
+    if (document.readyState === 'complete') setTimeout(fix, 500);
+    else window.addEventListener('load', function () { setTimeout(fix, 500); });
+    setTimeout(fix, 4000);
   }
 
   function build() {
