@@ -1,7 +1,7 @@
 /* 하루툴 Service Worker — 오프라인에서도 계산기가 열리도록 핵심 파일을 캐시합니다. */
 'use strict';
 
-var VERSION = 'harutool-v4.9.0';
+var VERSION = 'harutool-v4.10.0';
 var CACHE = VERSION;
 
 /* 설치 시 미리 받아 둘 핵심 파일 (사이트 루트 https://harutool.kr/ 기준 절대 경로) */
@@ -46,7 +46,9 @@ var CORE = [
   '/naver-paste/img/thumb-heater.jpg',
   '/naver-paste/img/thumb-airmade.jpg',
   '/naver-paste/img/thumb-lunalab.jpg',
-  '/naver-paste/img/thumb-philips.jpg'
+  '/naver-paste/img/thumb-philips.jpg',
+  '/links/index.html',
+  '/naver-paste/img/thumb-yearend-2.jpg'
 ];
 
 self.addEventListener('install', function (event) {
