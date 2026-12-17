@@ -1,8 +1,9 @@
 /* 쿠팡 추천 카드 — 상시 노출 + 상품 롤링 (하루툴·구글 블로거·티스토리 공통 엔진)
    - 애드블록이 없으면 위쪽 쿠팡 배너와 함께, 있으면 배너 자리를 접고 카드만 보여 줍니다.
-   - 상품 10종을 2개(모바일 1개)씩 5초마다 넘깁니다. 점·이전/다음 버튼으로 직접 넘길 수 있습니다.
+   - 상품 15종을 2개(모바일 1개)씩 5초마다 넘깁니다. 점·이전/다음 버튼으로 직접 넘길 수 있습니다.
    - 공정위 대가성 문구는 카드 위(페이지 마크업)에 항상 남아 있습니다.
    - 2026-12-16 고단가 4종(한일 온풍기·에어메이드 가습기·루나랩 모니터암·필립스 면도기) 추가.
+   - 2026-12-17 고단가 5종(위닉스 가습기·위닉스 멀티온풍기·파세코 욕실히터·보이러 전기요·샤오미 공기청정기) 추가.
      썸네일은 하루툴이 직접 서빙하는 /naver-paste/img/thumb-*.jpg (192×192)라 외부 CDN에 기대지 않습니다. */
 (function (window, document) {
   'use strict';
@@ -84,6 +85,45 @@
       u: 'https://link.coupang.com/a/jwoHGq8I2e',
       img: 'https://harutool.kr/naver-paste/img/thumb-philips.jpg',
       price: '114,820원'
+    },
+    /* --- 고단가 5종 (2026-12-17, 채널 기본값 발급 + 카드에서 ?subid= 로 채널 구분 / 가격은 2026-12-17 가격추적 실측) --- */
+    {
+      t: '위닉스 올바른 스테인리스 가습기 4L',
+      d: 'WL4E400-NEK · 4,490원 할인',
+      u: 'https://link.coupang.com/a/jxKE4IoHfw',
+      img: 'https://harutool.kr/naver-paste/img/thumb-winixhumi.jpg',
+      price: '117,200원',
+      was: '121,690원',
+      off: '4%'
+    },
+    {
+      t: '위닉스 멀티 온풍기 FBHE150-PWK',
+      d: 'PTC 1,500W · 리모컨 · 6~10평',
+      u: 'https://link.coupang.com/a/jxKGObyCzY',
+      img: 'https://harutool.kr/naver-paste/img/thumb-winixheater.jpg',
+      price: '109,000원'
+    },
+    {
+      t: '파세코 포시즌 욕실히터·바닥건조',
+      d: 'PHH-KF15W · IPX4 · 1,750W',
+      u: 'https://link.coupang.com/a/jxKIFwKdmS',
+      img: 'https://harutool.kr/naver-paste/img/thumb-paseco.jpg',
+      price: '129,000원'
+    },
+    {
+      t: '보이러 1인용 전기요',
+      d: '80×150cm · 6단 온도조절 · 60W',
+      u: 'https://link.coupang.com/a/jxKKc9FKGy',
+      img: 'https://harutool.kr/naver-paste/img/thumb-beurer.jpg',
+      price: '99,990원'
+    },
+    {
+      t: 'Xiaomi 스마트 공기청정기 4 컴팩트',
+      d: 'AC-M18-SC · 48㎡ · PM2.5 센서',
+      u: 'https://link.coupang.com/a/jxKLPA3Lsi',
+      img: 'https://harutool.kr/naver-paste/img/thumb-xiaomi.jpg',
+      price: '114,460원',
+      off: '1%'
     }
   ];
 
