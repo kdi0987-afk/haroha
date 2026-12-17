@@ -1,7 +1,7 @@
 /* 하루툴 Service Worker — 오프라인에서도 계산기가 열리도록 핵심 파일을 캐시합니다. */
 'use strict';
 
-var VERSION = 'harutool-v4.13.0';
+var VERSION = 'harutool-v4.14.0';
 var CACHE = VERSION;
 
 /* 설치 시 미리 받아 둘 핵심 파일 (사이트 루트 https://harutool.kr/ 기준 절대 경로) */
@@ -42,11 +42,16 @@ var CORE = [
   '/assets/coupang.js',
   '/assets/recommend-card.js',
   '/assets/og-harutool.png',
-  /* 추천 카드 고단가 4종 썸네일(192×192, 하루툴이 직접 서빙) */
+  /* 추천 카드 고단가 9종 썸네일(192×192, 하루툴이 직접 서빙) */
   '/naver-paste/img/thumb-heater.jpg',
   '/naver-paste/img/thumb-airmade.jpg',
   '/naver-paste/img/thumb-lunalab.jpg',
   '/naver-paste/img/thumb-philips.jpg',
+  '/naver-paste/img/thumb-winixhumi.jpg',
+  '/naver-paste/img/thumb-winixheater.jpg',
+  '/naver-paste/img/thumb-paseco.jpg',
+  '/naver-paste/img/thumb-beurer.jpg',
+  '/naver-paste/img/thumb-xiaomi.jpg',
   '/links/',
   '/links/index.html',
   '/naver-paste/img/thumb-yearend-2.jpg'
