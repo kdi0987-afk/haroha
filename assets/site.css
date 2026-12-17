@@ -111,6 +111,8 @@ button{font:inherit;color:inherit}
   letter-spacing:-0.02em;transition:background .16s ease,color .16s ease;
 }
 .hdr-nav a:hover{background:var(--mint-soft);color:var(--mint-d)}
+.hdr-nav a.hdr-pick{background:var(--peach-soft);color:#A24E22;font-weight:700}
+.hdr-nav a.hdr-pick:hover{background:#FBE2D2;color:#8A3F18}
 .hdr-nav a.hdr-cta{
   background:var(--brand);color:#fff;padding:11px 20px;margin-left:8px;font-weight:700;
   border-radius:999px;box-shadow:0 3px 0 var(--mint-d);transition:transform .12s ease,box-shadow .12s ease;
@@ -804,7 +806,8 @@ html.pwa-lock{overflow:hidden}
   .brand-mark svg{width:36px;height:36px}
   .brand-name{font-size:19px}
   .brand-sub{display:none}
-  .hdr-nav a:not(.hdr-cta){display:none}
+  .hdr-nav a:not(.hdr-cta):not(.hdr-pick){display:none}
+  .hdr-nav a.hdr-pick{display:inline-flex;align-items:center;padding:8px 11px;font-size:13.5px}
   .hdr-nav .hdr-inst{padding:9px 13px;font-size:13.5px;margin-left:0}
   .hdr-nav a.hdr-cta{padding:10px 16px;font-size:14px;margin-left:6px}
   .hero-in{padding:26px 16px 30px}
@@ -855,7 +858,7 @@ html.pwa-lock{overflow:hidden}
 @media (max-width:360px){
   .grid{grid-template-columns:1fr}
   .tool-link{min-height:150px}
-  .hdr-nav .hdr-inst .hdr-inst-tx{display:none}
+  .hdr-nav .hdr-inst{display:none}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
