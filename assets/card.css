@@ -1,0 +1,43 @@
+/* 하루툴·구글 블로거·티스토리 공용 — 쿠팡 추천 카드(상시 노출·롤링) 스타일
+   .cpbw 안에서만 적용됩니다. 값은 site.css의 색 토큰과 같은 색을 그대로 적었습니다. */
+.cpbw .cp-fb-lead{position:relative;margin:0 0 10px;padding-left:13px;font-size:12.5px;line-height:1.5;color:#7B8583;letter-spacing:-.2px;text-align:left}
+.cpbw .cp-fb-lead i{position:absolute;left:0;top:6px;width:6px;height:6px;border-radius:50%;background:#3AA88A}
+.cpbw .cp-fb-stage{overflow:hidden;margin:0 -5px;padding:2px 0}
+.cpbw .cp-fb-track{display:flex;align-items:stretch;transition:transform .5s cubic-bezier(.22,.61,.36,1);will-change:transform}
+.cpbw .cp-fb-cell{flex:0 0 calc(100% / var(--cp-per,2));min-width:0;padding:0 5px;display:flex}
+.cpbw .cp-fb-item{display:flex;align-items:stretch;gap:11px;width:100%;height:100%;padding:11px;background:#fff;border:1px solid #E6EDEA;border-radius:14px;text-decoration:none;box-shadow:0 1px 2px rgba(31,42,42,.04);transition:border-color .15s,box-shadow .15s,transform .15s;box-sizing:border-box}
+.cpbw .cp-fb-item:hover,.cpbw .cp-fb-item:focus-visible{border-color:#3AA88A;box-shadow:0 8px 18px -12px rgba(58,168,138,.9);transform:translateY(-1px);text-decoration:none}
+.cpbw .cp-fb-thumb{flex:0 0 auto;width:58px;height:58px;border-radius:12px;overflow:hidden;background:#EAF7F2;display:flex;align-items:center;justify-content:center}
+.cpbw .cp-fb-thumb img{width:100%;height:100%;object-fit:cover;display:block;border:0}
+.cpbw .cp-fb-ico{display:flex;align-items:center;justify-content:center;width:100%;height:100%;color:#2E8F76}
+.cpbw .cp-fb-ico svg{width:23px;height:23px}
+.cpbw .cp-fb-txt{min-width:0;flex:1 1 auto;display:flex;flex-direction:column;gap:1px;text-align:left}
+.cpbw .cp-fb-txt b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:13.5px;line-height:1.38;font-weight:700;color:#1F2A2A;letter-spacing:-.3px}
+.cpbw .cp-fb-sub{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow:hidden;font-size:11.5px;line-height:1.45;color:#7B8583;letter-spacing:-.2px}
+.cpbw .cp-fb-price{display:flex;align-items:baseline;gap:4px;margin-top:1px}
+.cpbw .cp-fb-price em{font-style:normal;font-size:12.5px;font-weight:800;color:#DD4B39;letter-spacing:-.3px}
+.cpbw .cp-fb-price strong{font-size:13.5px;font-weight:800;color:#1F2A2A;letter-spacing:-.3px}
+.cpbw .cp-fb-price s{font-size:11px;font-weight:600;color:#96A09E}
+.cpbw .cp-fb-cta{margin-top:auto;padding-top:5px;font-size:11.5px;font-weight:700;color:#2E8F76;letter-spacing:-.2px}
+.cpbw .cp-fb-cta i{font-style:normal}
+.cpbw .cp-fb-item:hover .cp-fb-cta,.cpbw .cp-fb-item:focus-visible .cp-fb-cta{text-decoration:underline}
+.cpbw .cp-fb-nav{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:10px}
+.cpbw .cp-fb-arrow{width:26px;height:26px;display:flex;align-items:center;justify-content:center;padding:0;border:1px solid #E3DBC9;border-radius:50%;background:#fff;color:#6E7A78;cursor:pointer;transition:border-color .15s,color .15s,background .15s}
+.cpbw .cp-fb-arrow svg{width:14px;height:14px}
+.cpbw .cp-fb-arrow:hover{border-color:#3AA88A;color:#2E8F76;background:#EFFAF5}
+.cpbw .cp-fb-arrow[disabled]{opacity:.35;cursor:default}
+.cpbw .cp-fb-dots{display:flex;align-items:center;gap:5px}
+.cpbw .cp-fb-dot{width:5px;height:5px;padding:0;border:0;border-radius:50%;background:#D8E1DE;cursor:pointer;transition:width .2s,background .2s}
+.cpbw .cp-fb-dot.is-on{width:15px;border-radius:3px;background:#3AA88A}
+.cpbw .cp-fb-dot:focus-visible{outline:2px solid #3AA88A;outline-offset:3px}
+.cpbw .cp-fb[hidden],.cpbw .cpbw-host[hidden]{display:none}
+.cpbw.cp-nobanner .cpbw-host{display:none}
+@media (prefers-reduced-motion:reduce){.cpbw .cp-fb-track{transition:none}}
+.cpbw-post .cp-fb-lead{font-size:12.5px}
+.cpbw-post .cp-fb-thumb{width:64px;height:64px}
+.cpbw-post .cp-fb-txt b{font-size:14px}
+/* 블로그 스킨이 링크에 밑줄·파란색을 강제하는 경우를 덮어씁니다(티스토리 Odyssey 등). */
+.cpbw a.cp-fb-item,.cpbw a.cp-fb-item:link,.cpbw a.cp-fb-item:visited{text-decoration:none !important;color:#1F2A2A !important}
+.cpbw a.cp-fb-item:hover,.cpbw a.cp-fb-item:focus,.cpbw a.cp-fb-item:active{text-decoration:none !important}
+.cpbw a.cp-fb-item .cp-fb-cta{color:#2E8F76 !important}
+.cpbw a.cp-fb-item:hover .cp-fb-cta,.cpbw a.cp-fb-item:focus-visible .cp-fb-cta{text-decoration:underline !important;text-underline-offset:3px}

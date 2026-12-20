@@ -1,0 +1,106 @@
+{
+  "name": "하루툴 — 무료 생활 계산기·AI 도구",
+  "short_name": "하루툴",
+  "description": "2027 연차 붙여쓰기·황금연휴 찾기, 월세 세액공제, 연금저축·IRP 세액공제, 연말정산 카드 소득공제, 연봉 실수령액, 주휴수당, 겨울 난방비, 회식 N빵, 평수 변환, AI 요금제 비교, AI 프롬프트 컨트롤러, 계약서 독소조항 스캐너까지. 회원가입 없이 바로 쓰는 무료 생활 계산기·AI 도구 15종.",
+  "lang": "ko-KR",
+  "dir": "ltr",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui",
+    "browser"
+  ],
+  "orientation": "any",
+  "background_color": "#FBFAF6",
+  "theme_color": "#FBFAF6",
+  "categories": [
+    "utilities",
+    "finance",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "계약서 독소조항 점검",
+      "short_name": "계약서 점검",
+      "url": "/tools/contract-scanner.html",
+      "icons": [
+        {
+          "src": "assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "2027 월급 변화",
+      "short_name": "2027 월급",
+      "url": "/tools/salary-2027.html",
+      "icons": [
+        {
+          "src": "assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "연봉 실수령액",
+      "short_name": "연봉",
+      "url": "/tools/salary-calc.html",
+      "icons": [
+        {
+          "src": "assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "연말정산 카드 소득공제",
+      "short_name": "연말정산",
+      "url": "/tools/yearend-card.html",
+      "icons": [
+        {
+          "src": "assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "회식 N빵 정산",
+      "short_name": "N빵",
+      "url": "/tools/split-bill.html",
+      "icons": [
+        {
+          "src": "assets/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}
