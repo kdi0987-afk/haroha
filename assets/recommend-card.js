@@ -1,5 +1,6 @@
 /* 쿠팡 추천 카드 — 상시 노출 + 상품 롤링 (하루툴·구글 블로거·티스토리 공통 엔진)
-   - 애드블록이 없으면 위쪽 쿠팡 배너와 함께, 있으면 배너 자리를 접고 카드만 보여 줍니다.
+   - 고객 맞춤형 쿠팡 동적 배너(1066048 / 1066051)가 뜨면 그 배너를 그대로 보여 주고,
+     텍스트 대체 카드는 애드블록으로 배너가 막혔을 때에만 나타납니다.
    - 상품 15종을 2개(모바일 1개)씩 5초마다 넘깁니다. 점·이전/다음 버튼으로 직접 넘길 수 있습니다.
    - 공정위 대가성 문구는 카드 위(페이지 마크업)에 항상 남아 있습니다.
    - 2026-12-16 고단가 4종(한일 온풍기·에어메이드 가습기·루나랩 모니터암·필립스 면도기) 추가.
@@ -338,21 +339,35 @@
 
     var bannerSettled = false;
 
+    /* 고객 맞춤형 동적 배너가 자리에 뜨면 텍스트 대체 카드는 숨기고,
+       배너가 막혔을 때만 카드를 꺼내 보여 줍니다. */
+    function showCard() {
+      card.hidden = false;
+      layout(true);
+    }
+    function hideCard() {
+      card.hidden = true;
+    }
+
     function keepBanner() {
       bannerSettled = true;
       wrap.classList.remove('cp-nobanner');
       if (banner) banner.hidden = false;
+      hideCard();
     }
 
     function hideBanner() {
       if (bannerSettled) return;
       wrap.classList.add('cp-nobanner');
       if (banner) banner.hidden = true;
+      showCard();
     }
 
     if (!banner) {
       wrap.classList.add('cp-nobanner');
+      showCard();
     } else {
+      hideCard();
       var t0 = Date.now();
       function tick() {
         if (bannerSettled) return true;
@@ -377,6 +392,7 @@
 
   /* ============================================================
      인라인(본문 중간·결과 직후) 컴팩트 추천 카드 1장
+     - 글·도구마다 주제에 맞는 상품 딥링크 1개를 지정해 보여 주는 자리입니다.
      - 본문 흐름 안에 들어가므로 롤링 없이 상품 1개만 보여 줍니다.
      - 카드 바로 위에 공정위 대가성 문구를 항상 붙입니다(카드 내부 상단).
      - 상품 링크에는 채널 subid를 붙여 유입 경로를 구분합니다.

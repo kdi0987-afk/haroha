@@ -308,7 +308,11 @@
         </div>
 
         <div class="acts">
-          <button type="button" class="btn full" id="copyBtn">카톡 문구로 복사</button>
+          <button type="button" class="btn full" id="shareBtn">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+            결과 공유하기
+          </button>
+          <button type="button" class="btn ghost" id="copyBtn">카톡 문구로 복사</button>
           <button type="button" class="btn ghost" id="resetBtn">다시 입력</button>
         </div>
       </div>
@@ -496,6 +500,7 @@
 </footer>
 
 <script src="../assets/tools.js"></script>
+<script src="../assets/share.js"></script>
 <script>
 (function () {
   'use strict';
@@ -753,6 +758,26 @@
     var raw = total / people;
     var per = roundMoney(raw, elRound.value);
     MT.copy(copyText(total, people, per, raw, per * people - total, elRound.value));
+  });
+
+  $('shareBtn').addEventListener('click', function () {
+    var total = totalVal();
+    if (!(total > 0)) { MT.toast('금액을 먼저 넣어 주세요.'); elTotal.focus(); return; }
+    var people = peopleVal();
+    if (people < 2) { MT.toast('인원수를 2명 이상으로 넣어 주세요.'); elPeople.focus(); return; }
+    if (!window.HTShare) return;
+    var raw = total / people;
+    var per = roundMoney(raw, elRound.value);
+    /* 공유 문구에는 입금 계좌·하루툴 홍보 줄을 빼고 정산 결과만 담습니다. */
+    var text = copyText(total, people, per, raw, per * people - total, elRound.value).split('\n').filter(function (l) {
+      return l.indexOf('입금 계좌:') !== 0 && l.indexOf('계산: 하루툴') !== 0 && l.trim() !== '';
+    }).join('\n');
+    HTShare.share({
+      tool: 'split-bill',
+      title: '모임·회식 N빵 정산 — 하루툴',
+      text: text,
+      url: 'https://harutool.kr/tools/split-bill.html'
+    });
   });
 
   $('resetBtn').addEventListener('click', function () {

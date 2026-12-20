@@ -228,6 +228,8 @@
 .hv-copy:hover{background:#2E3B3B}
 .hv-copy:active{transform:translateY(1px)}
 .hv-copy svg{width:16px;height:16px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.hv-copy.hv-share{background:var(--mint-d)}
+.hv-copy.hv-share:hover{background:#26856d}
 
 /* ---------- 3. 황금연휴 조합 ---------- */
 .hv-sec{margin-top:28px}
@@ -538,6 +540,10 @@
         </div>
         <div class="hv-out-foot">
           <p id="hvOutNote">연차를 하나도 안 쓰면 119일을 쉬어요.</p>
+          <button type="button" class="hv-copy hv-share" id="hvShare">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+            결과 공유하기
+          </button>
           <button type="button" class="hv-copy" id="hvCopy">
             <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2.5"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1"/></svg>
             내 계획 복사
@@ -787,6 +793,7 @@
 <div class="toast" id="hvToast" role="status" aria-live="polite"></div>
 
 <script src="../assets/tools.js"></script>
+<script src="../assets/share.js"></script>
 <script>
 /* ===== 2027 연차 붙여쓰기 계산 — 핵심 로직 ===== */
 var HV = (function () {
@@ -1328,6 +1335,21 @@ var HV = (function () {
     else if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { toast('내 계획을 복사했어요'); }, function () { toast('복사에 실패했어요'); });
   }
 
+  function sharePlan() {
+    touch();
+    if (!window.HTShare) return;
+    /* 공유 문구에는 공휴일 전체 목록·URL 줄을 빼고 핵심 계획만 담습니다. */
+    var text = summaryText().split('\n').filter(function (l) {
+      return l.indexOf('2027 공휴일:') !== 0 && l.indexOf('https://') !== 0;
+    }).join('\n');
+    HTShare.share({
+      tool: 'holiday-2027',
+      title: '2027년 연차 계획 — 하루툴',
+      text: text,
+      url: 'https://harutool.kr/tools/holiday-2027.html'
+    });
+  }
+
   /* ---------- 초기화 ---------- */
   function init() {
     load();
@@ -1397,6 +1419,7 @@ var HV = (function () {
     el('hvClear').addEventListener('click', clearPlan);
     el('hvAuto').addEventListener('click', autoFill);
     el('hvCopy').addEventListener('click', copyPlan);
+    el('hvShare').addEventListener('click', sharePlan);
     el('hvBarBtn').addEventListener('click', copyPlan);
 
     var isMobile = window.matchMedia('(max-width:720px)').matches;
