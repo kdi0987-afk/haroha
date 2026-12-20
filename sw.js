@@ -1,7 +1,7 @@
 /* 하루툴 Service Worker — 오프라인에서도 계산기가 열리도록 핵심 파일을 캐시합니다. */
 'use strict';
 
-var VERSION = 'harutool-v4.15.0';
+var VERSION = 'harutool-v4.16.0';
 var CACHE = VERSION;
 
 /* 설치 시 미리 받아 둘 핵심 파일 (사이트 루트 https://harutool.kr/ 기준 절대 경로) */
@@ -41,6 +41,7 @@ var CORE = [
   '/assets/contract-scanner.js',
   '/assets/coupang.js',
   '/assets/recommend-card.js',
+  '/assets/share.js',
   '/assets/og-harutool.png',
   /* 추천 카드 고단가 9종 썸네일(192×192, 하루툴이 직접 서빙) */
   '/naver-paste/img/thumb-heater.jpg',

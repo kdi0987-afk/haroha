@@ -234,7 +234,7 @@ button{font:inherit;color:inherit}
 .cp-banner ins{display:inline-block;vertical-align:top}
 .cp-banner iframe{border:0;display:block}
 
-/* 추천 카드 — 애드블록 여부와 상관없이 항상 보이고, 상품이 5초마다 넘어갑니다 */
+/* 추천 카드 — 고객 맞춤형 쿠팡 동적 배너가 뜨면 배너만, 애드블록으로 배너가 막혔을 때만 이 카드가 5초마다 넘어가며 보입니다 */
 .cp-banner[hidden]{display:none}
 .cp-fallback[hidden]{display:none}
 .cp-fallback{margin-top:16px}

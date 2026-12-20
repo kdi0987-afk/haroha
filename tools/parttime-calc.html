@@ -342,7 +342,11 @@ table.tbl tfoot td{background:var(--paper);font-weight:600;border-top:1.5px soli
         <p class="cmp-note">같은 시급으로 근무시간만 바꿔 계산한 값입니다. 주 15시간 미만은 주휴수당이 붙지 않습니다.</p>
 
         <div class="acts">
-          <button type="button" class="btn full" id="copyBtn">결과 복사</button>
+          <button type="button" class="btn full" id="shareBtn">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+            결과 공유하기
+          </button>
+          <button type="button" class="btn ghost" id="copyBtn">결과 복사</button>
           <button type="button" class="btn ghost" id="resetBtn">다시 입력</button>
         </div>
       </div>
@@ -576,6 +580,7 @@ table.tbl tfoot td{background:var(--paper);font-weight:600;border-top:1.5px soli
 </footer>
 
 <script src="../assets/tools.js"></script>
+<script src="../assets/share.js"></script>
 <script>
 (function () {
   'use strict';
@@ -836,9 +841,7 @@ table.tbl tfoot td{background:var(--paper);font-weight:600;border-top:1.5px soli
   $('dedFree').addEventListener('click', function () { setDed('free'); });
   $('dedIns').addEventListener('click', function () { setDed('ins'); });
 
-  $('copyBtn').addEventListener('click', function () {
-    var r = render();
-    if (!r.valid) { MT.toast('시급을 먼저 넣어 주세요.'); elWage.focus(); return; }
+  function payLines(r) {
     var dedLabel = r.ded === 'none' ? '미공제' : r.ded === 'free' ? '3.3% 프리랜서' : '4대보험 ' + (r.rate * 100).toFixed(2) + '%';
     var lines = [];
     lines.push('주휴수당 · 알바 급여 계산 (' + r.yearLabel + ' 기준)');
@@ -851,9 +854,28 @@ table.tbl tfoot td{background:var(--paper);font-weight:600;border-top:1.5px soli
     lines.push('');
     lines.push('▶ 예상 월 실수령액 ' + won(Math.round(r.netMonthly)));
     lines.push('▶ 연간 환산 ' + won(Math.round(r.netAnnual)));
+    return lines;
+  }
+
+  $('copyBtn').addEventListener('click', function () {
+    var r = render();
+    if (!r.valid) { MT.toast('시급을 먼저 넣어 주세요.'); elWage.focus(); return; }
+    var lines = payLines(r);
     lines.push('');
     lines.push('참고용 추정치 · 계산: 하루툴 (https://harutool.kr)');
     MT.copy(lines.join('\n'));
+  });
+
+  $('shareBtn').addEventListener('click', function () {
+    var r = render();
+    if (!r.valid) { MT.toast('시급을 먼저 넣어 주세요.'); elWage.focus(); return; }
+    if (!window.HTShare) return;
+    HTShare.share({
+      tool: 'parttime-calc',
+      title: '주휴수당 · 알바 급여 계산 — 하루툴',
+      text: payLines(r).join('\n'),
+      url: 'https://harutool.kr/tools/parttime-calc.html'
+    });
   });
 
   $('resetBtn').addEventListener('click', function () {

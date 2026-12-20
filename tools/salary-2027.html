@@ -602,7 +602,11 @@
         <p class="sc-verdict" id="scVerdict" aria-live="polite">금액을 넣으면 바로 계산돼요.</p>
 
         <div class="sc-acts">
-          <button type="button" class="btn full" id="scCopy">한 줄 요약 복사</button>
+          <button type="button" class="btn full" id="scShare">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>
+            결과 공유하기
+          </button>
+          <button type="button" class="btn ghost" id="scCopy">한 줄 요약 복사</button>
           <button type="button" class="btn ghost" id="scZero">인상 0%로 보기</button>
         </div>
         <p class="sc-copyline" id="scLine">복사할 요약이 여기 표시돼요.</p>
@@ -855,6 +859,7 @@
 <div class="sc-toast" id="scToast" role="status" aria-live="polite"></div>
 
 <script src="../assets/tools.js"></script>
+<script src="../assets/share.js"></script>
 <script>
 /* ===== 2027 월급 변화 계산 — 핵심 로직 ===== */
 var SC = (function () {
@@ -1368,7 +1373,7 @@ var SC = (function () {
       render(true);
     });
 
-    function copySummary() {
+    function summaryLines() {
       var r = compute();
       var d = r.b.net - r.a.net;
       var modeLb = state.mode === 'annual' ? '연봉' : (state.mode === 'monthly' ? '월급' : '시급');
@@ -1376,19 +1381,34 @@ var SC = (function () {
         ? '시급 ' + nf.format(readAmount()) + '원 → ' + nf.format(Math.floor(readAmount() * (1 + state.raise))) + '원 (' + (state.raise * 100).toFixed(1) + '% 인상)'
         : modeLb + ' ' + nf.format(readAmount()) + '원 (' + (state.raise * 100).toFixed(1) + '% 인상)';
       var bp = r.brk == null ? '30% 이상' : (Math.ceil(r.brk * 1000) / 10).toFixed(1) + '%';
-      var txt = '2027년 월급 변화 요약\n' +
-        '· ' + head + '\n' +
-        '· 월 실수령 ' + won(r.a.net) + ' → ' + won(r.b.net) + '\n' +
-        '· 월 ' + signed(d) + ' · 연 ' + signed(d * 12) + '\n' +
-        '· 4대보험 등 공제 ' + won(r.a.ded) + ' → ' + won(r.b.ded) + '\n' +
-        '· 손익분기 인상률 ' + bp + '\n' +
-        '계산: 하루툴 2027년 월급 변화 계산기 https://harutool.kr/tools/salary-2027.html';
+      return [
+        '2027년 월급 변화 요약',
+        '· ' + head,
+        '· 월 실수령 ' + won(r.a.net) + ' → ' + won(r.b.net),
+        '· 월 ' + signed(d) + ' · 연 ' + signed(d * 12),
+        '· 4대보험 등 공제 ' + won(r.a.ded) + ' → ' + won(r.b.ded),
+        '· 손익분기 인상률 ' + bp
+      ];
+    }
+    function copySummary() {
+      var txt = summaryLines().join('\n') +
+        '\n계산: 하루툴 2027년 월급 변화 계산기 https://harutool.kr/tools/salary-2027.html';
       if (window.MT && MT.copy) MT.copy(txt, '한 줄 요약을 복사했어요');
       else if (navigator.clipboard) {
         navigator.clipboard.writeText(txt).then(function () { toast('한 줄 요약을 복사했어요'); });
       }
     }
+    function shareSummary() {
+      if (!window.HTShare) return;
+      HTShare.share({
+        tool: 'salary-2027',
+        title: '2027년 월급 실수령액 변화 — 하루툴',
+        text: summaryLines().join('\n'),
+        url: 'https://harutool.kr/tools/salary-2027.html'
+      });
+    }
     el('scCopy').addEventListener('click', copySummary);
+    el('scShare').addEventListener('click', shareSummary);
     el('scSumBarBtn').addEventListener('click', copySummary);
 
     var isMobile = window.matchMedia('(max-width:720px)').matches;
