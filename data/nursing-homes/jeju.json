@@ -63,7 +63,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%A4%EC%98%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%A4%EC%98%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%A4%EC%98%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%A4%EC%98%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000231",
@@ -113,7 +115,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EB%B6%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%8F%99%EB%B6%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%99%EB%B6%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%99%EB%B6%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000245",
@@ -163,7 +167,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%95%ED%9A%A8%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%95%ED%9A%A8%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%95%ED%9A%A8%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%95%ED%9A%A8%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000247",
@@ -213,7 +219,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EA%B5%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EA%B5%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EA%B5%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EA%B5%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000251",
@@ -263,7 +271,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9B%90%EB%8B%B9%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%9B%90%EB%8B%B9%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%9B%90%EB%8B%B9%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%9B%90%EB%8B%B9%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000306",
@@ -313,7 +323,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%B4%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%B4%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%ED%95%B4%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%ED%95%B4%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000324",
@@ -363,7 +375,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%96%89%EB%B3%B5%EB%9C%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%EB%9C%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%EB%9C%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%EB%9C%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000327",
@@ -413,7 +427,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%98%BC%EB%94%94%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%98%BC%EB%94%94%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%ED%98%BC%EB%94%94%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%ED%98%BC%EB%94%94%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000330",
@@ -463,7 +479,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%B0%EB%8F%99365%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%B0%EB%8F%99365%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%97%B0%EB%8F%99365%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%97%B0%EB%8F%99365%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000338",
@@ -513,7 +531,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%95%84%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%95%84%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%95%84%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000343",
@@ -563,7 +583,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EB%AF%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EB%AF%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EB%AF%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EB%AF%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000400",
@@ -613,7 +635,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000419",
@@ -663,7 +687,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000001",
@@ -713,7 +739,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EA%B2%BD%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EA%B2%BD%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EA%B2%BD%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EA%B2%BD%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000005",
@@ -763,7 +791,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000006",
@@ -813,7 +843,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000010",
@@ -863,7 +895,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%9D%B4%EC%8B%9C%EB%8F%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%9D%B4%EC%8B%9C%EB%8F%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%9D%B4%EC%8B%9C%EB%8F%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%9D%B4%EC%8B%9C%EB%8F%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000011",
@@ -913,7 +947,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%86%8C%EB%A7%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%86%8C%EB%A7%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%86%8C%EB%A7%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%86%8C%EB%A7%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000012",
@@ -963,7 +999,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000013",
@@ -1013,7 +1051,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B3%B4%EC%9D%80%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%B3%B4%EC%9D%80%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EB%B3%B4%EC%9D%80%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EB%B3%B4%EC%9D%80%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000015",
@@ -1063,7 +1103,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC%ED%83%9C%EA%B3%A0%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%ED%83%9C%EA%B3%A0%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%ED%83%9C%EA%B3%A0%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%ED%83%9C%EA%B3%A0%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000016",
@@ -1113,7 +1155,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EA%B4%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EA%B4%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EA%B4%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EA%B4%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000021",
@@ -1163,7 +1207,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000032",
@@ -1213,7 +1259,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EC%82%AC%EB%9E%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EC%82%AC%EB%9E%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EC%82%AC%EB%9E%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EC%82%AC%EB%9E%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000035",
@@ -1263,7 +1311,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC%EC%9B%90%EA%B4%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%9B%90%EA%B4%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%EC%9B%90%EA%B4%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%EC%9B%90%EA%B4%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000074",
@@ -1313,7 +1363,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%80%EB%B9%9B%EB%A7%88%EC%9D%84%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%9D%80%EB%B9%9B%EB%A7%88%EC%9D%84%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%80%EB%B9%9B%EB%A7%88%EC%9D%84%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%80%EB%B9%9B%EB%A7%88%EC%9D%84%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000079",
@@ -1363,7 +1415,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EA%B4%91%EC%9B%90%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EA%B4%91%EC%9B%90%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EA%B4%91%EC%9B%90%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EA%B4%91%EC%9B%90%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000081",
@@ -1413,7 +1467,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A3%BC%EC%82%AC%EB%9E%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A3%BC%EC%82%AC%EB%9E%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A3%BC%EC%82%AC%EB%9E%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A3%BC%EC%82%AC%EB%9E%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000084",
@@ -1463,7 +1519,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%BC%EC%96%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%82%BC%EC%96%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%82%BC%EC%96%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%82%BC%EC%96%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000088",
@@ -1513,7 +1571,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%85%B8%EC%9D%B8%EC%9D%98%EB%A3%8C%EB%B3%B5%EC%A7%80%EC%8B%9C%EC%84%A4%20%EC%97%B0%ED%99%94%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%85%B8%EC%9D%B8%EC%9D%98%EB%A3%8C%EB%B3%B5%EC%A7%80%EC%8B%9C%EC%84%A4%20%EC%97%B0%ED%99%94%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EB%85%B8%EC%9D%B8%EC%9D%98%EB%A3%8C%EB%B3%B5%EC%A7%80%EC%8B%9C%EC%84%A4%20%EC%97%B0%ED%99%94%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EB%85%B8%EC%9D%B8%EC%9D%98%EB%A3%8C%EB%B3%B5%EC%A7%80%EC%8B%9C%EC%84%A4%20%EC%97%B0%ED%99%94%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000092",
@@ -1563,7 +1623,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B4%91%EC%96%91%20TOP%20365%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EA%B4%91%EC%96%91%20TOP%20365%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EA%B4%91%EC%96%91%20TOP%20365%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EA%B4%91%EC%96%91%20TOP%20365%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000120",
@@ -1613,7 +1675,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%98%9C%EC%A3%BC%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%98%9C%EC%A3%BC%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%ED%98%9C%EC%A3%BC%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%ED%98%9C%EC%A3%BC%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000123",
@@ -1663,7 +1727,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%84%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%84%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%84%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%84%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000131",
@@ -1713,7 +1779,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%EB%A6%BD%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%EB%A6%BD%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%EB%A6%BD%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%EB%A6%BD%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "public",
+   "ownerLabel": "지자체"
   },
   {
    "id": "15011000139",
@@ -1763,7 +1831,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EC%95%84%EB%A6%84%20%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EC%95%84%EB%A6%84%20%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EC%95%84%EB%A6%84%20%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EC%95%84%EB%A6%84%20%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000168",
@@ -1813,7 +1883,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%8B%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%8B%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%8B%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%8B%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000175",
@@ -1863,7 +1935,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%89%B4%EC%82%BC%EC%84%B1%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%89%B4%EC%82%BC%EC%84%B1%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EB%89%B4%EC%82%BC%EC%84%B1%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EB%89%B4%EC%82%BC%EC%84%B1%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000176",
@@ -1913,7 +1987,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%98%EB%88%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%98%EB%88%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EB%82%98%EB%88%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EB%82%98%EB%88%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000197",
@@ -1963,7 +2039,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9D%BC%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9D%BC%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9D%BC%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9D%BC%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15011000205",
@@ -2013,7 +2091,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%88%EC%B2%9C%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%88%EC%B2%9C%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EC%B2%9C%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EC%B2%9C%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000002",
@@ -2063,7 +2143,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EC%B2%9C%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EA%B2%BD%EC%B2%9C%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EA%B2%BD%EC%B2%9C%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EA%B2%BD%EC%B2%9C%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000003",
@@ -2113,7 +2195,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9C%84%EB%AF%B8%EC%97%90%EB%8D%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%9C%84%EB%AF%B8%EC%97%90%EB%8D%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%9C%84%EB%AF%B8%EC%97%90%EB%8D%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%9C%84%EB%AF%B8%EC%97%90%EB%8D%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000004",
@@ -2163,7 +2247,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%A8%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%A8%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EB%82%A8%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EB%82%A8%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000005",
@@ -2213,7 +2299,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%82%B0%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%82%B0%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%82%B0%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%82%B0%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000007",
@@ -2263,7 +2351,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EA%B4%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%8F%99%EA%B4%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%99%EA%B4%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%99%EA%B4%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000009",
@@ -2313,7 +2403,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000037",
@@ -2363,7 +2455,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%ED%98%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%ED%98%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%ED%98%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%ED%98%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000047",
@@ -2413,7 +2507,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EA%B7%80%EC%9B%90%EA%B4%91%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%EA%B7%80%EC%9B%90%EA%B4%91%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%EA%B7%80%EC%9B%90%EA%B4%91%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%EA%B7%80%EC%9B%90%EA%B4%91%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000069",
@@ -2463,7 +2559,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%B4%20%EC%B9%9C%EA%B5%AC%EA%B0%80%20%EC%82%AC%EB%8A%94%EC%A7%91%20%EC%9E%90%EB%AF%B8%EC%84%B1%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%B4%20%EC%B9%9C%EA%B5%AC%EA%B0%80%20%EC%82%AC%EB%8A%94%EC%A7%91%20%EC%9E%90%EB%AF%B8%EC%84%B1%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EB%82%B4%20%EC%B9%9C%EA%B5%AC%EA%B0%80%20%EC%82%AC%EB%8A%94%EC%A7%91%20%EC%9E%90%EB%AF%B8%EC%84%B1%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EB%82%B4%20%EC%B9%9C%EA%B5%AC%EA%B0%80%20%EC%82%AC%EB%8A%94%EC%A7%91%20%EC%9E%90%EB%AF%B8%EC%84%B1%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000072",
@@ -2513,7 +2611,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%AF%B8%ED%83%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%AF%B8%ED%83%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EB%AF%B8%ED%83%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EB%AF%B8%ED%83%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000076",
@@ -2563,7 +2663,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A4%91%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A4%91%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%A4%91%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%A4%91%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000077",
@@ -2613,7 +2715,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B8%B0%EB%A1%9C%ED%9A%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EA%B8%B0%EB%A1%9C%ED%9A%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EA%B8%B0%EB%A1%9C%ED%9A%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EA%B8%B0%EB%A1%9C%ED%9A%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000079",
@@ -2663,7 +2767,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%88%EB%8B%B4%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%88%EB%8B%B4%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EB%8B%B4%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EB%8B%B4%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000081",
@@ -2713,7 +2819,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EB%A7%88%EC%9D%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EB%A7%88%EC%9D%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EB%A7%88%EC%9D%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EB%A7%88%EC%9D%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000094",
@@ -2763,7 +2871,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%ED%99%94%EB%8C%80%EC%A0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%9D%B4%ED%99%94%EB%8C%80%EC%A0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%B4%ED%99%94%EB%8C%80%EC%A0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%B4%ED%99%94%EB%8C%80%EC%A0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000100",
@@ -2813,7 +2923,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%9A%94%EC%85%89%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%9A%94%EC%85%89%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%9A%94%EC%85%89%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%9A%94%EC%85%89%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000108",
@@ -2863,7 +2975,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8F%89%EC%95%88%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%8F%89%EC%95%88%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%ED%8F%89%EC%95%88%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%ED%8F%89%EC%95%88%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000123",
@@ -2913,7 +3027,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EA%B7%80%ED%8F%AC%EA%B3%B5%EB%A6%BD%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%EA%B7%80%ED%8F%AC%EA%B3%B5%EB%A6%BD%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%EA%B7%80%ED%8F%AC%EA%B3%B5%EB%A6%BD%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%EA%B7%80%ED%8F%AC%EA%B3%B5%EB%A6%BD%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "public",
+   "ownerLabel": "지자체"
   },
   {
    "id": "15013000137",
@@ -2963,7 +3079,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%9D%B4%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%B4%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%B4%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   },
   {
    "id": "15013000141",
@@ -3013,7 +3131,9 @@
    "alerts": [],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%EB%A6%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%95%84%EB%A6%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "kakaoUrl": "https://map.kakao.com/?q=%EC%95%84%EB%A6%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C"
+   "kakaoUrl": "https://map.kakao.com/?q=%EC%95%84%EB%A6%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
+   "ownerType": "check",
+   "ownerLabel": "상세 확인"
   }
  ]
 }

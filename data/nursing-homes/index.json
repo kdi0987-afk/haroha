@@ -6,18 +6,27 @@
   "count": "2026년 12월 공단 신고값"
  },
  "source": "국민건강보험공단 장기요양기관 검색 서비스(15059029) · 시설별 상세조회 서비스(15058856)",
- "totalCount": 4925,
+ "totalCount": 4951,
  "detail": {
   "status": "pending_approval",
   "detailedCount": 16,
-  "totalCount": 4925,
+  "totalCount": 4951,
   "note": "시설별 상세조회 서비스(15058856) 승인 반영 대기 중 · 승인 후 재실행 시 자동 병합"
  },
  "regions": {
   "서울특별시": {
-   "노원구": "seoul-ne.json",
-   "성북구": "seoul-ne.json",
-   "중랑구": "seoul-ne.json",
+   "노원구": [
+    "seoul-ne.json",
+    "seoul.json"
+   ],
+   "성북구": [
+    "seoul-ne.json",
+    "seoul.json"
+   ],
+   "중랑구": [
+    "seoul-ne.json",
+    "seoul.json"
+   ],
    "종로구": "seoul.json",
    "중구": "seoul.json",
    "용산구": "seoul.json",
@@ -672,9 +681,12 @@
     "서초구",
     "강남구",
     "송파구",
-    "강동구"
+    "강동구",
+    "노원구",
+    "성북구",
+    "중랑구"
    ],
-   "count": 217,
+   "count": 243,
    "detailCount": 0,
    "curated": false,
    "updated": "2026-12-23"
