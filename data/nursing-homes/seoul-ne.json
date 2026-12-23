@@ -67,7 +67,11 @@
    ],
    "googleUrl": "https://maps.google.com/?cid=8579534951573141125&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8B%9C%EB%A6%BD%EC%A4%91%EA%B3%84%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%84%AC%EB%B0%AD%EB%A1%9C%20313",
-   "naverUrl": "https://map.naver.com/p/search/%EC%8B%9C%EB%A6%BD%EC%A4%91%EA%B3%84%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%A4%91%EA%B3%84%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EC%8B%9C%EB%A6%BD%EC%A4%91%EA%B3%84%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%A4%91%EA%B3%84%EB%8F%99",
+   "code": "11135000011",
+   "kind": "A03",
+   "designated": "2008-05-29",
+   "reported": "2008-05-29"
   },
   {
    "id": "hagye",
@@ -114,7 +118,11 @@
    ],
    "googleUrl": "https://maps.google.com/?cid=3686601317457537080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B5%AC%EB%A6%BD%ED%95%98%EA%B3%84%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%ED%95%9C%EA%B8%80%EB%B9%84%EC%84%9D%EB%A1%9C%204",
-   "naverUrl": "https://map.naver.com/p/search/%EA%B5%AC%EB%A6%BD%ED%95%98%EA%B3%84%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%ED%95%98%EA%B3%84%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EA%B5%AC%EB%A6%BD%ED%95%98%EA%B3%84%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%ED%95%98%EA%B3%84%EB%8F%99",
+   "code": "11135000016",
+   "kind": "A03",
+   "designated": "2008-06-04",
+   "reported": "2007-11-05"
   },
   {
    "id": "sanggye",
@@ -160,7 +168,11 @@
    ],
    "googleUrl": "https://maps.google.com/?cid=13850326993022134105&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%83%81%EA%B3%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EB%8F%99%EC%9D%BC%EB%A1%9C242%EB%B0%94%EA%B8%B8%2027",
-   "naverUrl": "https://map.naver.com/p/search/%EC%83%81%EA%B3%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EC%83%81%EA%B3%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99",
+   "code": "11135000400",
+   "kind": "A03",
+   "designated": "2017-06-13",
+   "reported": "2017-06-13"
   },
   {
    "id": "gil",
@@ -206,7 +218,11 @@
    ],
    "googleUrl": "https://maps.google.com/?cid=3798267053592265980&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B8%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%ED%95%9C%EA%B8%80%EB%B9%84%EC%84%9D%EB%A1%9C15%EA%B8%B8%2048%204%C2%B75%EC%B8%B5",
-   "naverUrl": "https://map.naver.com/p/search/%EA%B8%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%A4%91%EA%B3%84%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EA%B8%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%A4%91%EA%B3%84%EB%8F%99",
+   "code": "11135000273",
+   "kind": "A03",
+   "designated": "2013-10-07",
+   "reported": "2013-10-04"
   },
   {
    "id": "sungshin",
@@ -252,7 +268,11 @@
    ],
    "googleUrl": "https://maps.google.com/?cid=11790856985656122275&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%8B%A0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EB%8F%99%EC%86%8C%EB%AC%B8%EB%A1%9C13%EB%82%98%EA%B8%B8%20110",
-   "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%8B%A0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EB%8F%99%EC%86%8C%EB%AC%B8%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%8B%A0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EB%8F%99%EC%86%8C%EB%AC%B8%EB%8F%99",
+   "code": "11129000149",
+   "kind": "A03",
+   "designated": "2012-09-21",
+   "reported": "2012-09-21"
   },
   {
    "id": "jungnang",
@@ -299,7 +319,11 @@
    "costNote": "일반실 기준. 치매전담실은 별도 수가(2026년 가형 3~5등급 1일 89,400원): 일반 20% 약 94.9만 원 / 감경 12% 약 73.4만 원(비급여 41.25만 원 포함)",
    "googleUrl": "https://maps.google.com/?cid=1365485674589752075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%A6%BD%EC%A4%91%EB%9E%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EC%96%91%EC%9B%90%EC%97%AD%EB%A1%9C%2038",
-   "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%A6%BD%EC%A4%91%EB%9E%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EB%A7%9D%EC%9A%B0%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%A6%BD%EC%A4%91%EB%9E%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EB%A7%9D%EC%9A%B0%EB%8F%99",
+   "code": "11126000271",
+   "kind": "A03",
+   "designated": "2015-03-01",
+   "reported": "2015-03-01"
   },
   {
    "id": "kkot",
@@ -345,7 +369,11 @@
    ],
    "googleUrl": "https://maps.google.com/?cid=13437313253838357881&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%EA%BD%83%EB%8F%99%EB%84%A4%EC%8B%A0%EB%82%B4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EC%8B%A0%EB%82%B4%EB%A1%9C%20194",
-   "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EA%BD%83%EB%8F%99%EB%84%A4%EC%8B%A0%EB%82%B4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EC%8B%A0%EB%82%B4%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EA%BD%83%EB%8F%99%EB%84%A4%EC%8B%A0%EB%82%B4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EC%8B%A0%EB%82%B4%EB%8F%99",
+   "code": "11126000011",
+   "kind": "A03",
+   "designated": "2008-06-23",
+   "reported": "2001-05-11"
   },
   {
    "id": "bumo",
@@ -391,7 +419,11 @@
    ],
    "googleUrl": "https://maps.google.com/?cid=807792341448052073&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B6%80%EB%AA%A8%EC%84%AC%EA%B9%80%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%98%A4%ED%8C%A8%EC%82%B0%EB%A1%9C%2098%20%EB%A1%9C%EB%A7%8C%ED%94%84%EB%9D%BC%EC%9E%90%203%EC%B8%B5",
-   "naverUrl": "https://map.naver.com/p/search/%EB%B6%80%EB%AA%A8%EC%84%AC%EA%B9%80%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%ED%95%98%EC%9B%94%EA%B3%A1%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EB%B6%80%EB%AA%A8%EC%84%AC%EA%B9%80%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%ED%95%98%EC%9B%94%EA%B3%A1%EB%8F%99",
+   "code": "11129000104",
+   "kind": "A03",
+   "designated": "2010-03-01",
+   "reported": "2010-03-01"
   },
   {
    "id": "yurin",
@@ -436,7 +468,11 @@
    ],
    "googleUrl": "https://maps.google.com/?cid=16475259148708750848&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9C%A0%EB%A6%B0%EC%9B%90%EA%B4%91%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EC%8B%A0%EB%82%B4%EB%A1%9C%2056%28%EC%9B%90%EA%B4%91%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%A2%85%ED%95%A9%EB%B3%B5%EC%A7%80%EA%B4%80%20%EA%B1%B4%EB%AC%BC%20%EC%95%88%29",
-   "naverUrl": "https://map.naver.com/p/search/%EC%9C%A0%EB%A6%B0%EC%9B%90%EA%B4%91%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EC%8B%A0%EB%82%B4%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EC%9C%A0%EB%A6%B0%EC%9B%90%EA%B4%91%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EC%8B%A0%EB%82%B4%EB%8F%99",
+   "code": "11126000111",
+   "kind": "A03",
+   "designated": "2010-03-01",
+   "reported": "2010-03-01"
   },
   {
    "id": "jingak",
@@ -482,7 +518,11 @@
    ],
    "googleUrl": "https://maps.google.com/?cid=14809990989986068274&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A7%84%EA%B0%81%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%ED%99%94%EB%9E%91%EB%A1%9C13%EA%B8%B8%2017%28%EC%A7%84%EA%B0%81%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%29",
-   "naverUrl": "https://map.naver.com/p/search/%EC%A7%84%EA%B0%81%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%ED%95%98%EC%9B%94%EA%B3%A1%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EC%A7%84%EA%B0%81%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%ED%95%98%EC%9B%94%EA%B3%A1%EB%8F%99",
+   "code": "11129000078",
+   "kind": "A03",
+   "designated": "2009-09-18",
+   "reported": "2009-09-18"
   },
   {
    "id": "youngki",
@@ -528,7 +568,11 @@
    ],
    "googleUrl": "https://maps.google.com/?cid=15380677230666834950&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%81%EA%B8%B0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EB%8F%99%EC%9D%BC%EB%A1%9C248%EA%B8%B8%2030",
-   "naverUrl": "https://map.naver.com/p/search/%EC%98%81%EA%B8%B0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EC%98%81%EA%B8%B0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99",
+   "code": "11135000020",
+   "kind": "A03",
+   "designated": "2008-06-10",
+   "reported": "2005-03-03"
   },
   {
    "id": "neulsarang",
@@ -572,7 +616,11 @@
    ],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8A%98%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%ED%95%9C%EA%B8%80%EB%B9%84%EC%84%9D%EB%A1%9C%20444%204%C2%B75%EC%B8%B5",
    "kakaoUrl": "https://place.map.kakao.com/12958117",
-   "naverUrl": "https://map.naver.com/p/search/%EB%8A%98%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EB%8A%98%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99",
+   "code": "11135000188",
+   "kind": "A03",
+   "designated": "2010-07-26",
+   "reported": "2010-07-26"
   },
   {
    "id": "aplushappy",
@@ -617,7 +665,11 @@
    ],
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=A%2B%ED%96%89%EB%B3%B5%ED%95%9C%EA%B7%B8%EB%A6%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EB%8F%99%EC%9D%BC%EB%A1%9C230%EB%82%98%EA%B8%B8%2023",
    "kakaoUrl": "https://place.map.kakao.com/27300137",
-   "naverUrl": "https://map.naver.com/p/search/A%2B%ED%96%89%EB%B3%B5%ED%95%9C%EA%B7%B8%EB%A6%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/A%2B%ED%96%89%EB%B3%B5%ED%95%9C%EA%B7%B8%EB%A6%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99",
+   "code": "11135000355",
+   "kind": "A03",
+   "designated": "2015-11-04",
+   "reported": "2015-11-04"
   },
   {
    "id": "nowonbokji",
@@ -663,7 +715,11 @@
    ],
    "googleUrl": "https://maps.google.com/?cid=4132426309216825979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%85%B8%EC%9B%90%EC%9A%94%EC%96%91%EB%B3%B5%EC%A7%80%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EB%85%B8%EC%9B%90%EB%A1%9C%20464",
-   "naverUrl": "https://map.naver.com/p/search/%EB%85%B8%EC%9B%90%EC%9A%94%EC%96%91%EB%B3%B5%EC%A7%80%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EB%85%B8%EC%9B%90%EC%9A%94%EC%96%91%EB%B3%B5%EC%A7%80%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99",
+   "code": "11135000268",
+   "kind": "A03",
+   "designated": "2013-06-11",
+   "reported": "2013-06-10"
   },
   {
    "id": "nowonsilver",
@@ -709,7 +765,11 @@
    ],
    "googleUrl": "https://maps.google.com/?cid=7964869703986891075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%85%B8%EC%9B%90%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EB%8F%99%EC%9D%BC%EB%A1%9C%201097",
-   "naverUrl": "https://map.naver.com/p/search/%EB%85%B8%EC%9B%90%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EA%B3%B5%EB%A6%89%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/%EB%85%B8%EC%9B%90%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EA%B3%B5%EB%A6%89%EB%8F%99",
+   "code": "11135000175",
+   "kind": "A03",
+   "designated": "2010-06-01",
+   "reported": "2010-06-01"
   },
   {
    "id": "epogeun",
@@ -756,7 +816,11 @@
    "costNote": "일반실 기준. 치매전담실은 2026년 가형 1일 89,400원 별도 수가",
    "googleUrl": "https://maps.google.com/?cid=14284684277959356430&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
    "kakaoUrl": "https://map.kakao.com/?q=e%ED%8F%AC%EA%B7%BC%ED%95%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%86%94%EC%83%98%EB%A1%9C15%EB%8B%A4%EA%B8%B8%2032",
-   "naverUrl": "https://map.naver.com/p/search/e%ED%8F%AC%EA%B7%BC%ED%95%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%A0%95%EB%A6%89%EB%8F%99"
+   "naverUrl": "https://map.naver.com/p/search/e%ED%8F%AC%EA%B7%BC%ED%95%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%A0%95%EB%A6%89%EB%8F%99",
+   "code": "11129000365",
+   "kind": "A03",
+   "designated": "2023-10-30",
+   "reported": "2023-10-20"
   }
  ]
 }
