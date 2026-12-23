@@ -2331,7 +2331,7 @@
   }
 
   /* ---------- 카드 표시: 필터 → 걸러진 목록을 PAGE_SIZE개씩 그려요 ---------- */
-  var PAGE_SIZE = 30;
+  var PAGE_SIZE = 10;
   var pageNo = 1;
   var matched = [];
 
@@ -2365,7 +2365,7 @@
     if (more) {
       var rest = matched.length - slice.length;
       more.hidden = rest <= 0;
-      if (rest > 0) more.textContent = "더 보기 (" + fmt(rest) + "곳 더)";
+      if (rest > 0) more.textContent = "더 보기 (+" + fmt(Math.min(PAGE_SIZE, rest)) + "곳, 남은 " + fmt(rest) + "곳)";
     }
     initCards();
     applyCostView();
