@@ -12,6 +12,7 @@ var CORE = [
   '/ai-team.html',
   '/privacy.html',
   '/manifest.webmanifest',
+  '/favicon.ico',
   '/assets/site.css',
   '/assets/site.js',
   '/assets/tools.js',
