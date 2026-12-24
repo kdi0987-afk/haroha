@@ -12,10 +12,10 @@
   ],
   "count": 120,
   "detailCount": 0,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "curated": false,
   "source": "국민건강보험공단 장기요양기관 검색 서비스(15059029)",
-  "note": "공단 검색 API 목록 기준(기관유형 A03 노인요양시설). 상세(정원·현원·대기 등)는 detail=true인 항목만 반영."
+  "note": "공단 검색 API 목록 기준(기관유형 A03 노인요양시설). 상세(정원·현원·대기 등)는 detail=true인 항목만 반영. 2026-12-24 공단 시설별 상세조회(15058856) 일반현황으로 설립구분(ownerType/ownerLabel)·전화번호·주소·지정일 보강."
  },
  "items": [
   {
@@ -45,9 +45,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 우암로 234 (가양동)",
+   "tel": "042-639-6061",
+   "telRaw": "0426396061",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -67,8 +67,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=With%20%EB%8B%A4%EC%86%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/With%20%EB%8B%A4%EC%86%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=With%20%EB%8B%A4%EC%86%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000265",
@@ -97,9 +97,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 우암로 351 (가양동)",
+   "tel": "042-625-2904",
+   "telRaw": "0426252904",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -119,8 +119,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%80%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B0%80%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B0%80%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000271",
@@ -149,9 +149,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 한밭대로 1233 (용전동)",
+   "tel": "042-624-9988",
+   "telRaw": "0426249988",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -171,8 +171,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%EC%97%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9D%B4%EC%97%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%B4%EC%97%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000299",
@@ -201,9 +201,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 대전로316번길 43 (대성동)",
+   "tel": "042-285-0025",
+   "telRaw": "0422850025",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -223,8 +223,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%A0%84%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EC%A0%84%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000315",
@@ -253,9 +253,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 계족로 184-38 (대동)",
+   "tel": "042-628-2323",
+   "telRaw": "0426282323",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -275,8 +275,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%B4%ED%94%BC%EC%97%94%EC%A0%A4%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%B4%ED%94%BC%EC%97%94%EC%A0%A4%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%B4%ED%94%BC%EC%97%94%EC%A0%A4%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000370",
@@ -305,9 +305,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 백룡로 81 (용운동)",
+   "tel": "042-285-5400",
+   "telRaw": "0422855400",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -327,8 +327,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%81%B0%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%81%B0%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%81%B0%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13011000376",
@@ -357,9 +357,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 동서대로1695번길 82 (용전동)",
+   "tel": "042-631-7300",
+   "telRaw": "0426317300",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -379,8 +379,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%A0%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EC%A0%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000389",
@@ -409,9 +409,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 옥천로 195 (판암동)",
+   "tel": "042-331-2863",
+   "telRaw": "0423312863",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -431,8 +431,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8C%8C%EB%82%98%EB%A7%88%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%8C%8C%EB%82%98%EB%A7%88%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%8C%8C%EB%82%98%EB%A7%88%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13011000390",
@@ -461,9 +461,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 동부로 15 (판암동)",
+   "tel": "042-721-5015",
+   "telRaw": "0427215015",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -483,8 +483,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%84%EB%A7%88%EC%95%84%EB%B9%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%84%EB%A7%88%EC%95%84%EB%B9%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%84%EB%A7%88%EC%95%84%EB%B9%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000395",
@@ -513,9 +513,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 옥천로106번길 115 (판암동)",
+   "tel": "042-719-8877",
+   "telRaw": "0427198877",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -535,8 +535,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8C%90%EC%95%94%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%8C%90%EC%95%94%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%8C%90%EC%95%94%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000397",
@@ -565,9 +565,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 계족로 189 1층 (대동)",
+   "tel": "042-719-7578",
+   "telRaw": "0427197578",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -587,8 +587,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%A0%84%EA%B8%B0%EB%8F%85%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%EA%B8%B0%EB%8F%85%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EC%A0%84%EA%B8%B0%EB%8F%85%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "corp",
-   "ownerLabel": "법인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000398",
@@ -617,9 +617,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 우암로 159 4층 (성남동)",
+   "tel": "042-712-5005",
+   "telRaw": "0427125005",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -639,8 +639,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000434",
@@ -669,9 +669,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 산내로1287번길 59-12 (낭월동)",
+   "tel": "042-285-3800",
+   "telRaw": "0422853800",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -691,8 +691,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%A4%EB%B2%84%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%8B%A4%EB%B2%84%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8B%A4%EB%B2%84%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000435",
@@ -721,9 +721,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 신기로 63-1 (가오동)",
+   "tel": "042-522-8968",
+   "telRaw": "0425228968",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -743,8 +743,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%96%B4%EB%A8%B8%EB%8B%98%EC%9D%98%EC%A7%91%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%96%B4%EB%A8%B8%EB%8B%98%EC%9D%98%EC%A7%91%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%96%B4%EB%A8%B8%EB%8B%98%EC%9D%98%EC%A7%91%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000442",
@@ -773,9 +773,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 동서대로1668번길 11 (성남동)",
+   "tel": "042-623-8868",
+   "telRaw": "0426238868",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -795,8 +795,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EA%B5%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EA%B5%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EA%B5%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000458",
@@ -825,9 +825,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 판암로 128-52 (판암동)",
+   "tel": "042-272-3650",
+   "telRaw": "0422723650",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -877,9 +877,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 동대전로110번길 164 (대동)",
+   "tel": "042-721-7080",
+   "telRaw": "0427217080",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -899,8 +899,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%EB%9D%BC%EB%AF%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%95%84%EB%9D%BC%EB%AF%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%95%84%EB%9D%BC%EB%AF%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000477",
@@ -929,9 +929,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 보문로 4 4,5,6층 (효동)",
+   "tel": "042-271-9805",
+   "telRaw": "0422719805",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -951,8 +951,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%88%EB%9E%8C%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%88%EB%9E%8C%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EB%9E%8C%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000004",
@@ -981,9 +981,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 산내로560번길 18-13 (상소동)",
+   "tel": "042-274-4700",
+   "telRaw": "0422744700",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1003,8 +1003,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B8%88%EC%84%B1%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B8%88%EC%84%B1%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B8%88%EC%84%B1%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13011000009",
@@ -1033,9 +1033,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 신기로 109-21 (판암동)",
+   "tel": "042-284-5288",
+   "telRaw": "0422845288",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1055,8 +1055,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9E%84%EB%A7%88%EB%88%84%EC%97%98%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9E%84%EB%A7%88%EB%88%84%EC%97%98%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9E%84%EB%A7%88%EB%88%84%EC%97%98%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13011000015",
@@ -1085,9 +1085,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 신기로 109-22 (가오동)",
+   "tel": "042-283-6304",
+   "telRaw": "0422836304",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1107,8 +1107,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%A0%84%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EC%A0%84%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13011000048",
@@ -1137,9 +1137,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 이사로 68-21 (이사동)",
+   "tel": "042-282-0717",
+   "telRaw": "0422820717",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1159,8 +1159,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%A8%EB%88%84%EB%A6%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%A8%EB%88%84%EB%A6%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%A8%EB%88%84%EB%A6%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13011000150",
@@ -1189,9 +1189,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 산내로1287번길 73 (낭월동)",
+   "tel": "042-285-6800",
+   "telRaw": "0422856800",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1211,8 +1211,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%B0%EB%82%B4%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%82%B0%EB%82%B4%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%82%B0%EB%82%B4%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13011000184",
@@ -1241,9 +1241,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 동구청로 95 (가오동)",
+   "tel": "042-284-1234",
+   "telRaw": "0422841234",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1263,8 +1263,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%B4%EB%93%9C%EB%A6%BC%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%B4%EB%93%9C%EB%A6%BC%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%B4%EB%93%9C%EB%A6%BC%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000195",
@@ -1293,9 +1293,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 새울로 10-12 (판암동)",
+   "tel": "042-721-2000",
+   "telRaw": "0427212000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1315,8 +1315,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13011000199",
@@ -1345,9 +1345,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 태전로 72 (삼성동)",
+   "tel": "042-605-1004",
+   "telRaw": "0426051004",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1367,8 +1367,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%96%89%EB%B3%B5%EB%93%9C%EB%A6%BC%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%EB%93%9C%EB%A6%BC%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%EB%93%9C%EB%A6%BC%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13011000202",
@@ -1397,9 +1397,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 대전로 354-7 (대성동)",
+   "tel": "042-286-2863",
+   "telRaw": "0422862863",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1419,8 +1419,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%9D%EC%9D%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B0%9D%EC%9D%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B0%9D%EC%9D%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13011000219",
@@ -1449,9 +1449,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 동구 태전로 5 (중동)",
+   "tel": "042-226-7575",
+   "telRaw": "0422267575",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1471,8 +1471,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A4%91%EC%95%99%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%A4%91%EC%95%99%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A4%91%EC%95%99%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13014000003",
@@ -1501,9 +1501,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 단재로 426-58 (어남동)",
+   "tel": "042-285-7391",
+   "telRaw": "0422857391",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1523,8 +1523,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%A4%EB%B2%84%EB%9E%9C%EB%93%9C%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%8B%A4%EB%B2%84%EB%9E%9C%EB%93%9C%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8B%A4%EB%B2%84%EB%9E%9C%EB%93%9C%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13014000052",
@@ -1553,9 +1553,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 천근로 34 (문화동)",
+   "tel": "042-584-7501",
+   "telRaw": "0425847501",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1575,8 +1575,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%91%B8%EB%A5%B8%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%91%B8%EB%A5%B8%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%91%B8%EB%A5%B8%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000190",
@@ -1605,9 +1605,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 대종로 185 (석교동)",
+   "tel": "042-282-0070",
+   "telRaw": "0422820070",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1627,8 +1627,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%A8%EB%8C%80%EC%A0%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%A8%EB%8C%80%EC%A0%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%82%A8%EB%8C%80%EC%A0%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000207",
@@ -1657,9 +1657,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 당골길 207-17 (금동)",
+   "tel": "042-286-8468",
+   "telRaw": "0422868468",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1679,8 +1679,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%A0%ED%95%9C%EC%9D%B4%EC%9B%83%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%A0%ED%95%9C%EC%9D%B4%EC%9B%83%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%A0%ED%95%9C%EC%9D%B4%EC%9B%83%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13014000224",
@@ -1709,9 +1709,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 테미로 51-12 (대흥동)",
+   "tel": "042-220-6900",
+   "telRaw": "0422206900",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1731,8 +1731,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%A0%84%EC%84%B1%EB%AA%A8%EC%BC%80%EC%96%B4%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%EC%84%B1%EB%AA%A8%EC%BC%80%EC%96%B4%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EC%A0%84%EC%84%B1%EB%AA%A8%EC%BC%80%EC%96%B4%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13014000236",
@@ -1761,9 +1761,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 범골로 99 (호동)",
+   "tel": "042-271-7171",
+   "telRaw": "0422717171",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1783,8 +1783,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%95%EC%82%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B0%95%EC%82%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B0%95%EC%82%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13014000241",
@@ -1813,9 +1813,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 단재로 471 (어남동)",
+   "tel": "042-284-2113",
+   "telRaw": "0422842113",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1835,8 +1835,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B6%95%EB%B3%B5%EB%A7%88%EC%9D%84%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%B6%95%EB%B3%B5%EB%A7%88%EC%9D%84%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B6%95%EB%B3%B5%EB%A7%88%EC%9D%84%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13014000294",
@@ -1865,9 +1865,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 오류로 111 (오류동)",
+   "tel": "042-525-9101",
+   "telRaw": "0425259101",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1887,8 +1887,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8F%89%ED%99%94%EA%B0%80%EB%93%9D%ED%95%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%8F%89%ED%99%94%EA%B0%80%EB%93%9D%ED%95%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%8F%89%ED%99%94%EA%B0%80%EB%93%9D%ED%95%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13014000414",
@@ -1917,9 +1917,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 대종로 289 (부사동)",
+   "tel": "042-252-1800",
+   "telRaw": "0422521800",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1939,8 +1939,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000522",
@@ -1969,9 +1969,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 충무로 163-1 (문창동)",
+   "tel": "042-255-0555",
+   "telRaw": "0422550555",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1991,8 +1991,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B2%A0%EC%8A%A4%ED%83%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B2%A0%EC%8A%A4%ED%83%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B2%A0%EC%8A%A4%ED%83%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000524",
@@ -2021,9 +2021,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 사득로 22-1 (부사동)",
+   "tel": "042-256-3756",
+   "telRaw": "0422563756",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2043,8 +2043,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%83%88%EC%B6%9C%EB%B0%9C%EC%B6%95%EB%B3%B5%EC%9D%98%EC%A7%91%20%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%83%88%EC%B6%9C%EB%B0%9C%EC%B6%95%EB%B3%B5%EC%9D%98%EC%A7%91%20%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%83%88%EC%B6%9C%EB%B0%9C%EC%B6%95%EB%B3%B5%EC%9D%98%EC%A7%91%20%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000530",
@@ -2073,9 +2073,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 계백로1550번길 23 (유천동)",
+   "tel": "042-335-3400",
+   "telRaw": "0423353400",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2095,8 +2095,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%AC%EB%9E%91%EA%B0%80%EB%93%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%82%AC%EB%9E%91%EA%B0%80%EB%93%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%82%AC%EB%9E%91%EA%B0%80%EB%93%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000534",
@@ -2125,9 +2125,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 대종로396번길 28 (문창동)",
+   "tel": "042-224-3131",
+   "telRaw": "0422243131",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2147,8 +2147,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%88%EC%8B%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%95%88%EC%8B%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%95%88%EC%8B%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000541",
@@ -2177,9 +2177,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 계룡로 934 (대사동)",
+   "tel": "042-353-2000",
+   "telRaw": "0423532000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2199,8 +2199,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A4%91%EB%B6%80%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%A4%91%EB%B6%80%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A4%91%EB%B6%80%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13014000545",
@@ -2229,9 +2229,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 계룡로 905 (문화동)",
+   "tel": "042-222-9992",
+   "telRaw": "0422229992",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2251,8 +2251,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%A0%84%EC%82%BC%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%EC%82%BC%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EC%A0%84%EC%82%BC%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13014000547",
@@ -2281,9 +2281,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 대둔산로 333 1층 (사정동)",
+   "tel": "042-585-9998",
+   "telRaw": "0425859998",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2303,8 +2303,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%91%A5%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%91%A5%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%91%A5%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000559",
@@ -2333,9 +2333,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 대종로 203 (석교동)",
+   "tel": "042-286-8855",
+   "telRaw": "0422868855",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2355,8 +2355,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%A8%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%A8%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%A8%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000567",
@@ -2385,9 +2385,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 대종로550번길 5 (선화동)",
+   "tel": "042-223-5500",
+   "telRaw": "0422235500",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2407,8 +2407,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%85%B8%EB%B8%94%EC%BC%80%EC%96%B4%28%EC%9A%94%EC%96%91%EC%9B%90%29%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%85%B8%EB%B8%94%EC%BC%80%EC%96%B4%28%EC%9A%94%EC%96%91%EC%9B%90%29%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%85%B8%EB%B8%94%EC%BC%80%EC%96%B4%28%EC%9A%94%EC%96%91%EC%9B%90%29%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000597",
@@ -2437,9 +2437,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 문화로105번안길 10 (유천동)",
+   "tel": "042-582-0127",
+   "telRaw": "0425820127",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2459,8 +2459,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%98%EB%9E%98%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%98%EB%9E%98%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%82%98%EB%9E%98%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000631",
@@ -2489,9 +2489,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 대흥로 46 (대흥동)",
+   "tel": "042-223-2009",
+   "telRaw": "0422232009",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2511,8 +2511,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A4%91%EA%B5%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%A4%91%EA%B5%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A4%91%EA%B5%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000651",
@@ -2541,9 +2541,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 성산로 28 (안영동)",
+   "tel": "042-583-7282",
+   "telRaw": "0425837282",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2563,8 +2563,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%96%89%EB%B3%B5%EB%A7%88%EC%9D%84%20%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%EB%A7%88%EC%9D%84%20%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%EB%A7%88%EC%9D%84%20%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000669",
@@ -2593,9 +2593,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 계백로1618번길 85 (유천동)",
+   "tel": "1588-6419",
+   "telRaw": "15886419",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2615,8 +2615,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8D%94%ED%97%A4%EB%A6%AC%ED%8B%B0%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8D%94%ED%97%A4%EB%A6%AC%ED%8B%B0%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8D%94%ED%97%A4%EB%A6%AC%ED%8B%B0%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13014000675",
@@ -2645,9 +2645,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 중구 보문산로 179 (문화동)",
+   "tel": "042-585-8428",
+   "telRaw": "0425858428",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2667,8 +2667,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B3%B4%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B3%B4%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B3%B4%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000001",
@@ -2697,9 +2697,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 정각길 200-64 (산직동)",
+   "tel": "042-586-5185",
+   "telRaw": "0425865185",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2719,8 +2719,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%ED%95%B4%ED%94%BC%EC%A1%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%ED%95%B4%ED%94%BC%EC%A1%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%ED%95%B4%ED%94%BC%EC%A1%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13017000004",
@@ -2749,9 +2749,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 구봉산북로94번길 130 (관저동)",
+   "tel": "042-545-9874",
+   "telRaw": "0425459874",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2771,8 +2771,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%95%A0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%95%A0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%95%A0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13017000018",
@@ -2801,9 +2801,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 장전길 51-27 (오동)",
+   "tel": "042-586-8883",
+   "telRaw": "0425868883",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2823,8 +2823,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9E%90%ED%98%9C%EC%9D%80%EB%B9%9B%EB%A7%88%EC%9D%84%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9E%90%ED%98%9C%EC%9D%80%EB%B9%9B%EB%A7%88%EC%9D%84%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9E%90%ED%98%9C%EC%9D%80%EB%B9%9B%EB%A7%88%EC%9D%84%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13017000019",
@@ -2853,9 +2853,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 장안로 406 (장안동)",
+   "tel": "042-586-1774",
+   "telRaw": "0425861774",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2875,8 +2875,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%AF%BF%EC%9D%8C%EC%9D%98%EC%A7%91%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%AF%BF%EC%9D%8C%EC%9D%98%EC%A7%91%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%AF%BF%EC%9D%8C%EC%9D%98%EC%A7%91%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000123",
@@ -2905,9 +2905,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 계백로 1284 (정림동)",
+   "tel": "042-584-0851",
+   "telRaw": "0425840851",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2927,8 +2927,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B4%84%EB%B9%9B%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B4%84%EB%B9%9B%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B4%84%EB%B9%9B%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000163",
@@ -2957,9 +2957,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 복수동로 100-11 (복수동)",
+   "tel": "042-581-6400",
+   "telRaw": "0425816400",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2979,8 +2979,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9C%A0%EC%95%A4%EC%95%84%EC%9D%B4%EB%84%88%EC%8B%B1%ED%99%88%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9C%A0%EC%95%A4%EC%95%84%EC%9D%B4%EB%84%88%EC%8B%B1%ED%99%88%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9C%A0%EC%95%A4%EC%95%84%EC%9D%B4%EB%84%88%EC%8B%B1%ED%99%88%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000168",
@@ -3009,9 +3009,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 계백로 1264 (정림동)",
+   "tel": "042-585-2081",
+   "telRaw": "0425852081",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3031,8 +3031,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B8%EC%A0%9C%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9D%B8%EC%A0%9C%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%B8%EC%A0%9C%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000195",
@@ -3061,9 +3061,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 금평6길 18 (흑석동)",
+   "tel": "042-583-6688",
+   "telRaw": "0425836688",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3083,8 +3083,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%A0%EB%A7%88%EC%98%A4%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%A0%EB%A7%88%EC%98%A4%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%A0%EB%A7%88%EC%98%A4%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13017000213",
@@ -3113,9 +3113,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 관저동로105번길 8 (관저동)",
+   "tel": "042-541-4155",
+   "telRaw": "0425414155",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3135,8 +3135,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B4%80%EC%A0%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B4%80%EC%A0%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B4%80%EC%A0%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000235",
@@ -3165,9 +3165,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 대덕대로317번길 26 (월평동)",
+   "tel": "042-471-7474",
+   "telRaw": "0424717474",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3187,8 +3187,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B8%ED%98%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9D%B8%ED%98%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%B8%ED%98%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13017000250",
@@ -3217,9 +3217,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 장안로 587 (장안동)",
+   "tel": "042-585-3386",
+   "telRaw": "0425853386",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3239,8 +3239,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%A0%84%EC%9D%80%ED%98%9C%EC%9D%98%EC%A7%91%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%EC%9D%80%ED%98%9C%EC%9D%98%EC%A7%91%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EC%A0%84%EC%9D%80%ED%98%9C%EC%9D%98%EC%A7%91%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13017000253",
@@ -3269,9 +3269,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 흑석2길 37 (흑석동)",
+   "tel": "042-583-2778",
+   "telRaw": "0425832778",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3291,8 +3291,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%A4%EB%B2%84%EB%88%84%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%8B%A4%EB%B2%84%EB%88%84%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8B%A4%EB%B2%84%EB%88%84%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13017000263",
@@ -3321,9 +3321,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 도산로 51 6층 (도마동)",
+   "tel": "042-716-2000",
+   "telRaw": "0427162000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3343,8 +3343,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%EC%84%9C%EB%B6%80%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%EC%84%9C%EB%B6%80%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%EC%84%9C%EB%B6%80%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13017000264",
@@ -3373,9 +3373,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 조달청길 116 (도마동)",
+   "tel": "042-226-3333",
+   "telRaw": "0422263333",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3395,8 +3395,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%A0%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EC%A0%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000275",
@@ -3425,9 +3425,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 용화4길 25 (도마동)",
+   "tel": "042-523-3356",
+   "telRaw": "0425233356",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3447,8 +3447,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%84%EB%A7%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8F%84%EB%A7%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%84%EB%A7%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000290",
@@ -3477,9 +3477,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 변동서로28번길 65 (변동)",
+   "tel": "042-525-3747",
+   "telRaw": "0425253747",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3499,8 +3499,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%90%EB%A1%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B0%90%EB%A1%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B0%90%EB%A1%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000296",
@@ -3529,9 +3529,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 유등로 29 (복수동)",
+   "tel": "042-587-8960",
+   "telRaw": "0425878960",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3551,8 +3551,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%B4%EB%A7%A4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%B4%EB%A7%A4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%B4%EB%A7%A4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000330",
@@ -3581,9 +3581,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 복수동로 104-7 (복수동)",
+   "tel": "042-581-6200",
+   "telRaw": "0425816200",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3603,8 +3603,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9C%A0%EC%95%A4%EC%95%84%EC%9D%B4%EB%84%88%EC%8B%B1%ED%99%88II%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9C%A0%EC%95%A4%EC%95%84%EC%9D%B4%EB%84%88%EC%8B%B1%ED%99%88II%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9C%A0%EC%95%A4%EC%95%84%EC%9D%B4%EB%84%88%EC%8B%B1%ED%99%88II%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000408",
@@ -3633,9 +3633,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 금평6길 10 (흑석동)",
+   "tel": "042-585-7993",
+   "telRaw": "0425857993",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3655,8 +3655,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%AC%EB%9E%91%EC%83%98%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%82%AC%EB%9E%91%EC%83%98%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%82%AC%EB%9E%91%EC%83%98%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000448",
@@ -3685,9 +3685,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 계룡로 688 (용문동)",
+   "tel": "042-536-7575",
+   "telRaw": "0425367575",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3707,8 +3707,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EC%95%84%EB%A6%84%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EC%95%84%EB%A6%84%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EC%95%84%EB%A6%84%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13017000467",
@@ -3737,9 +3737,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 청사로 120 6층 (월평동)",
+   "tel": "042-489-3344",
+   "telRaw": "0424893344",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3759,8 +3759,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B2%AD%EB%82%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%B2%AD%EB%82%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B2%AD%EB%82%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000468",
@@ -3789,9 +3789,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 도산로 158 (변동)",
+   "tel": "042-526-1919",
+   "telRaw": "0425261919",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3811,8 +3811,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9C%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9C%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9C%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000503",
@@ -3841,9 +3841,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 유등로 507 (용문동)",
+   "tel": "042-521-1616",
+   "telRaw": "0425211616",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3863,8 +3863,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B3%A8%EB%93%A0%EB%A9%94%EB%94%94%EC%BB%AC%EC%BC%80%EC%96%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B3%A8%EB%93%A0%EB%A9%94%EB%94%94%EC%BB%AC%EC%BC%80%EC%96%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B3%A8%EB%93%A0%EB%A9%94%EB%94%94%EC%BB%AC%EC%BC%80%EC%96%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000524",
@@ -3893,9 +3893,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 관저북로13번길 5 6층 (관저동)",
+   "tel": "042-544-6668",
+   "telRaw": "0425446668",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3915,8 +3915,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%99%A9%EA%B8%88%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%99%A9%EA%B8%88%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%99%A9%EA%B8%88%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13017000537",
@@ -3945,9 +3945,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 계룡로264번길 52 (월평동)",
+   "tel": "042-522-7118",
+   "telRaw": "0425227118",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3967,8 +3967,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13017000590",
@@ -3997,9 +3997,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 정림로24번길 83 (정림동)",
+   "tel": "042-542-5485",
+   "telRaw": "0425425485",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4019,8 +4019,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%95%EB%A6%BC%EB%AF%B8%EC%86%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%95%EB%A6%BC%EB%AF%B8%EC%86%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%95%EB%A6%BC%EB%AF%B8%EC%86%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13017000598",
@@ -4049,9 +4049,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 대덕대로176번길 15 (둔산동)",
+   "tel": "042-471-2666",
+   "telRaw": "0424712666",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4071,8 +4071,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%91%94%EC%82%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%91%94%EC%82%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%91%94%EC%82%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13017000605",
@@ -4101,9 +4101,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 갈마로 88 (갈마동)",
+   "tel": "042-521-1110",
+   "telRaw": "0425211110",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4123,8 +4123,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%96%91%EB%85%95%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%96%91%EB%85%95%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%96%91%EB%85%95%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13017000637",
@@ -4153,9 +4153,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 서구 계룡로 198 (월평동)",
+   "tel": "042-532-9988",
+   "telRaw": "0425329988",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4175,8 +4175,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%8B%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%8B%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%8B%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13020000322",
@@ -4205,9 +4205,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 대학로 59 1301호 (봉명동)",
+   "tel": "042-384-2000",
+   "telRaw": "0423842000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4227,8 +4227,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%28%EC%9C%A0%EC%84%B1%29%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%28%EC%9C%A0%EC%84%B1%29%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%28%EC%9C%A0%EC%84%B1%29%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000327",
@@ -4257,9 +4257,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 계룡로105번길 71 (봉명동)",
+   "tel": "042-824-0080",
+   "telRaw": "0428240080",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4309,9 +4309,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 반석동로 52-10 (반석동)",
+   "tel": "042-716-7330",
+   "telRaw": "0427167330",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4331,8 +4331,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B3%A0%EC%9A%B4%EB%A7%88%EC%9D%8C%EB%B0%98%EC%84%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B3%A0%EC%9A%B4%EB%A7%88%EC%9D%8C%EB%B0%98%EC%84%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B3%A0%EC%9A%B4%EB%A7%88%EC%9D%8C%EB%B0%98%EC%84%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000387",
@@ -4361,9 +4361,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 계룡로123번길 10 (봉명동)",
+   "tel": "042-826-3275",
+   "telRaw": "0428263275",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4383,8 +4383,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9C%A0%EC%84%B1%EC%82%AC%EB%9E%91%EB%82%98%EB%AC%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9C%A0%EC%84%B1%EC%82%AC%EB%9E%91%EB%82%98%EB%AC%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9C%A0%EC%84%B1%EC%82%AC%EB%9E%91%EB%82%98%EB%AC%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000395",
@@ -4413,9 +4413,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 테크노5로 18 3,4층 (관평동)",
+   "tel": "042-936-3600",
+   "telRaw": "0429363600",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4435,8 +4435,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%9D%EC%9D%80%EB%B9%9B%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B0%9D%EC%9D%80%EB%B9%9B%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B0%9D%EC%9D%80%EB%B9%9B%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000399",
@@ -4465,9 +4465,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 북유성대로155번길 19-15 (지족동)",
+   "tel": "042-822-9333",
+   "telRaw": "0428229333",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4487,8 +4487,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%83%88%EB%93%A4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%83%88%EB%93%A4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%83%88%EB%93%A4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000403",
@@ -4517,9 +4517,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 지족로 369 (지족동)",
+   "tel": "042-822-8898",
+   "telRaw": "0428228898",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4539,8 +4539,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%96%89%EB%B3%B5%ED%95%9C%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%ED%95%9C%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%ED%95%9C%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000427",
@@ -4569,9 +4569,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 진잠로92번길 53 (원내동)",
+   "tel": "042-382-3400",
+   "telRaw": "0423823400",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4591,8 +4591,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9C%A0%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9C%A0%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9C%A0%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000436",
@@ -4621,9 +4621,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 원내로 49-1 (원내동)",
+   "tel": "042-545-1155",
+   "telRaw": "0425451155",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4643,8 +4643,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8D%94%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8D%94%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8D%94%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000442",
@@ -4673,9 +4673,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 노은서로142번길 14 (지족동)",
+   "tel": "042-823-9191",
+   "telRaw": "0428239191",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4695,8 +4695,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%80%EB%B9%9B%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9D%80%EB%B9%9B%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%80%EB%B9%9B%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000451",
@@ -4725,9 +4725,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 교촌로6번길 24 (교촌동)",
+   "tel": "042-543-0045",
+   "telRaw": "0425430045",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4747,8 +4747,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%A4%EB%B2%84%EB%9D%BC%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%8B%A4%EB%B2%84%EB%9D%BC%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8B%A4%EB%B2%84%EB%9D%BC%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000473",
@@ -4777,9 +4777,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 지족로 374 5층 (지족동)",
+   "tel": "042-537-1001",
+   "telRaw": "0425371001",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4799,8 +4799,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%28%EC%9C%A0%EC%84%B1%29%EC%97%90%EB%B2%A4%EC%97%90%EC%85%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%28%EC%9C%A0%EC%84%B1%29%EC%97%90%EB%B2%A4%EC%97%90%EC%85%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%28%EC%9C%A0%EC%84%B1%29%EC%97%90%EB%B2%A4%EC%97%90%EC%85%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000484",
@@ -4829,9 +4829,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 송림로53번길 6-4 (하기동)",
+   "tel": "042-716-2180",
+   "telRaw": "0427162180",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4851,8 +4851,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B3%A0%EC%9A%B4%EB%A7%88%EC%9D%8C%ED%95%98%EA%B8%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B3%A0%EC%9A%B4%EB%A7%88%EC%9D%8C%ED%95%98%EA%B8%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B3%A0%EC%9A%B4%EB%A7%88%EC%9D%8C%ED%95%98%EA%B8%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13020000486",
@@ -4881,9 +4881,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 원내로57번길 5 (원내동)",
+   "tel": "042-826-3400",
+   "telRaw": "0428263400",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4903,8 +4903,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EB%8C%80%EC%A0%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%EB%8C%80%EC%A0%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%EB%8C%80%EC%A0%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000491",
@@ -4933,9 +4933,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 반석로 20 401호 (반석동)",
+   "tel": "042-331-8879",
+   "telRaw": "0423318879",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4955,8 +4955,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%83%88%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%83%88%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%83%88%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000014",
@@ -4985,9 +4985,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 수통골로71번길 10 (덕명동)",
+   "tel": "042-822-1152",
+   "telRaw": "0428221152",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5007,8 +5007,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%A0%EC%9A%B0%EC%B9%98%EB%A7%A4%EC%84%BC%ED%83%80%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%A0%EC%9A%B0%EC%B9%98%EB%A7%A4%EC%84%BC%ED%83%80%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%A0%EC%9A%B0%EC%B9%98%EB%A7%A4%EC%84%BC%ED%83%80%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13020000078",
@@ -5037,9 +5037,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 테크노5로 68 (관평동)",
+   "tel": "042-822-7622",
+   "telRaw": "0428227622",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5059,8 +5059,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%98%EC%9D%B4%ED%8C%85%EA%B2%8C%EC%9D%BC%20%EC%8B%A4%EB%B2%84%ED%99%88%201%ED%98%B8%EC%A0%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%98%EC%9D%B4%ED%8C%85%EA%B2%8C%EC%9D%BC%20%EC%8B%A4%EB%B2%84%ED%99%88%201%ED%98%B8%EC%A0%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%82%98%EC%9D%B4%ED%8C%85%EA%B2%8C%EC%9D%BC%20%EC%8B%A4%EB%B2%84%ED%99%88%201%ED%98%B8%EC%A0%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000088",
@@ -5089,9 +5089,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 테크노중앙로 155 (용산동)",
+   "tel": "042-934-7878",
+   "telRaw": "0429347878",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5111,8 +5111,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%90%EB%8D%B4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%90%EB%8D%B4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%90%EB%8D%B4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000115",
@@ -5141,9 +5141,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 진잠로59번길 33 (원내동)",
+   "tel": "042-533-4888",
+   "telRaw": "0425334888",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5163,8 +5163,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EC%9A%B8%ED%83%80%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EC%9A%B8%ED%83%80%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EC%9A%B8%ED%83%80%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13020000124",
@@ -5193,9 +5193,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 유성대로935번길 16 (죽동)",
+   "tel": "042-829-3000",
+   "telRaw": "0428293000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5215,8 +5215,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%A0%84%EB%B3%B4%ED%9B%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EC%A0%84%EB%B3%B4%ED%9B%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EC%A0%84%EB%B3%B4%ED%9B%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13020000145",
@@ -5245,9 +5245,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 유성구 지족로 374 6층 (지족동)",
+   "tel": "042-712-2000",
+   "telRaw": "0427122000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5267,8 +5267,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%20%EC%9C%A0%EC%84%B1%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%20%EC%9C%A0%EC%84%B1%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%20%EC%9C%A0%EC%84%B1%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9C%A0%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000017",
@@ -5297,9 +5297,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 대화1길 6 (대화동)",
+   "tel": "042-349-5500",
+   "telRaw": "0423495500",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5319,8 +5319,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%A4%EB%B9%84%EB%8B%A4%EC%9D%98%EC%A7%91%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%A4%EB%B9%84%EB%8B%A4%EC%9D%98%EC%A7%91%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%A4%EB%B9%84%EB%8B%A4%EC%9D%98%EC%A7%91%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13023000058",
@@ -5349,9 +5349,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 방두말5길 27 (상서동)",
+   "tel": "042-932-0804",
+   "telRaw": "0429320804",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5371,8 +5371,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B0%EB%A6%AC%EC%89%BC%ED%84%B0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B0%EB%A6%AC%EC%89%BC%ED%84%B0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9A%B0%EB%A6%AC%EC%89%BC%ED%84%B0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13023000119",
@@ -5401,9 +5401,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 계족산로81번길 70 4,6층 (송촌동)",
+   "tel": "042-716-0300",
+   "telRaw": "0427160300",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5423,8 +5423,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%B4%ED%94%BC%EC%97%94%EC%A0%A4%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%B4%ED%94%BC%EC%97%94%EC%A0%A4%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%B4%ED%94%BC%EC%97%94%EC%A0%A4%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000125",
@@ -5453,9 +5453,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 우암로 478 (비래동)",
+   "tel": "042-621-1005",
+   "telRaw": "0426211005",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5475,8 +5475,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%88%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%88%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000129",
@@ -5505,9 +5505,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 송촌남로45번길 80 (송촌동)",
+   "tel": "042-624-0029",
+   "telRaw": "0426240029",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5527,8 +5527,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%84%EA%B7%B8%EB%A6%BC%EB%B3%B5%EC%A7%80%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%84%EA%B7%B8%EB%A6%BC%EB%B3%B5%EC%A7%80%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%84%EA%B7%B8%EB%A6%BC%EB%B3%B5%EC%A7%80%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000152",
@@ -5557,9 +5557,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 덕암북로 92 (덕암동)",
+   "tel": "042-936-5072",
+   "telRaw": "0429365072",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5579,8 +5579,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%EC%9B%B0%EC%8A%A4%ED%85%8C%EC%9D%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%EC%9B%B0%EC%8A%A4%ED%85%8C%EC%9D%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%EC%9B%B0%EC%8A%A4%ED%85%8C%EC%9D%B4%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000184",
@@ -5609,9 +5609,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 동춘당로94번길 11-7 8층 (송촌동)",
+   "tel": "042-623-3275",
+   "telRaw": "0426233275",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5631,8 +5631,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B0%EB%A6%AC%ED%95%A8%EA%BB%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B0%EB%A6%AC%ED%95%A8%EA%BB%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9A%B0%EB%A6%AC%ED%95%A8%EA%BB%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000187",
@@ -5661,9 +5661,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 대전로1032번길 3 (오정동)",
+   "tel": "042-672-2680",
+   "telRaw": "0426722680",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5683,8 +5683,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%AC%EB%AA%85%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%AC%EB%AA%85%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%AC%EB%AA%85%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%84%BC%ED%84%B0%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13023000188",
@@ -5713,9 +5713,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 계족산로81번길 70 8층 (송촌동)",
+   "tel": "042-633-9988",
+   "telRaw": "0426339988",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5735,8 +5735,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%86%A1%EC%B4%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%86%A1%EC%B4%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%86%A1%EC%B4%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000207",
@@ -5765,9 +5765,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 덕암북로104번길 42 (덕암동)",
+   "tel": "042-632-7576",
+   "telRaw": "0426327576",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5787,8 +5787,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EB%8D%95%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EB%8D%95%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EB%8D%95%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000244",
@@ -5817,9 +5817,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 신탄진로 637 (평촌동)",
+   "tel": "042-932-1919",
+   "telRaw": "0429321919",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5839,8 +5839,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%94%84%EB%9D%BC%EC%9E%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%94%84%EB%9D%BC%EC%9E%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%94%84%EB%9D%BC%EC%9E%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13023000246",
@@ -5869,9 +5869,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 비래서로10번길 72 (비래동)",
+   "tel": "042-622-1440",
+   "telRaw": "0426221440",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5891,8 +5891,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EC%8B%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EC%8B%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EC%8B%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000247",
@@ -5921,9 +5921,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 덕암로162번길 10 (상서동)",
+   "tel": "010-5104-6597",
+   "telRaw": "01051046597",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5943,8 +5943,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%88%EC%8A%A4%EC%BC%80%EC%96%B4%20%EB%8C%80%EC%A0%84%20%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%88%EC%8A%A4%EC%BC%80%EC%96%B4%20%EB%8C%80%EC%A0%84%20%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EC%8A%A4%EC%BC%80%EC%96%B4%20%EB%8C%80%EC%A0%84%20%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000254",
@@ -5973,9 +5973,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 계족산로81번길 74 5, 6층 (송촌동)",
+   "tel": "042-634-0124",
+   "telRaw": "0426340124",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5995,8 +5995,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=SC%ED%96%89%EB%B3%B5%ED%95%9C%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/SC%ED%96%89%EB%B3%B5%ED%95%9C%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=SC%ED%96%89%EB%B3%B5%ED%95%9C%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000270",
@@ -6025,9 +6025,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 동춘당로15번길 1 (송촌동)",
+   "tel": "042-524-7000",
+   "telRaw": "0425247000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6047,8 +6047,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%96%89%EB%B3%B5%ED%95%B4U%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%ED%95%B4U%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%ED%95%B4U%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000285",
@@ -6077,9 +6077,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 중리서로 83 6층 (중리동)",
+   "tel": "042-639-8899",
+   "telRaw": "0426398899",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6099,8 +6099,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%96%91%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%96%91%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%96%91%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000292",
@@ -6129,9 +6129,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 중리서로 83 8층 (중리동)",
+   "tel": "042-716-7005",
+   "telRaw": "0427167005",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6151,8 +6151,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%AF%BC%EB%93%A4%EB%A0%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%AF%BC%EB%93%A4%EB%A0%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%AF%BC%EB%93%A4%EB%A0%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13023000294",
@@ -6181,9 +6181,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 덕암로222번길 32 (덕암동)",
+   "tel": "042-934-9982",
+   "telRaw": "0429349982",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6203,8 +6203,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%B0%EB%A7%88%EC%9D%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%82%B0%EB%A7%88%EC%9D%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%82%B0%EB%A7%88%EC%9D%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13023000297",
@@ -6233,9 +6233,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대전광역시 대덕구 비래동로 8 3층 (비래동)",
+   "tel": "042-636-3288",
+   "telRaw": "0426363288",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6255,8 +6255,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8F%89%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%8F%89%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%8F%89%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8C%80%EB%8D%95%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   }
  ]
 }

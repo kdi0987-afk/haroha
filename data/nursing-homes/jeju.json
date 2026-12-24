@@ -9,10 +9,10 @@
   ],
   "count": 60,
   "detailCount": 0,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "curated": false,
   "source": "국민건강보험공단 장기요양기관 검색 서비스(15059029)",
-  "note": "공단 검색 API 목록 기준(기관유형 A03 노인요양시설). 상세(정원·현원·대기 등)는 detail=true인 항목만 반영."
+  "note": "공단 검색 API 목록 기준(기관유형 A03 노인요양시설). 상세(정원·현원·대기 등)는 detail=true인 항목만 반영. 2026-12-24 공단 시설별 상세조회(15058856) 일반현황으로 설립구분(ownerType/ownerLabel)·전화번호·주소·지정일 보강."
  },
  "items": [
   {
@@ -42,9 +42,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 능산길 6-3 (영평동)",
+   "tel": "064-757-0988",
+   "telRaw": "0647570988",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -64,8 +64,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%A4%EC%98%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%A4%EC%98%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%A4%EC%98%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000231",
@@ -94,9 +94,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 동광로 96 4층 (이도이동)",
+   "tel": "064-721-6133",
+   "telRaw": "0647216133",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -116,8 +116,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EB%B6%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%8F%99%EB%B6%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%99%EB%B6%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000245",
@@ -146,9 +146,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 거로남10길 132-14 (도련일동)",
+   "tel": "064-722-5171",
+   "telRaw": "0647225171",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -168,8 +168,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%95%ED%9A%A8%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%95%ED%9A%A8%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%95%ED%9A%A8%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000247",
@@ -198,9 +198,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 은남2길 39 (연동)",
+   "tel": "064-727-7633",
+   "telRaw": "0647277633",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -220,8 +220,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EA%B5%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EA%B5%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EA%B5%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000251",
@@ -250,9 +250,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 선사로6길 86 (삼양일동)",
+   "tel": "064-726-2080",
+   "telRaw": "0647262080",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -272,8 +272,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9B%90%EB%8B%B9%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%9B%90%EB%8B%B9%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9B%90%EB%8B%B9%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000306",
@@ -302,9 +302,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 월산남길 159-15 (해안동)",
+   "tel": "064-712-7769",
+   "telRaw": "0647127769",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -324,8 +324,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%B4%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%B4%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%B4%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000324",
@@ -354,9 +354,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 한경면 고산남8길 17-8 (한경면)",
+   "tel": "064-772-5223",
+   "telRaw": "0647725223",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -376,8 +376,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%96%89%EB%B3%B5%EB%9C%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%EB%9C%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%EB%9C%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000327",
@@ -406,9 +406,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 고래소길 26 (도평동)",
+   "tel": "064-746-5700",
+   "telRaw": "0647465700",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -428,8 +428,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%98%BC%EB%94%94%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%98%BC%EB%94%94%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%98%BC%EB%94%94%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000330",
@@ -458,9 +458,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 삼무로1길 14 (연동)",
+   "tel": "064-749-3653",
+   "telRaw": "0647493653",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -480,8 +480,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%B0%EB%8F%99365%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%B0%EB%8F%99365%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%B0%EB%8F%99365%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000338",
@@ -510,9 +510,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 아란서길 92 (아라일동)",
+   "tel": "064-724-2222",
+   "telRaw": "0647242222",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -532,8 +532,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%95%84%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%95%84%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000343",
@@ -562,9 +562,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 해안마을5길 124-54 (해안동)",
+   "tel": "064-746-6668",
+   "telRaw": "0647466668",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -584,8 +584,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EB%AF%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EB%AF%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EB%AF%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000400",
@@ -614,9 +614,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 조천읍 신조로 203 (조천읍)",
+   "tel": "064-783-7350",
+   "telRaw": "0647837350",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -636,8 +636,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000419",
@@ -666,9 +666,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 용문로17길 35 (용담이동)",
+   "tel": "064-712-6100",
+   "telRaw": "0647126100",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -688,8 +688,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EB%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000001",
@@ -718,9 +718,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 한경면 고산남3길 33 (한경면)",
+   "tel": "064-772-5857",
+   "telRaw": "0647725857",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -740,8 +740,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EA%B2%BD%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EA%B2%BD%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EA%B2%BD%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000005",
@@ -770,9 +770,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 장군내길 68-1 (도평동)",
+   "tel": "064-747-8338",
+   "telRaw": "0647478338",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -792,8 +792,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000006",
@@ -822,9 +822,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 애월읍 애상로 76-26 (애월읍)",
+   "tel": "064-799-9889",
+   "telRaw": "0647999889",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -844,8 +844,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A3%BC%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000010",
@@ -874,9 +874,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 한림읍 산록남로 60 (한림읍)",
+   "tel": "064-796-0037",
+   "telRaw": "0647960037",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -896,8 +896,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%9D%B4%EC%8B%9C%EB%8F%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%9D%B4%EC%8B%9C%EB%8F%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%9D%B4%EC%8B%9C%EB%8F%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000011",
@@ -926,9 +926,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 구좌읍 동김길 150 (구좌읍)",
+   "tel": "064-782-0555",
+   "telRaw": "0647820555",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -948,8 +948,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%86%8C%EB%A7%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%86%8C%EB%A7%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%86%8C%EB%A7%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000012",
@@ -978,9 +978,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 구좌읍 세화서길 7-1 (구좌읍)",
+   "tel": "064-782-1595",
+   "telRaw": "0647821595",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1000,8 +1000,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000013",
@@ -1030,9 +1030,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 오라남로 46-80 (오라이동)",
+   "tel": "064-713-0461",
+   "telRaw": "0647130461",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1052,8 +1052,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B3%B4%EC%9D%80%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%B3%B4%EC%9D%80%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B3%B4%EC%9D%80%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000015",
@@ -1082,9 +1082,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 기와1길 55 (화북이동)",
+   "tel": "064-726-5225",
+   "telRaw": "0647265225",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1104,8 +1104,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC%ED%83%9C%EA%B3%A0%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%ED%83%9C%EA%B3%A0%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%ED%83%9C%EA%B3%A0%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000016",
@@ -1134,9 +1134,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 오라남로 57-10 (오라이동)",
+   "tel": "064-749-0853",
+   "telRaw": "0647490853",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1156,8 +1156,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EA%B4%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EA%B4%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EA%B4%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000021",
@@ -1186,9 +1186,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 통물길 122 (외도일동)",
+   "tel": "064-713-5405",
+   "telRaw": "0647135405",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1208,8 +1208,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%A7%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000032",
@@ -1238,9 +1238,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 월평4길 26 (월평동)",
+   "tel": "064-723-1318",
+   "telRaw": "0647231318",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1260,8 +1260,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EC%82%AC%EB%9E%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EC%82%AC%EB%9E%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EC%82%AC%EB%9E%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000035",
@@ -1290,9 +1290,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 애월읍 고성남길 101 (애월읍)",
+   "tel": "064-799-3999",
+   "telRaw": "0647993999",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1312,8 +1312,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC%EC%9B%90%EA%B4%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%9B%90%EA%B4%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%EC%9B%90%EA%B4%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000074",
@@ -1342,9 +1342,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 조천읍 함덕20길 42 (조천읍)",
+   "tel": "064-784-3999",
+   "telRaw": "0647843999",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1364,8 +1364,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%80%EB%B9%9B%EB%A7%88%EC%9D%84%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%9D%80%EB%B9%9B%EB%A7%88%EC%9D%84%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%80%EB%B9%9B%EB%A7%88%EC%9D%84%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000079",
@@ -1394,9 +1394,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 오라남로 57-10 (오라이동)",
+   "tel": "064-749-0856",
+   "telRaw": "0647490856",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1416,8 +1416,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EA%B4%91%EC%9B%90%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EA%B4%91%EC%9B%90%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EA%B4%91%EC%9B%90%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000081",
@@ -1446,9 +1446,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 애월읍 애상로 76-26 (애월읍)",
+   "tel": "064-799-0855",
+   "telRaw": "0647990855",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1468,8 +1468,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A3%BC%EC%82%AC%EB%9E%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A3%BC%EC%82%AC%EB%9E%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A3%BC%EC%82%AC%EB%9E%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000084",
@@ -1498,9 +1498,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 서흘길 56 (삼양일동)",
+   "tel": "064-900-3300",
+   "telRaw": "0649003300",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1520,8 +1520,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%BC%EC%96%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%82%BC%EC%96%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%82%BC%EC%96%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000088",
@@ -1550,9 +1550,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 연미3길 17-6 (오라이동)",
+   "tel": "064-747-2680",
+   "telRaw": "0647472680",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1572,8 +1572,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%85%B8%EC%9D%B8%EC%9D%98%EB%A3%8C%EB%B3%B5%EC%A7%80%EC%8B%9C%EC%84%A4%20%EC%97%B0%ED%99%94%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%85%B8%EC%9D%B8%EC%9D%98%EB%A3%8C%EB%B3%B5%EC%A7%80%EC%8B%9C%EC%84%A4%20%EC%97%B0%ED%99%94%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%85%B8%EC%9D%B8%EC%9D%98%EB%A3%8C%EB%B3%B5%EC%A7%80%EC%8B%9C%EC%84%A4%20%EC%97%B0%ED%99%94%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000092",
@@ -1602,9 +1602,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 동광로 27 (이도일동)",
+   "tel": "064-756-1365",
+   "telRaw": "0647561365",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1624,8 +1624,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B4%91%EC%96%91%20TOP%20365%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EA%B4%91%EC%96%91%20TOP%20365%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B4%91%EC%96%91%20TOP%20365%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000120",
@@ -1654,9 +1654,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 월평4길 24 (월평동)",
+   "tel": "064-756-1318",
+   "telRaw": "0647561318",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1676,8 +1676,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%98%9C%EC%A3%BC%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%98%9C%EC%A3%BC%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%98%9C%EC%A3%BC%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000123",
@@ -1706,9 +1706,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 기자서길 20-16 (아라이동)",
+   "tel": "064-758-5788",
+   "telRaw": "0647585788",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1728,8 +1728,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%84%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%84%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%84%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000131",
@@ -1758,9 +1758,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 산천단남길 10 (아라일동)",
+   "tel": "064-726-1162",
+   "telRaw": "0647261162",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1810,9 +1810,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 중앙로12길 4 (이도일동)",
+   "tel": "064-721-6660",
+   "telRaw": "0647216660",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1832,8 +1832,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EC%95%84%EB%A6%84%20%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EC%95%84%EB%A6%84%20%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EC%95%84%EB%A6%84%20%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000168",
@@ -1862,9 +1862,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 황새왓길 48 (화북이동)",
+   "tel": "064-757-7780",
+   "telRaw": "0647577780",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1884,8 +1884,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%8B%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%8B%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%8B%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000175",
@@ -1914,9 +1914,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 용담로19길 12 (용담일동)",
+   "tel": "064-702-9973",
+   "telRaw": "0647029973",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1936,8 +1936,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%89%B4%EC%82%BC%EC%84%B1%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%89%B4%EC%82%BC%EC%84%B1%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%89%B4%EC%82%BC%EC%84%B1%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000176",
@@ -1966,9 +1966,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 신산마을길 118 (도평동)",
+   "tel": "064-712-8383",
+   "telRaw": "0647128383",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1988,8 +1988,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%98%EB%88%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%98%EB%88%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%82%98%EB%88%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15011000197",
@@ -2018,9 +2018,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 기와1길 51 (화북이동)",
+   "tel": "064-724-7004",
+   "telRaw": "0647247004",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2040,8 +2040,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9D%BC%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9D%BC%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%A3%BC%EC%82%AC%EB%9D%BC%EC%9D%98%EC%A7%91%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15011000205",
@@ -2070,9 +2070,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 제주시 조천읍 종인내길 69 (조천읍)",
+   "tel": "064-756-0691",
+   "telRaw": "0647560691",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2092,8 +2092,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%88%EC%B2%9C%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%88%EC%B2%9C%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EC%B2%9C%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%9C%EC%A3%BC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000002",
@@ -2122,9 +2122,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 토평로 170 (토평동)",
+   "tel": "064-732-9009",
+   "telRaw": "0647329009",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2144,8 +2144,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EC%B2%9C%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EA%B2%BD%EC%B2%9C%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B2%BD%EC%B2%9C%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000003",
@@ -2174,9 +2174,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 남원읍 태위로115번길 15 (남원읍)",
+   "tel": "064-764-8254",
+   "telRaw": "0647648254",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2196,8 +2196,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9C%84%EB%AF%B8%EC%97%90%EB%8D%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%9C%84%EB%AF%B8%EC%97%90%EB%8D%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9C%84%EB%AF%B8%EC%97%90%EB%8D%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000004",
@@ -2226,9 +2226,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 대정읍 대한로88번길 78 (대정읍)",
+   "tel": "064-794-2232",
+   "telRaw": "0647942232",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2248,8 +2248,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%A8%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%A8%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%82%A8%EC%A0%9C%EC%A3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000005",
@@ -2278,9 +2278,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 성산읍 일주동로 4254 (성산읍)",
+   "tel": "064-784-2999",
+   "telRaw": "0647842999",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2300,8 +2300,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%82%B0%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%82%B0%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%82%B0%EC%9B%90%EA%B4%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000007",
@@ -2330,9 +2330,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 안덕면 한창로 619 (안덕면)",
+   "tel": "064-792-0361",
+   "telRaw": "0647920361",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2352,8 +2352,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EA%B4%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%8F%99%EA%B4%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%99%EA%B4%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000009",
@@ -2382,9 +2382,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 정방연로 52-8 (토평동)",
+   "tel": "064-733-2587",
+   "telRaw": "0647332587",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2404,8 +2404,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%9C%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%9C%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%9C%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000037",
@@ -2434,9 +2434,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 서호호근로238번길 10 (서호동)",
+   "tel": "064-739-9911",
+   "telRaw": "0647399911",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2456,8 +2456,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%ED%98%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%ED%98%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%ED%98%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000047",
@@ -2486,9 +2486,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 서홍로69번길 129-2 (서홍동)",
+   "tel": "064-763-2456",
+   "telRaw": "0647632456",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2508,8 +2508,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EA%B7%80%EC%9B%90%EA%B4%91%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%EA%B7%80%EC%9B%90%EA%B4%91%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%EA%B7%80%EC%9B%90%EA%B4%91%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000069",
@@ -2538,9 +2538,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 남원읍 자배오름로139번길 157 (남원읍)",
+   "tel": "064-764-3315",
+   "telRaw": "0647643315",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2560,8 +2560,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%B4%20%EC%B9%9C%EA%B5%AC%EA%B0%80%20%EC%82%AC%EB%8A%94%EC%A7%91%20%EC%9E%90%EB%AF%B8%EC%84%B1%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%B4%20%EC%B9%9C%EA%B5%AC%EA%B0%80%20%EC%82%AC%EB%8A%94%EC%A7%91%20%EC%9E%90%EB%AF%B8%EC%84%B1%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%82%B4%20%EC%B9%9C%EA%B5%AC%EA%B0%80%20%EC%82%AC%EB%8A%94%EC%A7%91%20%EC%9E%90%EB%AF%B8%EC%84%B1%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000072",
@@ -2590,9 +2590,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 성산읍 수송로162번길 14 (성산읍)",
+   "tel": "064-782-1930",
+   "telRaw": "0647821930",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2612,8 +2612,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%AF%B8%ED%83%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%AF%B8%ED%83%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%AF%B8%ED%83%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000076",
@@ -2642,9 +2642,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 일주서로728번길 74 (중문동)",
+   "tel": "064-738-2010",
+   "telRaw": "0647382010",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2664,8 +2664,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A4%91%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A4%91%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A4%91%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "15013000077",
@@ -2694,9 +2694,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 상효로 74-8 (상효동)",
+   "tel": "064-767-0925",
+   "telRaw": "0647670925",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2716,8 +2716,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B8%B0%EB%A1%9C%ED%9A%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EA%B8%B0%EB%A1%9C%ED%9A%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B8%B0%EB%A1%9C%ED%9A%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000079",
@@ -2746,9 +2746,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 표선면 번영로3428번길 107 (표선면)",
+   "tel": "064-787-9492",
+   "telRaw": "0647879492",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2768,8 +2768,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%88%EB%8B%B4%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%88%EB%8B%B4%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EB%8B%B4%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000081",
@@ -2798,9 +2798,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 성산읍 고성오조로 15 (성산읍)",
+   "tel": "064-784-0607",
+   "telRaw": "0647840607",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2820,8 +2820,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EB%A7%88%EC%9D%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EB%A7%88%EC%9D%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EB%A7%88%EC%9D%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000094",
@@ -2850,9 +2850,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 대정읍 암반수마농로235번길 31 (대정읍)",
+   "tel": "064-792-1060",
+   "telRaw": "0647921060",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2872,8 +2872,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%ED%99%94%EB%8C%80%EC%A0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%9D%B4%ED%99%94%EB%8C%80%EC%A0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%B4%ED%99%94%EB%8C%80%EC%A0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000100",
@@ -2902,9 +2902,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 배낭골로 81 (상효동)",
+   "tel": "064-732-7607",
+   "telRaw": "0647327607",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2924,8 +2924,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%9A%94%EC%85%89%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%9A%94%EC%85%89%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%9A%94%EC%85%89%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000108",
@@ -2954,9 +2954,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 토평로 172 (토평동)",
+   "tel": "064-733-9005",
+   "telRaw": "0647339005",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2976,8 +2976,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8F%89%EC%95%88%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%8F%89%EC%95%88%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%8F%89%EC%95%88%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000123",
@@ -3006,9 +3006,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 남원읍 일주동로 7166 (남원읍)",
+   "tel": "064-764-7166",
+   "telRaw": "0647647166",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3058,9 +3058,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 대정읍 하모중앙로68번길 5 1층101,102호 (대정읍)",
+   "tel": "064-794-0232",
+   "telRaw": "0647940232",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3080,8 +3080,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%9D%B4%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%B4%ED%99%94%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "15013000141",
@@ -3110,9 +3110,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "제주특별자치도 서귀포시 안덕면 덕수동로 207 (안덕면)",
+   "tel": "064-792-5086",
+   "telRaw": "0647925086",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3132,8 +3132,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%84%EB%A6%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%95%84%EB%A6%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%95%84%EB%A6%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%84%9C%EA%B7%80%ED%8F%AC%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   }
  ]
 }
