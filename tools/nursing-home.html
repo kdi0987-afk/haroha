@@ -416,7 +416,7 @@
 </script>
 <style>
 /* ══════════════════════════════════════════════════════════════════════════
-   하루툴 — 전국 요양원 찾기 v4.21.0 (운영 주체 라벨 투명화·제목 클릭 상세·lite 비용 표기)
+   하루툴 — 전국 요양원 찾기 v4.21.1 (운영 주체 라벨 투명화·제목 클릭 상세·lite 비용 표기)
    · 토큰: --teal #1B4332 / --teal-dark #143526 / --teal-soft #EDF3EF / --teal-border #C8D9CE
      --bg #FAF8F4 / --card #FFFFFF / --line #EAE6DE / --text #1C1917 / --muted #6B6560
    · 라운딩: 카드 16px · 버튼/입력창 12px · 필터 칩 9999px · Pretendard
@@ -679,7 +679,7 @@ h1, .sec-title, .empty-title, .fac-name, .fac-check h4, .nh-sheet-head h2 { font
 
 /* ───────────── 결과 요약 바 + 정렬 드롭다운 (3행) ───────────── */
 .result-bar { margin: 12px 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-/* v4.21.0: 결과 상단 안내(운영 주체 분류 근거·상세 반영 범위) */
+/* v4.21.1: 결과 상단 안내(운영 주체 분류 근거·상세 반영 범위) */
 .result-notes { margin: -4px 0 12px; display: flex; flex-direction: column; gap: 4px; }
 .result-notes[hidden] { display: none !important; }
 .result-note { margin: 0; padding: 8px 10px; border-radius: 10px; font-size: 11.5px; line-height: 1.5; word-break: keep-all; }
@@ -714,7 +714,7 @@ h1, .sec-title, .empty-title, .fac-name, .fac-check h4, .nh-sheet-head h2 { font
 .fac-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
 .fac-title-wrap { min-width: 0; display: flex; align-items: center; gap: 6px; }
 .fac-name { margin: 0; min-width: 0; font-size: 15px; font-weight: 700; line-height: 1.4; letter-spacing: -0.01em; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-/* v4.21.0: 카드 제목 클릭으로 상세 모달 열기 (button · 키보드 Enter/Space 지원) */
+/* v4.21.1: 카드 제목 클릭으로 상세 모달 열기 (button · 키보드 Enter/Space 지원) */
 .fac-name-btn { display: block; max-width: 100%; padding: 0; margin: 0; border: 0; background: none; font: inherit; letter-spacing: inherit; line-height: inherit; color: inherit; text-align: left; cursor: pointer; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .fac-name-btn:hover { color: var(--teal); text-decoration: underline; text-underline-offset: 2px; }
 .fac-name-btn:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; border-radius: 4px; }
@@ -1172,7 +1172,7 @@ table.fee-table tbody tr:last-child td { border-bottom: 0; }
 }
 
 /* ══════════════════════════════════════════════════════════════════════════
-   하루툴 — 전국 요양원 찾기 v4.21.0 · 에디토리얼 리디자인 레이어
+   하루툴 — 전국 요양원 찾기 v4.21.1 · 에디토리얼 리디자인 레이어
    · 캔버스: 웜 아이보리 #FAF8F4 / 카드 #FFFFFF / 잉크 #1C1917 / 보조 #6B6560
    · 포인트: 딥 포레스트 그린 #1B4332 (검색 원형 버튼 · 활성 탭 2px 언더라인 ·
      활성 필터 · 상세 모달 주요 CTA 에만 절제 사용)
@@ -1716,6 +1716,156 @@ header.nh-top {
 
 /* 레거시(구 탭바·검색행) 클래스가 남아도 새 디자인에 영향 없게 */
 #nh .tabs { display: none !important; }
+
+/* ═══════════════════════════════════════════════════════════════════════
+   v4.21.1 카드 레이아웃 수정 (사용자 카드 스크린샷 표시 반영 · 2026-12-24)
+   ① 커버 좌상단 배지 "A등급 · 95.75점" (JS gradeBadgeText)
+   ② 커버에 시설명 이동(줄바꿈 허용) + 본문 상단에 지역명·관심(☆)
+   ③ 상태 라인(● 빈자리 · 대기) 유지
+   ④ 하단 비용·액션 2줄 분리 (비용 + 조건 한 줄 / 상세 보기 + 전화·길찾기)
+   ═══════════════════════════════════════════════════════════════════════ */
+
+/* ② 커버: 시설명(17px Bold · 줄바꿈 허용) + 정원·운영 주체 메타 */
+.fac-cover {
+  height: auto;
+  min-height: 128px;
+  gap: 8px;
+  padding: 14px 16px 12px;
+}
+.fac-cover-main {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.fac-cover .fac-name {
+  flex: 0 0 auto;
+  margin: 0;
+  font-family: var(--font-head);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  word-break: normal;
+  overflow-wrap: anywhere;
+}
+.fac-cover .fac-name-btn {
+  display: inline;
+  max-width: 100%;
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+  text-align: left;
+  word-break: inherit;
+  overflow-wrap: inherit;
+}
+.fac-cover .fac-name-btn:hover { color: var(--forest); text-decoration: underline; text-underline-offset: 3px; }
+.fac-cover-sub .owner-badge {
+  display: inline;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  white-space: nowrap;
+}
+
+/* ② 본문 상단: 지역명(좌) + 관심 ☆(우) — 중복 아이브로우(운영 주체) 삭제 */
+.fac-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-width: 0;
+}
+.fac-topline .fac-eyebrow {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 20px;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+}
+.fac-topline .fac-loc {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--ink-2);
+  white-space: nowrap;
+}
+.fac-topline .fav {
+  flex: 0 0 auto;
+  width: 30px;
+  height: 30px;
+  margin: -6px -8px -6px 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #C9C2B6;
+  font-size: 19px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.fac-topline .fav:hover { color: #D9A93C; background: var(--ivory); }
+.fac-topline .fav[aria-pressed="true"] { color: #C08A2E; }
+.fac-topline .fav:focus-visible { outline: 2px solid var(--forest); outline-offset: 2px; }
+
+/* ④ 하단 비용·액션 2줄 */
+.fac-foot {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: flex-start;
+  gap: 9px;
+  flex-wrap: nowrap;
+}
+.fac-costrow {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  min-width: 0;
+  flex-wrap: nowrap;
+}
+#facList .fac .cost-v {
+  display: inline;
+  flex: 0 0 auto;
+  margin: 0;
+}
+#facList .fac .cost-k {
+  display: inline;
+  flex: 0 1 auto;
+  min-width: 0;
+  margin-top: 0;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.fac-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  flex: 0 0 auto;
+  margin-left: 0;
+}
+.fac-actions .detail-link { margin-right: auto; }
 
 </style>
 
@@ -2508,7 +2658,7 @@ header.nh-top {
 <script id="nh-index" type="application/json">{"regions":{"서울특별시":{"노원구":["seoul-ne.json","seoul.json"],"성북구":["seoul-ne.json","seoul.json"],"중랑구":["seoul-ne.json","seoul.json"],"종로구":"seoul.json","중구":"seoul.json","용산구":"seoul.json","성동구":"seoul.json","광진구":"seoul.json","동대문구":"seoul.json","강북구":"seoul.json","도봉구":"seoul.json","은평구":"seoul.json","서대문구":"seoul.json","마포구":"seoul.json","양천구":"seoul.json","강서구":"seoul.json","구로구":"seoul.json","금천구":"seoul.json","영등포구":"seoul.json","동작구":"seoul.json","관악구":"seoul.json","서초구":"seoul.json","강남구":"seoul.json","송파구":"seoul.json","강동구":"seoul.json"},"부산광역시":{"중구":"busan.json","서구":"busan.json","동구":"busan.json","영도구":"busan.json","부산진구":"busan.json","동래구":"busan.json","남구":"busan.json","북구":"busan.json","해운대구":"busan.json","사하구":"busan.json","금정구":"busan.json","강서구":"busan.json","연제구":"busan.json","수영구":"busan.json","사상구":"busan.json","기장군":"busan.json"},"충청북도":{"청주시":"chungbuk.json","충주시":"chungbuk.json","제천시":"chungbuk.json","보은군":"chungbuk.json","옥천군":"chungbuk.json","영동군":"chungbuk.json","증평군":"chungbuk.json","진천군":"chungbuk.json","괴산군":"chungbuk.json","음성군":"chungbuk.json","단양군":"chungbuk.json"},"충청남도":{"천안시":"chungnam.json","공주시":"chungnam.json","보령시":"chungnam.json","아산시":"chungnam.json","서산시":"chungnam.json","논산시":"chungnam.json","계룡시":"chungnam.json","당진시":"chungnam.json","금산군":"chungnam.json","부여군":"chungnam.json","서천군":"chungnam.json","청양군":"chungnam.json","홍성군":"chungnam.json","예산군":"chungnam.json","태안군":"chungnam.json"},"대구광역시":{"중구":"daegu.json","동구":"daegu.json","서구":"daegu.json","남구":"daegu.json","북구":"daegu.json","수성구":"daegu.json","달서구":"daegu.json","달성군":"daegu.json","군위군":"daegu.json"},"대전광역시":{"동구":"daejeon.json","중구":"daejeon.json","서구":"daejeon.json","유성구":"daejeon.json","대덕구":"daejeon.json"},"강원특별자치도":{"춘천시":"gangwon.json","원주시":"gangwon.json","강릉시":"gangwon.json","동해시":"gangwon.json","태백시":"gangwon.json","속초시":"gangwon.json","삼척시":"gangwon.json","홍천군":"gangwon.json","횡성군":"gangwon.json","영월군":"gangwon.json","평창군":"gangwon.json","정선군":"gangwon.json","철원군":"gangwon.json","화천군":"gangwon.json","양구군":"gangwon.json","인제군":"gangwon.json","고성군":"gangwon.json","양양군":"gangwon.json"},"경상북도":{"포항시":"gyeongbuk.json","경주시":"gyeongbuk.json","김천시":"gyeongbuk.json","안동시":"gyeongbuk.json","구미시":"gyeongbuk.json","영주시":"gyeongbuk.json","영천시":"gyeongbuk.json","상주시":"gyeongbuk.json","문경시":"gyeongbuk.json","경산시":"gyeongbuk.json","의성군":"gyeongbuk.json","청송군":"gyeongbuk.json","영양군":"gyeongbuk.json","영덕군":"gyeongbuk.json","청도군":"gyeongbuk.json","고령군":"gyeongbuk.json","성주군":"gyeongbuk.json","칠곡군":"gyeongbuk.json","예천군":"gyeongbuk.json","봉화군":"gyeongbuk.json","울진군":"gyeongbuk.json","울릉군":"gyeongbuk.json"},"경기도":{"수원시":"gyeonggi.json","성남시":"gyeonggi.json","의정부시":"gyeonggi.json","안양시":"gyeonggi.json","부천시":"gyeonggi.json","광명시":"gyeonggi.json","평택시":"gyeonggi.json","동두천시":"gyeonggi.json","안산시":"gyeonggi.json","고양시":"gyeonggi.json","과천시":"gyeonggi.json","구리시":"gyeonggi.json","남양주시":"gyeonggi.json","오산시":"gyeonggi.json","시흥시":"gyeonggi.json","군포시":"gyeonggi.json","의왕시":"gyeonggi.json","하남시":"gyeonggi.json","용인시":"gyeonggi.json","파주시":"gyeonggi.json","이천시":"gyeonggi.json","안성시":"gyeonggi.json","김포시":"gyeonggi.json","화성시":"gyeonggi.json","광주시":"gyeonggi.json","양주시":"gyeonggi.json","포천시":"gyeonggi.json","여주시":"gyeonggi.json","연천군":"gyeonggi.json","가평군":"gyeonggi.json","양평군":"gyeonggi.json"},"경상남도":{"창원시":"gyeongnam.json","진주시":"gyeongnam.json","통영시":"gyeongnam.json","사천시":"gyeongnam.json","김해시":"gyeongnam.json","밀양시":"gyeongnam.json","거제시":"gyeongnam.json","양산시":"gyeongnam.json","의령군":"gyeongnam.json","함안군":"gyeongnam.json","창녕군":"gyeongnam.json","고성군":"gyeongnam.json","남해군":"gyeongnam.json","하동군":"gyeongnam.json","산청군":"gyeongnam.json","함양군":"gyeongnam.json","거창군":"gyeongnam.json","합천군":"gyeongnam.json"},"인천광역시":{"제물포구":"incheon.json","영종구":"incheon.json","미추홀구":"incheon.json","연수구":"incheon.json","남동구":"incheon.json","부평구":"incheon.json","계양구":"incheon.json","서해구":"incheon.json","검단구":"incheon.json","강화군":"incheon.json","옹진군":"incheon.json"},"제주특별자치도":{"제주시":"jeju.json","서귀포시":"jeju.json"},"전북특별자치도":{"전주시":"jeonbuk.json","군산시":"jeonbuk.json","익산시":"jeonbuk.json","정읍시":"jeonbuk.json","남원시":"jeonbuk.json","김제시":"jeonbuk.json","완주군":"jeonbuk.json","진안군":"jeonbuk.json","무주군":"jeonbuk.json","장수군":"jeonbuk.json","임실군":"jeonbuk.json","순창군":"jeonbuk.json","고창군":"jeonbuk.json","부안군":"jeonbuk.json"},"전남광주통합특별시":{"목포시":"jeonnam-gwangju.json","여수시":"jeonnam-gwangju.json","순천시":"jeonnam-gwangju.json","나주시":"jeonnam-gwangju.json","광양시":"jeonnam-gwangju.json","동구":"jeonnam-gwangju.json","서구":"jeonnam-gwangju.json","남구":"jeonnam-gwangju.json","북구":"jeonnam-gwangju.json","광산구":"jeonnam-gwangju.json","담양군":"jeonnam-gwangju.json","곡성군":"jeonnam-gwangju.json","구례군":"jeonnam-gwangju.json","고흥군":"jeonnam-gwangju.json","보성군":"jeonnam-gwangju.json","화순군":"jeonnam-gwangju.json","장흥군":"jeonnam-gwangju.json","강진군":"jeonnam-gwangju.json","해남군":"jeonnam-gwangju.json","영암군":"jeonnam-gwangju.json","무안군":"jeonnam-gwangju.json","함평군":"jeonnam-gwangju.json","영광군":"jeonnam-gwangju.json","장성군":"jeonnam-gwangju.json","완도군":"jeonnam-gwangju.json","진도군":"jeonnam-gwangju.json","신안군":"jeonnam-gwangju.json"},"세종특별자치시":{"세종특별자치시":"sejong.json"},"울산광역시":{"중구":"ulsan.json","남구":"ulsan.json","동구":"ulsan.json","북구":"ulsan.json","울주군":"ulsan.json"}},"totalCount":4951,"detail":{"status":"approved_not_merged","detailedCount":16,"totalCount":4951,"note":"시설별 상세조회 서비스(15058856) 승인 확인(2026-12-24) · 전국 상세 보강 전(현재 16곳)"},"ownerCounts":{"basis":"시설명 표기 기준 자동 분류(공단 목록에 설립구분 없음 · 15058856 상세 연동 전)","total":{"count":4951,"public":66,"corp":54,"check":4831},"bySido":{"서울특별시":{"count":259,"public":24,"corp":2,"check":233},"부산광역시":{"count":110,"public":0,"corp":2,"check":108},"충청북도":{"count":246,"public":6,"corp":3,"check":237},"충청남도":{"count":268,"public":4,"corp":3,"check":261},"대구광역시":{"count":175,"public":0,"corp":3,"check":172},"대전광역시":{"count":120,"public":1,"corp":2,"check":117},"강원특별자치도":{"count":249,"public":5,"corp":2,"check":242},"경상북도":{"count":345,"public":2,"corp":5,"check":338},"경기도":{"count":1786,"public":9,"corp":22,"check":1755},"경상남도":{"count":247,"public":3,"corp":4,"check":240},"인천광역시":{"count":437,"public":3,"corp":3,"check":431},"제주특별자치도":{"count":60,"public":2,"corp":0,"check":58},"전북특별자치도":{"count":200,"public":2,"corp":0,"check":198},"전남광주통합특별시":{"count":368,"public":3,"corp":3,"check":362},"세종특별자치시":{"count":24,"public":1,"corp":0,"check":23},"울산광역시":{"count":57,"public":1,"corp":0,"check":56}}},"basis":{"grade":"2025년 정기평가","count":"2026년 12월 공단 신고값"},"updated":"2026-12-23"}</script>
 <script id="nh-seed" type="application/json">{"meta":{"file":"seoul-ne.json","sido":"서울특별시","sidoCode":"11","districts":["노원구","성북구","중랑구"],"districtCodes":{"노원구":"350","성북구":"290","중랑구":"260"},"updated":"2026-12-23","count":16,"gradeBasis":"2025년 정기평가","countBasis":"2026년 12월 공단 신고값","source":"국민건강보험공단 장기요양기관 시설별 상세·신고값(2026-12) + 각 시설 공개 자료(요양24·구글 후기) 정리","note":"정원·현원·대기·성별 인원은 공단 신고값이며, 방문 전 전화로 최신 자리를 확인하세요.","curated":true,"detailCount":16},"items":[{"id":"junggye","name":"시립중계노인전문요양원","sido":"서울특별시","gu":"노원구","dong":"중계동","grade":"A","gradeText":"A 95.75","cap":230,"cur":199,"vac":31,"wait":431,"sexM":46,"sexF":153,"sexMWait":190,"sexFWait":241,"sexNote":"","dementia":false,"mealMonth":405000,"reason":"서울형 좋은돌봄 인증 · 프로그램 15개 · 2.1:1 인력. 다만 대기 431명","addr":"서울 노원구 섬밭로 313","tel":"02-3399-7500","telRaw":"0233997500","telNote":"입소 문의 02-3399-7524","transit":"7호선 중계역 방면 버스(1135·1137·1139·1140 등)","rooms":"3인실 2 · 4인실 63 (1·2인실 없음)","care":"프로그램 15개(미술·음악·인지·활력건강교실 등), 요양보호사 96~97명(1인당 2.1명), 간호사 11·간호조무사 6·물리치료사 3·영양사 1·조리원 9","meal":"식사 3,900원×3 + 간식 900원×2 = 하루 13,500원 (이미용 무료)","review":"요양24 4.5(4건) · 구글 6건 대체로 긍정","note":"2021 E → 2025 A로 회복. 2026 전문요양실 선정. 대기가 매우 길어 입소신청 후 순번을 확인해야 합니다.","site":"https://sgwc.or.kr/","siteLabel":"홈페이지","lat":"37.643221","lng":"127.061626","parking":false,"station":false,"alerts":["대기 431명(남 190명) — 바로 입소 불가, 입소신청 후 순번 확인","치매전담실 없음 — 치매·배회 대응 방식 확인","4인실 위주·1·2인실 없음 — 병실 선택 폭 확인","입소 문의는 별도 번호(02-3399-7524) 사용"],"googleUrl":"https://maps.google.com/?cid=8579534951573141125&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=%EC%8B%9C%EB%A6%BD%EC%A4%91%EA%B3%84%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%84%AC%EB%B0%AD%EB%A1%9C%20313","naverUrl":"https://map.naver.com/p/search/%EC%8B%9C%EB%A6%BD%EC%A4%91%EA%B3%84%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%A4%91%EA%B3%84%EB%8F%99","code":"11135000011","kind":"A03","designated":"2008-05-29","reported":"2008-05-29","ownerType":"public","ownerLabel":"지자체"},{"id":"hagye","name":"구립하계실버센터","sido":"서울특별시","gu":"노원구","dong":"하계동","grade":"A","gradeText":"A 95.81","cap":80,"cur":76,"vac":4,"wait":146,"sexM":6,"sexF":70,"sexMWait":67,"sexFWait":79,"sexNote":"","dementia":false,"mealMonth":369000,"reason":"2회 연속 A · 서비스제공 98점 · 후기 4.6. 4인실뿐이고 대기 146명","addr":"서울 노원구 한글비석로 4","tel":"02-975-9555","telRaw":"029759555","telNote":"","transit":"구립 시설 — 입소 우선순위(노원구민 등) 확인 필요","rooms":"4인실 20실 (1·2·3인실 없음)","care":"프로그램 3개(인지 주5회·여가 주3회·신체기능 주2회), 요양보호사 36명(1인당 2.1명), 간호사 3·물리치료사 1","meal":"식사 3,600원×3 + 간식 1,500원 = 하루 12,300원 (이미용 3,000원/월)","review":"요양24 4.6(9건; 친절 4.6·식사 4.3·환경 4.1)","note":"2026 서울형 좋은돌봄 인증. 공단 신고에 영양사·조리원이 없어 급식 운영 방식을 확인하세요.","site":"http://www.hagyesilver.or.kr/","siteLabel":"홈페이지","lat":"37.633195","lng":"127.064209","parking":false,"station":false,"alerts":["대기 146명(남 67명) — 대기 순번·예상 기간 확인","4인실만 운영 — 상급침실 선택 가능 여부 확인","치매전담실 없음 — 치매·배회 대응 방식 확인","공단 신고에 영양사·조리원 없음 — 급식 운영 방식 확인","구립 시설 — 입소 우선순위(노원구민 등) 확인"],"googleUrl":"https://maps.google.com/?cid=3686601317457537080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=%EA%B5%AC%EB%A6%BD%ED%95%98%EA%B3%84%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%ED%95%9C%EA%B8%80%EB%B9%84%EC%84%9D%EB%A1%9C%204","naverUrl":"https://map.naver.com/p/search/%EA%B5%AC%EB%A6%BD%ED%95%98%EA%B3%84%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%ED%95%98%EA%B3%84%EB%8F%99","code":"11135000016","kind":"A03","designated":"2008-06-04","reported":"2007-11-05","ownerType":"public","ownerLabel":"지자체"},{"id":"sanggye","name":"상계요양원","sido":"서울특별시","gu":"노원구","dong":"상계동","grade":"A","gradeText":"A 93.60","cap":82,"cur":82,"vac":0,"wait":11,"sexM":16,"sexF":66,"sexMWait":6,"sexFWait":5,"sexNote":"","dementia":false,"mealMonth":555000,"reason":"식재료비가 높은 편 · 수락산 옆 단독건물 · 후기 양호. 현재 만실","addr":"서울 노원구 동일로242바길 27","tel":"02-931-3376","telRaw":"029313376","telNote":"","transit":"수락산 자락 산책로 · 상계백병원·을지병원 약 15분 · 자체 주차","rooms":"1인실 1 · 2인실 1 · 3인실 2 · 4인실 19","care":"프로그램 7개(인지·산책·노래·웃음치료·신체기능), 요양보호사 40명(1인당 2.1명), 간호사 1·간호조무사 3·물리치료사 1","meal":"식사 5,300원×3 + 간식 1,300원×2 = 하루 18,500원","review":"요양24 4.0(3건) · 네이버 4.15(15건, 2024년 자료) · 구글 5.0(2건)","note":"만실·대기 11명. 식비가 높아 월 부담이 큰 편입니다. 서울시 실내공기 우수시설.","site":"http://www.sanggyecare.com/","siteLabel":"홈페이지","lat":"37.674275","lng":"127.061189","parking":true,"station":false,"alerts":["만실·대기 11명(남 6명) — 대기 순번 확인","식비가 높은 편(하루 18,500원) — 월 총액 재확인","치매전담실 없음 — 치매·배회 대응 방식 확인","공단 신고에 영양사·조리원 없음 — 급식 운영 방식 확인"],"googleUrl":"https://maps.google.com/?cid=13850326993022134105&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=%EC%83%81%EA%B3%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EB%8F%99%EC%9D%BC%EB%A1%9C242%EB%B0%94%EA%B8%B8%2027","naverUrl":"https://map.naver.com/p/search/%EC%83%81%EA%B3%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99","code":"11135000400","kind":"A03","designated":"2017-06-13","reported":"2017-06-13","ownerType":"check","ownerLabel":"상세 확인"},{"id":"gil","name":"길요양원","sido":"서울특별시","gu":"노원구","dong":"중계동","grade":"A","gradeText":"A 91.20","cap":80,"cur":79,"vac":1,"wait":4,"sexM":16,"sexF":63,"sexMWait":null,"sexFWait":null,"sexNote":"성별 현원은 12-22 공단 신고 기준(남 16·여 63), 현재 대기 4명의 성별 구분은 전화 확인","dementia":false,"mealMonth":408000,"reason":"프로그램 17개 · 식사 후기 4.8 · 물리·작업치료사와 영양사 배치","addr":"서울 노원구 한글비석로15길 48 4·5층","tel":"02-939-6993","telRaw":"029396993","telNote":"","transit":"상계역 3번 출구 약 700m(현대종합상가 4·5층, 지하주차장)","rooms":"2인실 1 · 3인실 6 · 4인실 15 (상가 건물)","care":"프로그램 17개(실버체조·힘뇌체조·볼링·미술치료 등), 요양보호사 39명(1인당 2.0명), 물리치료사 1·작업치료사 1·영양사 1·조리원 4","meal":"식사 4,000원×3 + 간식 1,600원 = 하루 13,600원","review":"요양24 4.5(6건; 식사 4.8·환경 4.5·친절 4.2)","note":"2026-12-23 공단 조회 기준 현원 79·잔여 1·대기 4. 상가 4·5층이라 마당·산책로는 없습니다.","site":"https://blog.naver.com/kil6993","siteLabel":"공식 블로그","lat":"37.656307","lng":"127.073442","parking":true,"station":true,"alerts":["잔여 1·대기 4명 — 빈자리의 성별·바로 입소 가능일 확인","상가 4·5층 — 엘리베이터·산책 동선 확인","치매전담실 없음 — 치매·배회 대응 방식 확인","마당·산책로 없음 — 외부 활동 프로그램 확인"],"googleUrl":"https://maps.google.com/?cid=3798267053592265980&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=%EA%B8%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%ED%95%9C%EA%B8%80%EB%B9%84%EC%84%9D%EB%A1%9C15%EA%B8%B8%2048%204%C2%B75%EC%B8%B5","naverUrl":"https://map.naver.com/p/search/%EA%B8%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%A4%91%EA%B3%84%EB%8F%99","code":"11135000273","kind":"A03","designated":"2013-10-07","reported":"2013-10-04","ownerType":"check","ownerLabel":"상세 확인"},{"id":"sungshin","name":"성신노인요양원","sido":"서울특별시","gu":"성북구","dong":"동소문동","grade":"A","gradeText":"A 93.72","cap":49,"cur":36,"vac":13,"wait":0,"sexM":5,"sexF":31,"sexMWait":0,"sexFWait":0,"sexNote":"","dementia":false,"mealMonth":636000,"reason":"빈자리 13·대기 0인 A등급. 식비가 높아 월 90만 원대","addr":"서울 성북구 동소문로13나길 110","tel":"02-929-8538","telRaw":"029298538","telNote":"","transit":"4호선 성신여대입구역 6번 출구","rooms":"1인실 2 · 2인실 4 · 3인실 5 · 4인실 6","care":"프로그램 6개, 요양보호사 20~21명(1인당 1.8명), 작업치료사 1·간호조무사 2·조리원 2 (영양사 없음)","meal":"식사 6,000원×3 + 간식 1,600원×2 = 하루 21,200원(월 63.6만 원)","review":"요양24 4.4(11건; 식사 4.4·친절 4.2) · 구글 5.0(2건)","note":"1·2인실 상급침실료 별도(하루 6,666~13,333원). 빈자리의 성별·병실은 전화 확인이 필요합니다.","site":"https://www.sungshinnursing.com/","siteLabel":"홈페이지","lat":"37.596146","lng":"127.015016","parking":false,"station":false,"alerts":["식비가 높은 편(하루 21,200원) — 월 총액 재확인","1·2인실은 상급침실료 별도 — 다인실 선택 가능 여부 확인","치매전담실 없음 — 치매·배회 대응 방식 확인","공단 신고에 영양사 없음 — 급식 운영 방식 확인"],"googleUrl":"https://maps.google.com/?cid=11790856985656122275&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=%EC%84%B1%EC%8B%A0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EB%8F%99%EC%86%8C%EB%AC%B8%EB%A1%9C13%EB%82%98%EA%B8%B8%20110","naverUrl":"https://map.naver.com/p/search/%EC%84%B1%EC%8B%A0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EB%8F%99%EC%86%8C%EB%AC%B8%EB%8F%99","code":"11129000149","kind":"A03","designated":"2012-09-21","reported":"2012-09-21","ownerType":"check","ownerLabel":"상세 확인"},{"id":"jungnang","name":"서울시립중랑노인전문요양원","sido":"서울특별시","gu":"중랑구","dong":"망우동","grade":"A","gradeText":"A 92.25","cap":226,"cur":226,"vac":0,"wait":410,"sexM":28,"sexF":198,"sexMWait":160,"sexFWait":250,"sexNote":"치매전담실 남 3·여 29 포함. 일반실 대기 남 160·여 250","dementia":true,"mealMonth":372000,"reason":"4개구 A등급 중 유일한 치매전담실(32명) · 서울형 좋은돌봄 인증","addr":"서울 중랑구 양원역로 38","tel":"02-437-0144","telRaw":"024370144","telNote":"입소 내선 703·704","transit":"일반실 194 + 치매전담실 2실 32명(2층 여 16 / 3층 남 4·여 12)","rooms":"일반 4인실 32실 · 치매전담실 가형 2실 32명","care":"치매전담 2:1 인력, 현실인식훈련·운동요법 주7회, 일반 프로그램 15개, 물리·작업치료실, 옥상 산책로·텃밭","meal":"일반실 월 37.2만 원(식사 279,000 + 간식 93,000). 치매전담실은 2026년 가형 1일 89,400원 별도","review":"요양24 4.8(5건; 프로그램 4.7·비용 4.6) · 구글 4.0(10건)","note":"치매전담실은 개인별장기요양이용계획서에 ‘노인요양시설 내 치매전담실’ 표기가 있어야 합니다. 일반실 대기 410명.","site":"https://www.jns-center.or.kr/","siteLabel":"홈페이지","lat":"37.604588","lng":"127.107317","parking":true,"station":false,"alerts":["일반실 대기 410명 — 대기 순번·예상 기간 확인","치매전담실은 계획서에 ‘노인요양시설 내 치매전담실’ 표기 필요","치매전담실 남 3명·여 29명 — 남성 전담실 자리·대기 별도 확인","상주 의사 없음·외래 진료는 보호자 동행(기관 안내)"],"costNote":"일반실 기준. 치매전담실은 별도 수가(2026년 가형 3~5등급 1일 89,400원): 일반 20% 약 94.9만 원 / 감경 12% 약 73.4만 원(비급여 41.25만 원 포함)","googleUrl":"https://maps.google.com/?cid=1365485674589752075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%A6%BD%EC%A4%91%EB%9E%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EC%96%91%EC%9B%90%EC%97%AD%EB%A1%9C%2038","naverUrl":"https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EC%8B%9C%EB%A6%BD%EC%A4%91%EB%9E%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EB%A7%9D%EC%9A%B0%EB%8F%99","code":"11126000271","kind":"A03","designated":"2015-03-01","reported":"2015-03-01","ownerType":"public","ownerLabel":"지자체"},{"id":"kkot","name":"서울꽃동네신내노인요양원","sido":"서울특별시","gu":"중랑구","dong":"신내동","grade":"A","gradeText":"A 91.85","cap":200,"cur":168,"vac":32,"wait":74,"sexM":17,"sexF":151,"sexMWait":37,"sexFWait":37,"sexNote":"","dementia":false,"mealMonth":483000,"reason":"서울형 좋은돌봄 인증 · 빈자리 32 · 2인실 31실","addr":"서울 중랑구 신내로 194","tel":"02-490-2600","telRaw":"024902600","telNote":"","transit":"예수의 꽃동네 유지재단(천주교) 운영","rooms":"2인실 31 · 3인실 19 · 4인실 31 (1인실 없음)","care":"프로그램 8개(한지공예·원예·음악·미술·생활체조 등), 요양보호사 81명(1인당 2.1명), 간호사 3·간호조무사 10·물리치료사 2","meal":"식재료비 하루 16,100원 (공단 신고가 ‘1식/일’로 표기돼 단위 확인 필요)","review":"요양24 4.1(9건) · 구글 5.0(4건)","note":"1·2인실 상급침실료 13,000원/일. 대기 74명.","site":"http://www.sinkflower.or.kr/","siteLabel":"홈페이지","lat":"37.616170","lng":"127.094985","parking":false,"station":false,"alerts":["대기 74명(남 37명) — 대기 순번 확인","식재료비 신고 단위 불명확(하루 16,100원) — 1끼·하루 기준 확인","1인실 없음·1·2인실 상급침실료 13,000원/일","치매전담실 없음 — 치매·배회 대응 방식 확인"],"googleUrl":"https://maps.google.com/?cid=13437313253838357881&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%EA%BD%83%EB%8F%99%EB%84%A4%EC%8B%A0%EB%82%B4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EC%8B%A0%EB%82%B4%EB%A1%9C%20194","naverUrl":"https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EA%BD%83%EB%8F%99%EB%84%A4%EC%8B%A0%EB%82%B4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EC%8B%A0%EB%82%B4%EB%8F%99","code":"11126000011","kind":"A03","designated":"2008-06-23","reported":"2001-05-11","ownerType":"check","ownerLabel":"상세 확인"},{"id":"bumo","name":"부모섬김노인요양원","sido":"서울특별시","gu":"성북구","dong":"하월곡동","grade":"A","gradeText":"A 98.59","cap":29,"cur":27,"vac":2,"wait":1,"sexM":7,"sexF":20,"sexMWait":0,"sexFWait":1,"sexNote":"","dementia":false,"mealMonth":549000,"reason":"성북 1위·서울 2위 평가점수(수급자존중·서비스제공 100점), 소규모","addr":"서울 성북구 오패산로 98 로만프라자 3층","tel":"02-941-8890","telRaw":"029418890","telNote":"","transit":"미아사거리역 약 560m · 로만프라자 3층 · 주차 가능","rooms":"2인실 3 · 4인실 6 (1인실 없음)","care":"프로그램 4개(치매예방 주3회·맨손체조·신체기능·여가), 요양보호사 13명(1인당 2.2명) · 물리·작업치료사 신고 없음","meal":"식사 5,100원×3 + 간식 3,000원 = 하루 18,300원(월 54.9만 원)","review":"요양24 4.1(7건; 식사 4.0·친절 3.7·환경 3.4)","note":"2인실 상급침실료 10,000원/일. 소규모(29명)라 병실·프로그램 선택 폭이 좁습니다.","site":"https://blog.naver.com/ys144171","siteLabel":"공식 블로그","lat":"37.610808","lng":"127.035685","parking":true,"station":true,"alerts":["소규모 29명 — 병실·프로그램 선택 폭 확인","공단 신고에 물리·작업치료사 없음 — 재활 프로그램 운영 확인","2인실 상급침실료 10,000원/일 — 4인실 선택 가능 여부 확인","치매전담실 없음 — 치매·배회 대응 방식 확인"],"googleUrl":"https://maps.google.com/?cid=807792341448052073&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=%EB%B6%80%EB%AA%A8%EC%84%AC%EA%B9%80%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%98%A4%ED%8C%A8%EC%82%B0%EB%A1%9C%2098%20%EB%A1%9C%EB%A7%8C%ED%94%84%EB%9D%BC%EC%9E%90%203%EC%B8%B5","naverUrl":"https://map.naver.com/p/search/%EB%B6%80%EB%AA%A8%EC%84%AC%EA%B9%80%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%ED%95%98%EC%9B%94%EA%B3%A1%EB%8F%99","code":"11129000104","kind":"A03","designated":"2010-03-01","reported":"2010-03-01","ownerType":"check","ownerLabel":"상세 확인"},{"id":"yurin","name":"유린원광노인요양원","sido":"서울특별시","gu":"중랑구","dong":"신내동","grade":"A","gradeText":"A 92.00","cap":87,"cur":87,"vac":0,"wait":20,"sexM":9,"sexF":78,"sexMWait":10,"sexFWait":10,"sexNote":"","dementia":false,"mealMonth":367200,"reason":"서울형 좋은돌봄 인증 · 프로그램 17개 · 후기 4.4. 현재 만실","addr":"서울 중랑구 신내로 56(원광장애인종합복지관 건물 안)","tel":"02-438-4092","telRaw":"024384092","telNote":"","transit":"사회복지법인 유린보은동산 운영 · 협약병원 녹색병원","rooms":"2인실 12 · 4인실 16","care":"프로그램 17개(실버필라테스·물리치료 주5회·미술·음악·사운드테라피 등), 요양보호사 40명(1인당 2.2명)·영양사 1·조리원 4","meal":"식사 4,080원×3 = 하루 12,240원(월 36.7만 원)","review":"요양24 4.4(12건; 비용 4.4·친절 4.3·프로그램 4.3)","note":"2021 C → 2025 A(2단계 상승). 상급침실 10,000원/일. 대기 20명.","site":"http://www.yurinsc.or.kr/","siteLabel":"홈페이지","lat":"37.604163","lng":"127.096064","parking":false,"station":false,"alerts":["만실·대기 20명(남 10명) — 대기 순번 확인","상급침실 10,000원/일 — 다인실 선택 가능 여부 확인","치매전담실 없음 — 치매·배회 대응 방식 확인"],"googleUrl":"https://maps.google.com/?cid=16475259148708750848&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=%EC%9C%A0%EB%A6%B0%EC%9B%90%EA%B4%91%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EC%8B%A0%EB%82%B4%EB%A1%9C%2056%28%EC%9B%90%EA%B4%91%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%A2%85%ED%95%A9%EB%B3%B5%EC%A7%80%EA%B4%80%20%EA%B1%B4%EB%AC%BC%20%EC%95%88%29","naverUrl":"https://map.naver.com/p/search/%EC%9C%A0%EB%A6%B0%EC%9B%90%EA%B4%91%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%A4%91%EB%9E%91%EA%B5%AC%20%EC%8B%A0%EB%82%B4%EB%8F%99","code":"11126000111","kind":"A03","designated":"2010-03-01","reported":"2010-03-01","ownerType":"check","ownerLabel":"상세 확인"},{"id":"jingak","name":"진각노인요양센터","sido":"서울특별시","gu":"성북구","dong":"하월곡동","grade":"A","gradeText":"A 90.63","cap":120,"cur":120,"vac":0,"wait":79,"sexM":30,"sexF":90,"sexMWait":35,"sexFWait":44,"sexNote":"","dementia":false,"mealMonth":339000,"reason":"수록 시설 중 최저 비용 · 프로그램 15개(치매예방·재활) · 후기 4.7. 만실","addr":"서울 성북구 화랑로13길 17(진각복지센터)","tel":"02-942-0194","telRaw":"029420194","telNote":"","transit":"사회복지법인 진각복지재단 운영 · 협약병원 서울의료원","rooms":"4인실 32실뿐","care":"프로그램 15개(경증치매예방·중증치매재활 개인/그룹·물리치료·작업치료), 요양보호사 60명(1인당 2.0명)·작업치료사 2·물리치료사 1","meal":"식사 3,500원×3 + 간식 800원 = 하루 11,300원(월 33.9만 원)","review":"요양24 4.7(3건; 환경 5.0·비용 4.7·프로그램 3.0)","note":"만실·대기 79명. 공단에 등록된 홈페이지(jgocenter.or.kr)는 현재 접속되지 않습니다.","site":null,"siteLabel":"홈페이지 접속 불가","lat":"37.605226","lng":"127.041129","parking":false,"station":false,"alerts":["만실·대기 79명(남 35명) — 대기 순번·예상 기간 확인","4인실만 운영 — 상급침실 선택 가능 여부 확인","치매전담실 없음 — 치매·배회 대응 방식 확인","홈페이지 접속 불가 — 공단 기관검색으로 최신 정보 확인"],"googleUrl":"https://maps.google.com/?cid=14809990989986068274&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=%EC%A7%84%EA%B0%81%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%ED%99%94%EB%9E%91%EB%A1%9C13%EA%B8%B8%2017%28%EC%A7%84%EA%B0%81%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%29","naverUrl":"https://map.naver.com/p/search/%EC%A7%84%EA%B0%81%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%ED%95%98%EC%9B%94%EA%B3%A1%EB%8F%99","code":"11129000078","kind":"A03","designated":"2009-09-18","reported":"2009-09-18","ownerType":"check","ownerLabel":"상세 확인"},{"id":"youngki","name":"영기노인요양원","sido":"서울특별시","gu":"노원구","dong":"상계동","grade":"B","gradeText":"B 86.63","cap":83,"cur":38,"vac":45,"wait":0,"sexM":6,"sexF":32,"sexMWait":0,"sexFWait":0,"sexNote":"","dementia":false,"mealMonth":402000,"reason":"공단 등록상 빈자리 45로 가장 여유 · 수락산역 도보 5분","addr":"서울 노원구 동일로248길 30","tel":"02-939-8111","telRaw":"029398111","telNote":"","transit":"7호선 수락산역 1번 출구 도보 5분","rooms":"상세 병실은 전화 확인","care":"요양보호사 20명(1인당 약 1.9명), 프로그램 12개","meal":"식사 3,800원×3 + 간식 2,000원 = 하루 13,400원","review":"요양24 4.1(8건)","note":"2021 E → 2025 B로 개선. 공단에 등록된 홈페이지(youngki.net)는 현재 접속되지 않습니다.","site":null,"siteLabel":"홈페이지 접속 불가","lat":"37.680522","lng":"127.056848","parking":false,"station":true,"alerts":["등록 빈자리 45명 — 실제 빈자리와 남·여 병실 자리 확인","요양보호사 1인당 약 1.9명으로 낮은 편 — 야간 근무 인원 확인","치매전담실 없음 — 치매·배회 대응 방식 확인","홈페이지 접속 불가 — 공단 기관검색으로 최신 정보 확인"],"googleUrl":"https://maps.google.com/?cid=15380677230666834950&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=%EC%98%81%EA%B8%B0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EB%8F%99%EC%9D%BC%EB%A1%9C248%EA%B8%B8%2030","naverUrl":"https://map.naver.com/p/search/%EC%98%81%EA%B8%B0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99","code":"11135000020","kind":"A03","designated":"2008-06-10","reported":"2005-03-03","ownerType":"check","ownerLabel":"상세 확인"},{"id":"neulsarang","name":"늘사랑실버센터","sido":"서울특별시","gu":"노원구","dong":"상계동","grade":"B","gradeText":"B 88.57","cap":80,"cur":79,"vac":1,"wait":0,"sexM":15,"sexF":64,"sexMWait":0,"sexFWait":0,"sexNote":"","dementia":false,"mealMonth":409500,"reason":"상계역 도보 5분 · 작업치료사·영양사·조리원 4명 · 후기 4.7","addr":"서울 노원구 한글비석로 444 4·5층","tel":"02-932-0033","telRaw":"029320033","telNote":"","transit":"4호선 상계역 2번 출구 도보 5분","rooms":"2인실 2 · 4인실 16","care":"프로그램 12개, 요양보호사 37명·작업치료사 1·영양사 1·조리원 4","meal":"식대 포함 월 예상(감경 12%) 약 70.3만 원 기준","review":"요양24 4.7(3건)","note":"빈자리 1. 공단 등록 홈페이지(elsc.co.kr)는 해외 접속 차단 등으로 자동 확인이 안 될 수 있습니다.","site":"http://www.elsc.co.kr/","siteLabel":"홈페이지","lat":"37.663589","lng":"127.068519","parking":false,"station":true,"alerts":["빈자리 1명 — 바로 입소 가능한 자리인지 확인","치매전담실 없음 — 치매·배회 대응 방식 확인"],"googleUrl":"https://www.google.com/maps/search/?api=1&query=%EB%8A%98%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%ED%95%9C%EA%B8%80%EB%B9%84%EC%84%9D%EB%A1%9C%20444%204%C2%B75%EC%B8%B5","kakaoUrl":"https://place.map.kakao.com/12958117","naverUrl":"https://map.naver.com/p/search/%EB%8A%98%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99","code":"11135000188","kind":"A03","designated":"2010-07-26","reported":"2010-07-26","ownerType":"check","ownerLabel":"상세 확인"},{"id":"aplushappy","name":"A+행복한그린요양원","sido":"서울특별시","gu":"노원구","dong":"상계동","grade":"B","gradeText":"B 87.37","cap":20,"cur":11,"vac":9,"wait":0,"sexM":3,"sexF":8,"sexMWait":0,"sexFWait":0,"sexNote":"","dementia":false,"mealMonth":390000,"reason":"1·2인실 다수 · 프로그램 21개(인지 12·운동 7) · 소규모 20명","addr":"서울 노원구 동일로230나길 23","tel":"02-951-3877","telRaw":"029513877","telNote":"","transit":"노원초등학교 인근(버스 하차 후 도보)","rooms":"1인실 2 · 2인실 5 (상급침실 5,000원/일)","care":"프로그램 21개(인지 12·운동 7), 조리원 2명","meal":"공단 신고 하루 11,100원 (신고 단위 확인 필요)","review":"요양24 4.5(6건)","note":"소규모 시설이라 빈자리 9의 병실·성별을 전화로 확인하세요.","site":"https://blog.naver.com/aplushappygreen","siteLabel":"공식 블로그","lat":"37.672626","lng":"127.057587","parking":false,"station":false,"alerts":["소규모 20명 — 야간 근무 인원·응급 대응 확인","식재료비 신고 단위 불명확(하루 11,100원) — 기준 확인","치매전담실 없음 — 치매·배회 대응 방식 확인"],"googleUrl":"https://www.google.com/maps/search/?api=1&query=A%2B%ED%96%89%EB%B3%B5%ED%95%9C%EA%B7%B8%EB%A6%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EB%8F%99%EC%9D%BC%EB%A1%9C230%EB%82%98%EA%B8%B8%2023","kakaoUrl":"https://place.map.kakao.com/27300137","naverUrl":"https://map.naver.com/p/search/A%2B%ED%96%89%EB%B3%B5%ED%95%9C%EA%B7%B8%EB%A6%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99","code":"11135000355","kind":"A03","designated":"2015-11-04","reported":"2015-11-04","ownerType":"check","ownerLabel":"상세 확인"},{"id":"nowonbokji","name":"노원요양복지원","sido":"서울특별시","gu":"노원구","dong":"상계동","grade":"B","gradeText":"B 90.45","cap":45,"cur":44,"vac":1,"wait":0,"sexM":15,"sexF":29,"sexMWait":0,"sexFWait":0,"sexNote":"","dementia":false,"mealMonth":402000,"reason":"노원역 도보 2~3분 · 총점 90.45로 A 구간 점수인데 B등급","addr":"서울 노원구 노원로 464","tel":"02-938-0001","telRaw":"029380001","telNote":"","transit":"4호선 노원역 10번 출구 도보 2~3분 · 주차장 협소","rooms":"2인실 3 (상급침실 4,000원/일)","care":"프로그램 4개(미술·과거회상 주3회)","meal":"식대 포함 월 예상(감경 12%) 약 69.6만 원 기준","review":"요양24 3.9(12건)","note":"총점이 높은데 등급이 B인 사유를 공단에 확인해 보세요. 빈자리 1.","site":"http://www.nwgc.or.kr/","siteLabel":"홈페이지","lat":"37.657839","lng":"127.066253","parking":true,"station":true,"alerts":["총점 90.45점인데 평가등급 B — 공단에 사유·개선 사항 확인","주차장 협소 — 대중교통 이용 권장","프로그램 4개로 적은 편 — 실제 운영 요일 확인","치매전담실 없음 — 치매·배회 대응 방식 확인"],"googleUrl":"https://maps.google.com/?cid=4132426309216825979&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=%EB%85%B8%EC%9B%90%EC%9A%94%EC%96%91%EB%B3%B5%EC%A7%80%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EB%85%B8%EC%9B%90%EB%A1%9C%20464","naverUrl":"https://map.naver.com/p/search/%EB%85%B8%EC%9B%90%EC%9A%94%EC%96%91%EB%B3%B5%EC%A7%80%EC%9B%90%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EC%83%81%EA%B3%84%EB%8F%99","code":"11135000268","kind":"A03","designated":"2013-06-11","reported":"2013-06-10","ownerType":"check","ownerLabel":"상세 확인"},{"id":"nowonsilver","name":"노원실버센터","sido":"서울특별시","gu":"노원구","dong":"공릉동","grade":"B","gradeText":"B 89.44","cap":87,"cur":82,"vac":5,"wait":8,"sexM":0,"sexF":82,"sexMWait":0,"sexFWait":8,"sexNote":"","dementia":false,"mealMonth":328500,"reason":"공릉역 도보 3~5분 · 월 비용이 가장 낮은 편 · 작업치료사 2명","addr":"서울 노원구 동일로 1097","tel":"02-978-7722","telRaw":"029787722","telNote":"","transit":"7호선 공릉역 4번 출구 도보 3~5분","rooms":"병실 구성은 전화 확인","care":"작업치료사 2·영양사 1·조리원 4, 프로그램 7개, 요양보호사 1인당 약 2.2명","meal":"식대 포함 월 예상(감경 12%) 약 62.2만 원 기준","review":"요양24 4.1(12건) · 구글 3.9(8건)","note":"공단 신고상 남성 현원·대기 0명 — 남성 수용 여부를 꼭 확인하세요. 대기 8명·주차장 협소.","site":"https://www.peacewelfare.or.kr/","siteLabel":"홈페이지","lat":"37.627765","lng":"127.071365","parking":true,"station":true,"alerts":["공단 신고상 남성 입소·대기 0명 — 남성 수용 가능 여부 확인","대기 8명 — 대기 순번 확인","주차장 협소 — 대중교통 이용 권장","치매전담실 없음 — 치매·배회 대응 방식 확인"],"googleUrl":"https://maps.google.com/?cid=7964869703986891075&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=%EB%85%B8%EC%9B%90%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EC%84%9C%EC%9A%B8%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EB%8F%99%EC%9D%BC%EB%A1%9C%201097","naverUrl":"https://map.naver.com/p/search/%EB%85%B8%EC%9B%90%EC%8B%A4%EB%B2%84%EC%84%BC%ED%84%B0%20%EB%85%B8%EC%9B%90%EA%B5%AC%20%EA%B3%B5%EB%A6%89%EB%8F%99","code":"11135000175","kind":"A03","designated":"2010-06-01","reported":"2010-06-01","ownerType":"check","ownerLabel":"상세 확인"},{"id":"epogeun","name":"e포근한요양원","sido":"서울특별시","gu":"성북구","dong":"정릉동","grade":"B","gradeText":"B 83.84","cap":49,"cur":49,"vac":0,"wait":5,"sexM":20,"sexF":29,"sexMWait":2,"sexFWait":3,"sexNote":"일반실 남 14·여 21 + 치매전담실 남 6·여 8","dementia":true,"mealMonth":387000,"reason":"치매전담실 1실 14명 운영 · 북한산보국문역 도보 약 10분","addr":"서울 성북구 솔샘로15다길 32","tel":"02-6228-9987","telRaw":"0262289987","telNote":"","transit":"우이신설선 북한산보국문역 2번 출구 약 500m · 주차 5대","rooms":"일반 35 + 치매전담 14 (1인실 3 · 2인실 23)","care":"요양보호사 17명·물리치료사 1명. 2023년 10월 지정","meal":"일반실 기준 월 예상. 치매전담실은 2026년 가형 1일 89,400원이 별도 적용됩니다","review":"2023년 신규 지정 · 후기 적음","note":"치매전담실은 계획서에 ‘노인요양시설 내 치매전담실’ 표기가 필요합니다. 만실·대기 5명(전담 대기 3명).","site":"http://xn--e-4r6ep83du3avi970ewjc.com/","siteLabel":"홈페이지","lat":"37.611550","lng":"127.003546","parking":true,"station":true,"alerts":["치매전담실은 계획서에 ‘노인요양시설 내 치매전담실’ 표기 필요","만실·대기 5명(치매전담실 대기 3명) — 전담실 대기 별도 확인","2023년 신규 지정(후기 적음) — 방문 견학 권장","정원·현원이 조회처마다 달라 — 전화로 현재 자리 확인"],"costNote":"일반실 기준. 치매전담실은 2026년 가형 1일 89,400원 별도 수가","googleUrl":"https://maps.google.com/?cid=14284684277959356430&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA","kakaoUrl":"https://map.kakao.com/?q=e%ED%8F%AC%EA%B7%BC%ED%95%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%9C%EC%9A%B8%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%86%94%EC%83%98%EB%A1%9C15%EB%8B%A4%EA%B8%B8%2032","naverUrl":"https://map.naver.com/p/search/e%ED%8F%AC%EA%B7%BC%ED%95%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B1%EB%B6%81%EA%B5%AC%20%EC%A0%95%EB%A6%89%EB%8F%99","code":"11129000365","kind":"A03","designated":"2023-10-30","reported":"2023-10-20","ownerType":"check","ownerLabel":"상세 확인"}]}</script>
 <script>
-/* 하루툴 — 전국 요양원 찾기 (웹 버전 · v4.21.0 · 에디토리얼 리디자인)
+/* 하루툴 — 전국 요양원 찾기 (웹 버전 · v4.21.1 · 에디토리얼 리디자인)
    · UI/UX: 웜 아이보리/딥 포레스트 에디토리얼 — 슬림 헤더·플로팅 검색 독·그라데이션 타이포 커버 카드
    · 데이터: ../data/nursing-homes/index.json + 지역별 JSON (seoul-ne.json 은 페이지에 기본 탑재)
    · 모든 필터·계산은 브라우저 안에서만 동작하고, 입력값을 서버로 보내지 않습니다.
@@ -2885,7 +3035,7 @@ header.nh-top {
     $("resultRate").textContent = RATE_LABEL[st.rate];
     var note = "";
     var i;
-    /* v4.21.0: 운영 주체 필터 — 적용 조건과 제외 수를 요약에 함께 표시한다. 예) 2곳 · 3~5등급 · 일반 20% 기준 · 법인(시설명 표기) · 운영 주체 미표기 233곳 제외 */
+    /* v4.21.1: 운영 주체 필터 — 적용 조건과 제외 수를 요약에 함께 표시한다. 예) 2곳 · 3~5등급 · 일반 20% 기준 · 법인(시설명 표기) · 운영 주체 미표기 233곳 제외 */
     var oc = ownerCountsIn(FAC);
     if (st.owner !== "전체") {
       note += " · " + OWNER_LABEL[st.owner];
@@ -2995,7 +3145,7 @@ header.nh-top {
     }
   }
 
-  /* ---------- 시설 카드 HTML (v4.21.0 에디토리얼 카드 · 별점 없음 · 실제 데이터만 · 가짜 사진 0건) ---------- */
+  /* ---------- 시설 카드 HTML (v4.21.1 카드 · 별점 없음 · 실제 데이터만 · 가짜 사진 0건) ---------- */
   function vacInfo(f) {
     if (f.vac == null && f.wait == null) {
       return { cls: "vac-none", stCls: "is-lite", line: "잔여·대기·등급 미확인" };
@@ -3014,6 +3164,12 @@ header.nh-top {
       label: RATE_LABEL[st.rate] + (hasMeal ? " · 식대 포함" : " · 식비 별도")
     };
   }
+  /* v4.21.1: 평가 배지를 "A 95.75" → "A등급 · 95.75점" 으로 풀어서 표기 (형식이 다르면 원문 유지) */
+  function gradeBadgeText(f) {
+    var gt = String(f.gradeText || "").trim();
+    var m = gt.match(/^([A-Za-z+]+)\s+([0-9]+(?:\.[0-9]+)?)$/);
+    return m ? m[1] + "등급 · " + m[2] + "점" : gt;
+  }
   function cardHtml(f, st) {
     var lite = f.detail === false;
     var vi = vacInfo(f);
@@ -3025,25 +3181,23 @@ header.nh-top {
     /* 커버 톤: A등급·지자체 = 세이지 / 법인 = 샌드 / 미표기·상세 준비 중 = 스톤 (가짜 사진 없음) */
     var tone = (f.grade === "A" || oi.type === "public") ? "tone-sage" : (oi.type === "corp" ? "tone-sand" : "tone-stone");
 
-    /* 커버 좌상단 평가 배지: 등급 있으면 점수 배지, 없으면 상세 준비 중 / 평가 미확인 절제 표기 */
+    /* 커버 좌상단 평가 배지: 등급 있으면 "A등급 · 95.75점" 풀어쓰기, 없으면 상세 준비 중 / 평가 미확인 절제 표기 */
     var gradeBadge;
     if (f.gradeText) {
       var gCls = f.grade === "A" ? "g-a" : (f.grade === "B" ? "g-b" : "");
-      gradeBadge = '<span class="grade ' + gCls + '">' + esc(f.gradeText) + "</span>";
+      gradeBadge = '<span class="grade ' + gCls + '">' + esc(gradeBadgeText(f)) + "</span>";
     } else if (lite) {
       gradeBadge = '<span class="grade g-lite">상세 준비 중</span>';
     } else {
       gradeBadge = '<span class="grade g-none">평가 미확인</span>';
     }
 
-    /* 커버 하단 타이포: 지역명 + 정원 규모(또는 운영 주체 요약) */
-    var coverSub = (f.cap != null ? "정원 " + f.cap + "명 · " : "") + oi.badge;
+    /* 커버 하단: 시설명 버튼(클릭·Enter/Space로 상세 모달) + 정원·운영 주체 메타 */
+    var coverSub = (f.cap != null ? "정원 " + f.cap + "명 · " : "") + '<span class="owner-badge">' + esc(oi.badge) + "</span>";
+    var nameBtn = '<h3 class="fac-name"><button class="fac-name-btn" type="button" data-title-detail="' + esc(f.id) + '" aria-label="' + esc(f.name) + ' 상세 보기">' + esc(f.name) + "</button></h3>";
 
-    /* 아이브로우: 지역 · 운영 주체(표기 있는 경우만 — 미표기는 커버에 이미 정직하게 표기) + 태그 */
+    /* 본문 상단 아이브로우: 지역명만 — 운영 주체는 위 커버 메타로 이동해 중복 삭제 + 태그 */
     var eyebrow = '<span class="fac-loc">' + esc(loc) + "</span>";
-    if (oi.type !== "check") {
-      eyebrow += '<span class="meta-dot" aria-hidden="true">·</span><span class="owner-badge">' + esc(oi.badge) + "</span>";
-    }
     if (f.dementia) eyebrow += '<span class="tag-dementia">치매전담실</span>';
     eyebrow += '<span class="tag-check" data-chkbadge="' + esc(f.id) + '" hidden>체크 0/' + total + "</span>";
 
@@ -3055,18 +3209,20 @@ header.nh-top {
     return '<article class="fac" data-id="' + esc(f.id) + '" data-lite="' + (lite ? "1" : "0") + '" data-owner="' + esc(oi.type) + '">' +
       '<div class="fac-cover ' + tone + '">' +
         gradeBadge +
-        '<div class="fac-cover-meta"><span class="fac-cover-loc">' + esc(loc) + '</span><span class="fac-cover-sub">' + esc(coverSub) + "</span></div>" +
+        '<div class="fac-cover-main">' +
+          nameBtn +
+          '<div class="fac-cover-meta"><span class="fac-cover-sub">' + coverSub + "</span></div>" +
+        "</div>" +
       "</div>" +
       '<div class="fac-body">' +
-        '<p class="fac-eyebrow">' + eyebrow + "</p>" +
-        '<div class="fac-title-row">' +
-          '<h3 class="fac-name"><button class="fac-name-btn" type="button" data-title-detail="' + esc(f.id) + '" aria-label="' + esc(f.name) + ' 상세 보기">' + esc(f.name) + "</button></h3>" +
+        '<div class="fac-topline">' +
+          '<p class="fac-eyebrow">' + eyebrow + "</p>" +
           '<button class="fav" type="button" data-fav="' + esc(f.id) + '" aria-pressed="false" aria-label="관심 등록 토글">☆</button>' +
         "</div>" +
         '<p class="fac-status ' + vi.stCls + '"><span class="st-dot" aria-hidden="true"></span><span class="sum-line">' + esc(vi.line) + "</span></p>" +
         '<div class="fac-hairline" aria-hidden="true"></div>' +
         '<div class="fac-foot">' +
-          '<div class="fac-cost"><span class="cost-v">' + esc(cc.text) + '</span><span class="cost-k">' + esc(cc.label) + "</span></div>" +
+          '<div class="fac-costrow"><span class="cost-v">' + esc(cc.text) + '</span><span class="cost-k">' + esc(cc.label) + "</span></div>" +
           '<div class="fac-actions">' +
             '<button class="detail-link" type="button" data-detail="' + esc(f.id) + '" aria-label="' + esc(f.name) + ' 상세 보기">상세 보기 <span class="arr" aria-hidden="true">→</span></button>' +
             callBtn +
