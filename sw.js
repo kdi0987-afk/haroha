@@ -1,7 +1,7 @@
 /* 하루툴 Service Worker — 오프라인에서도 계산기가 열리도록 핵심 파일을 캐시합니다. */
 'use strict';
 
-var VERSION = 'harutool-v4.20.3';
+var VERSION = 'harutool-v4.21.0';
 var CACHE = VERSION;
 
 /* 설치 시 미리 받아 둘 핵심 파일 (사이트 루트 https://harutool.kr/ 기준 절대 경로) */
@@ -18,10 +18,17 @@ var CORE = [
   '/assets/pwa.js',
   '/assets/analytics.js',
   '/assets/favicon.svg',
+  '/assets/favicon-48.png?v=4.21.0',
+  '/assets/favicon-32.png?v=4.21.0',
+  '/assets/favicon.ico?v=4.21.0',
   '/assets/icon-192.png',
+  '/assets/icon-192.png?v=4.21.0',
   '/assets/icon-512.png',
+  '/assets/icon-512.png?v=4.21.0',
   '/assets/apple-touch-icon.png',
+  '/assets/apple-touch-icon.png?v=4.21.0',
   '/assets/icon-maskable-512.png',
+  '/assets/icon-maskable-512.png?v=4.21.0',
   '/tools/yearend-card.html',
   '/tools/rent-tax.html',
   '/tools/pension-tax.html',
