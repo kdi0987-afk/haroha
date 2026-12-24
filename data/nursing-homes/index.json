@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "basis": {
   "grade": "2025년 정기평가",
   "count": "2026년 12월 공단 신고값"
@@ -8,115 +8,155 @@
  "source": "국민건강보험공단 장기요양기관 검색 서비스(15059029) · 시설별 상세조회 서비스(15058856)",
  "totalCount": 4951,
  "detail": {
-  "status": "approved_not_merged",
+  "status": "general_merged_20261224",
   "detailedCount": 16,
   "totalCount": 4951,
-  "note": "시설별 상세조회 서비스(15058856) 승인 확인(2026-12-24) · 전국 상세 보강 전(현재 16곳)"
+  "generalCount": 4951,
+  "telCount": 4951,
+  "addrCount": 4950,
+  "updated": "2026-12-24",
+  "note": "공단 상세 API(15058856) 일반현황으로 전국 4951곳의 설립구분(국가·지자체·법인·개인·기타)·전화번호·주소·지정일·설치신고일을 반영(2026-12-24). 정원·현원·대기·성별·평가등급(입소인원 API)은 아직 큐레이션 16곳만 반영돼 있어 2차 보강 예정."
  },
  "ownerCounts": {
-  "basis": "시설명 표기 기준 자동 분류(공단 목록에 설립구분 없음 · 15058856 상세 연동 전)",
+  "basis": "공단 시설별 상세조회(15058856) 일반현황 기관설립구분(adminFdatType) 기준 · 2026-12-24 전국 수집",
+  "source": "국민건강보험공단 장기요양기관 시설별 상세조회 서비스(15058856) getGeneralSttusDetailInfoItem02",
   "total": {
    "count": 4951,
-   "public": 66,
-   "corp": 54,
-   "check": 4831
+   "public": 132,
+   "corp": 1304,
+   "private": 3511,
+   "etc": 4,
+   "check": 0,
+   "national": 0
   },
   "bySido": {
    "서울특별시": {
     "count": 259,
-    "public": 24,
-    "corp": 2,
-    "check": 233
+    "public": 34,
+    "corp": 67,
+    "private": 158,
+    "etc": 0,
+    "check": 0
    },
    "부산광역시": {
     "count": 110,
-    "public": 0,
-    "corp": 2,
-    "check": 108
+    "public": 1,
+    "corp": 91,
+    "private": 18,
+    "etc": 0,
+    "check": 0
    },
    "충청북도": {
     "count": 246,
-    "public": 6,
-    "corp": 3,
-    "check": 237
+    "public": 10,
+    "corp": 62,
+    "private": 174,
+    "etc": 0,
+    "check": 0
    },
    "충청남도": {
     "count": 268,
-    "public": 4,
-    "corp": 3,
-    "check": 261
+    "public": 7,
+    "corp": 79,
+    "private": 182,
+    "etc": 0,
+    "check": 0
    },
    "대구광역시": {
     "count": 175,
     "public": 0,
-    "corp": 3,
-    "check": 172
+    "corp": 55,
+    "private": 119,
+    "etc": 1,
+    "check": 0
    },
    "대전광역시": {
     "count": 120,
     "public": 1,
-    "corp": 2,
-    "check": 117
+    "corp": 41,
+    "private": 78,
+    "etc": 0,
+    "check": 0
    },
    "강원특별자치도": {
     "count": 249,
-    "public": 5,
-    "corp": 2,
-    "check": 242
+    "public": 13,
+    "corp": 76,
+    "private": 160,
+    "etc": 0,
+    "check": 0
    },
    "경상북도": {
     "count": 345,
-    "public": 2,
-    "corp": 5,
-    "check": 338
+    "public": 5,
+    "corp": 152,
+    "private": 188,
+    "etc": 0,
+    "check": 0
    },
    "경기도": {
     "count": 1786,
-    "public": 9,
-    "corp": 22,
-    "check": 1755
+    "public": 10,
+    "corp": 214,
+    "private": 1559,
+    "etc": 3,
+    "check": 0
    },
    "경상남도": {
     "count": 247,
-    "public": 3,
-    "corp": 4,
-    "check": 240
+    "public": 8,
+    "corp": 123,
+    "private": 116,
+    "etc": 0,
+    "check": 0
    },
    "인천광역시": {
     "count": 437,
     "public": 3,
-    "corp": 3,
-    "check": 431
+    "corp": 52,
+    "private": 382,
+    "etc": 0,
+    "check": 0
    },
    "제주특별자치도": {
     "count": 60,
     "public": 2,
-    "corp": 0,
-    "check": 58
+    "corp": 41,
+    "private": 17,
+    "etc": 0,
+    "check": 0
    },
    "전북특별자치도": {
     "count": 200,
-    "public": 2,
-    "corp": 0,
-    "check": 198
+    "public": 8,
+    "corp": 78,
+    "private": 114,
+    "etc": 0,
+    "check": 0
    },
    "전남광주통합특별시": {
     "count": 368,
-    "public": 3,
-    "corp": 3,
-    "check": 362
+    "public": 26,
+    "corp": 140,
+    "private": 202,
+    "etc": 0,
+    "check": 0
    },
    "세종특별자치시": {
     "count": 24,
     "public": 1,
-    "corp": 0,
-    "check": 23
+    "corp": 8,
+    "private": 15,
+    "etc": 0,
+    "check": 0
    },
    "울산광역시": {
     "count": 57,
-    "public": 1,
-    "corp": 0,
-    "check": 56
+    "public": 3,
+    "corp": 25,
+    "private": 29,
+    "etc": 0,
+    "check": 0
    }
   }
  },
@@ -406,7 +446,7 @@
    "count": 16,
    "detailCount": 16,
    "curated": true,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "busan.json": {
    "path": "busan.json",
@@ -433,7 +473,7 @@
    "count": 110,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "chungbuk.json": {
    "path": "chungbuk.json",
@@ -455,7 +495,7 @@
    "count": 246,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "chungnam.json": {
    "path": "chungnam.json",
@@ -481,7 +521,7 @@
    "count": 268,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "daegu.json": {
    "path": "daegu.json",
@@ -501,7 +541,7 @@
    "count": 175,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "daejeon.json": {
    "path": "daejeon.json",
@@ -517,7 +557,7 @@
    "count": 120,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "gangwon.json": {
    "path": "gangwon.json",
@@ -546,7 +586,7 @@
    "count": 249,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "gyeongbuk.json": {
    "path": "gyeongbuk.json",
@@ -579,7 +619,7 @@
    "count": 345,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "gyeonggi.json": {
    "path": "gyeonggi.json",
@@ -621,7 +661,7 @@
    "count": 1786,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "gyeongnam.json": {
    "path": "gyeongnam.json",
@@ -650,7 +690,7 @@
    "count": 247,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "incheon.json": {
    "path": "incheon.json",
@@ -672,7 +712,7 @@
    "count": 437,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "jeju.json": {
    "path": "jeju.json",
@@ -685,7 +725,7 @@
    "count": 60,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "jeonbuk.json": {
    "path": "jeonbuk.json",
@@ -710,7 +750,7 @@
    "count": 200,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "jeonnam-gwangju.json": {
    "path": "jeonnam-gwangju.json",
@@ -748,7 +788,7 @@
    "count": 368,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "sejong.json": {
    "path": "sejong.json",
@@ -760,7 +800,7 @@
    "count": 24,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "seoul.json": {
    "path": "seoul.json",
@@ -796,7 +836,7 @@
    "count": 243,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "ulsan.json": {
    "path": "ulsan.json",
@@ -812,7 +852,7 @@
    "count": 57,
    "detailCount": 0,
    "curated": false,
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   }
  }
 }

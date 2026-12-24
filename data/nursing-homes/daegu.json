@@ -16,10 +16,10 @@
   ],
   "count": 175,
   "detailCount": 0,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "curated": false,
   "source": "국민건강보험공단 장기요양기관 검색 서비스(15059029)",
-  "note": "공단 검색 API 목록 기준(기관유형 A03 노인요양시설). 상세(정원·현원·대기 등)는 detail=true인 항목만 반영."
+  "note": "공단 검색 API 목록 기준(기관유형 A03 노인요양시설). 상세(정원·현원·대기 등)는 detail=true인 항목만 반영. 2026-12-24 공단 시설별 상세조회(15058856) 일반현황으로 설립구분(ownerType/ownerLabel)·전화번호·주소·지정일 보강."
  },
  "items": [
   {
@@ -49,9 +49,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 중구 태평로 304 (동인동3가)",
+   "tel": "053-428-8808",
+   "telRaw": "0534288808",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -71,8 +71,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%A5%ED%84%B0%EA%B9%80%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%A5%ED%84%B0%EA%B9%80%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%A5%ED%84%B0%EA%B9%80%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12711000132",
@@ -101,9 +101,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 중구 명덕로 125 (남산동)",
+   "tel": "053-257-8001",
+   "telRaw": "0532578001",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -123,8 +123,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B3%B4%EB%9E%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B3%B4%EB%9E%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B3%B4%EB%9E%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12711000154",
@@ -153,9 +153,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 중구 동덕로38길 21 2층~4층 (동인동1가)",
+   "tel": "053-255-3799",
+   "telRaw": "0532553799",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -175,8 +175,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B0%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B0%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9A%B0%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12711000189",
@@ -205,9 +205,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 중구 국채보상로139길 41 (동인동1가)",
+   "tel": "053-716-9982",
+   "telRaw": "0537169982",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -227,8 +227,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B2%AD%EC%B6%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%B2%AD%EC%B6%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B2%AD%EC%B6%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12711000194",
@@ -257,9 +257,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 중구 달구벌대로 1930 (남산동)",
+   "tel": "053-255-1008",
+   "telRaw": "0532551008",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -279,8 +279,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%A4%EC%98%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%A4%EC%98%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%A4%EC%98%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000312",
@@ -309,9 +309,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 용천로77길 50 (신무동)",
+   "tel": "053-985-9937",
+   "telRaw": "0539859937",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -331,8 +331,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%A0%EC%95%88%EC%82%AC%EB%9E%91%EB%A7%88%EC%9D%84%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%8B%A0%EC%95%88%EC%82%AC%EB%9E%91%EB%A7%88%EC%9D%84%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8B%A0%EC%95%88%EC%82%AC%EB%9E%91%EB%A7%88%EC%9D%84%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12714000317",
@@ -361,9 +361,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 안심로41길 52 (신기동)",
+   "tel": "053-964-6300",
+   "telRaw": "0539646300",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -383,8 +383,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%88%EC%8B%AC%EC%84%B1%EB%B4%89%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%95%88%EC%8B%AC%EC%84%B1%EB%B4%89%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%95%88%EC%8B%AC%EC%84%B1%EB%B4%89%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000318",
@@ -413,9 +413,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 동촌로 285 (방촌동)",
+   "tel": "053-985-8850",
+   "telRaw": "0539858850",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -435,8 +435,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%EB%AA%85%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%A7%84%EB%AA%85%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A7%84%EB%AA%85%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000363",
@@ -465,9 +465,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 호반길 14 (방촌동)",
+   "tel": "053-984-9600",
+   "telRaw": "0539849600",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -487,8 +487,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%A9%EC%B4%8C%EC%9A%94%EC%96%91%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B0%A9%EC%B4%8C%EC%9A%94%EC%96%91%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B0%A9%EC%B4%8C%EC%9A%94%EC%96%91%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000382",
@@ -517,9 +517,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 반야월로18길 48 (율하동)",
+   "tel": "053-981-9951",
+   "telRaw": "0539819951",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -539,8 +539,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000392",
@@ -569,9 +569,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 동촌로 146 (검사동)",
+   "tel": "053-981-0009",
+   "telRaw": "0539810009",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -591,8 +591,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%B4%EA%B2%BD%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%B4%EA%B2%BD%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%B4%EA%B2%BD%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000400",
@@ -621,9 +621,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 금강로39길 61 (금강동)",
+   "tel": "053-962-0052",
+   "telRaw": "0539620052",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -643,8 +643,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B8%88%EA%B0%95%EC%A0%84%EC%9B%90%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B8%88%EA%B0%95%EC%A0%84%EC%9B%90%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B8%88%EA%B0%95%EC%A0%84%EC%9B%90%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000409",
@@ -673,9 +673,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 반야월로26길 20 (신기동)",
+   "tel": "053-753-4001",
+   "telRaw": "0537534001",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -695,8 +695,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%81%AC%EB%A1%9C%EB%B0%94%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%81%AC%EB%A1%9C%EB%B0%94%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%81%AC%EB%A1%9C%EB%B0%94%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000427",
@@ -725,9 +725,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 경안로109길 40 (서호동)",
+   "tel": "053-965-1067",
+   "telRaw": "0539651067",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -747,8 +747,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000476",
@@ -777,9 +777,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 팔공로24길 131-6 (도동)",
+   "tel": "053-752-2300",
+   "telRaw": "0537522300",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -799,8 +799,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B7%B8%EB%A6%B0%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%20%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B7%B8%EB%A6%B0%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%20%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B7%B8%EB%A6%B0%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%20%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000510",
@@ -829,9 +829,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 신암로14길 3 (신암동)",
+   "tel": "053-952-2356",
+   "telRaw": "0539522356",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -851,8 +851,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%A4%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%A4%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%A4%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000512",
@@ -881,9 +881,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 공항로 251 (지저동)",
+   "tel": "053-941-9138",
+   "telRaw": "0539419138",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -903,8 +903,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%90%EB%8D%B4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%90%EB%8D%B4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%90%EB%8D%B4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000539",
@@ -933,9 +933,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 동호로5길 17 (신서동)",
+   "tel": "053-427-8318",
+   "telRaw": "0534278318",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -955,8 +955,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%99%9C%EC%A7%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%99%9C%EC%A7%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%99%9C%EC%A7%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000603",
@@ -985,9 +985,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 숙천로2길 11 (숙천동)",
+   "tel": "053-962-1200",
+   "telRaw": "0539621200",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1007,8 +1007,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C%EC%9A%B0%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C%EC%9A%B0%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C%EC%9A%B0%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000650",
@@ -1037,9 +1037,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 팔공로 357 (봉무동)",
+   "tel": "053-710-0001",
+   "telRaw": "0537100001",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1059,8 +1059,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B3%A0%EC%9A%B4%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B3%A0%EC%9A%B4%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B3%A0%EC%9A%B4%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12714000675",
@@ -1089,9 +1089,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 용계로1길 36 (용계동)",
+   "tel": "053-215-7771",
+   "telRaw": "0532157771",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1111,8 +1111,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%80%EB%8B%88%ED%95%B4%ED%94%BC%EC%95%88%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%A7%80%EB%8B%88%ED%95%B4%ED%94%BC%EC%95%88%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A7%80%EB%8B%88%ED%95%B4%ED%94%BC%EC%95%88%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000714",
@@ -1141,9 +1141,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 화랑로88길 90 (방촌동)",
+   "tel": "053-710-9980",
+   "telRaw": "0537109980",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1163,8 +1163,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%80%EC%98%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%A7%80%EC%98%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A7%80%EC%98%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000717",
@@ -1193,9 +1193,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 안심로22길 40-7 (율하동)",
+   "tel": "053-964-0100",
+   "telRaw": "0539640100",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1215,8 +1215,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%91%B8%EB%A5%B8%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%91%B8%EB%A5%B8%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%91%B8%EB%A5%B8%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000734",
@@ -1245,9 +1245,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 팔공로91길 10 (지묘동)",
+   "tel": "010-3815-8122",
+   "telRaw": "01038158122",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1267,8 +1267,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B4%84%EC%83%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B4%84%EC%83%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B4%84%EC%83%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000754",
@@ -1297,9 +1297,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 안심로51길 97 (동호동)",
+   "tel": "053-961-9001",
+   "telRaw": "0539619001",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1319,8 +1319,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EC%9D%B8%EC%A7%80%EC%9E%AC%ED%99%9C%EC%A0%84%EB%AC%B8%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EC%9D%B8%EC%A7%80%EC%9E%AC%ED%99%9C%EC%A0%84%EB%AC%B8%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EC%9D%B8%EC%A7%80%EC%9E%AC%ED%99%9C%EC%A0%84%EB%AC%B8%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000759",
@@ -1349,9 +1349,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 국채보상로165길 31 (신천동)",
+   "tel": "053-252-5055",
+   "telRaw": "0532525055",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1371,8 +1371,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EA%B5%AC%EC%8B%A0%EC%B2%9C%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8F%99%EA%B5%AC%EC%8B%A0%EC%B2%9C%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%99%EA%B5%AC%EC%8B%A0%EC%B2%9C%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000771",
@@ -1401,9 +1401,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 동촌로11길 5-43 (입석동)",
+   "tel": "053-982-3775",
+   "telRaw": "0539823775",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1423,8 +1423,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EC%B4%8C%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8F%99%EC%B4%8C%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%99%EC%B4%8C%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000001",
@@ -1453,9 +1453,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 서촌로21길 20-16 (덕곡동)",
+   "tel": "053-983-1376",
+   "telRaw": "0539831376",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1475,8 +1475,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EB%8D%95%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EB%8D%95%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EB%8D%95%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12714000003",
@@ -1505,9 +1505,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 갓바위로 75 (진인동)",
+   "tel": "053-986-7700",
+   "telRaw": "0539867700",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1527,8 +1527,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B6%93%EB%8B%A4%EC%9D%98%EC%A7%91%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B6%93%EB%8B%A4%EC%9D%98%EC%A7%91%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B6%93%EB%8B%A4%EC%9D%98%EC%A7%91%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12714000008",
@@ -1557,9 +1557,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 공항로31길 9 (불로동)",
+   "tel": "053-983-0755",
+   "telRaw": "0539830755",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1579,8 +1579,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%A7%88%EC%9D%B4%ED%99%88%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%A7%88%EC%9D%B4%ED%99%88%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%A7%88%EC%9D%B4%ED%99%88%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12714000011",
@@ -1609,9 +1609,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 신평로 54 (신평동)",
+   "tel": "053-981-0783",
+   "telRaw": "0539810783",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1631,8 +1631,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%EB%AA%85%ED%95%B4%EC%95%88%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%A7%84%EB%AA%85%ED%95%B4%EC%95%88%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A7%84%EB%AA%85%ED%95%B4%EC%95%88%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12714000015",
@@ -1661,9 +1661,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 방촌로1길 17 (검사동)",
+   "tel": "053-986-2077",
+   "telRaw": "0539862077",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1683,8 +1683,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=SOS%ED%94%84%EB%9E%80%EC%B9%98%EC%8A%A4%EC%B9%B4%EC%9D%98%EC%A7%91%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/SOS%ED%94%84%EB%9E%80%EC%B9%98%EC%8A%A4%EC%B9%B4%EC%9D%98%EC%A7%91%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=SOS%ED%94%84%EB%9E%80%EC%B9%98%EC%8A%A4%EC%B9%B4%EC%9D%98%EC%A7%91%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12714000051",
@@ -1713,9 +1713,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 파계로 629 (중대동)",
+   "tel": "053-982-8847",
+   "telRaw": "0539828847",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1735,8 +1735,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%EB%AA%85%EA%B3%A0%ED%96%A5%EB%A7%88%EC%9D%84%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%A7%84%EB%AA%85%EA%B3%A0%ED%96%A5%EB%A7%88%EC%9D%84%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A7%84%EB%AA%85%EA%B3%A0%ED%96%A5%EB%A7%88%EC%9D%84%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12714000169",
@@ -1765,9 +1765,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 팔공로25길 12 (불로동)",
+   "tel": "053-981-0515",
+   "telRaw": "0539810515",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1787,8 +1787,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8C%94%EA%B3%B5%EC%96%B4%EB%A5%B4%EC%8B%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%8C%94%EA%B3%B5%EC%96%B4%EB%A5%B4%EC%8B%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%8C%94%EA%B3%B5%EC%96%B4%EB%A5%B4%EC%8B%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12714000183",
@@ -1817,9 +1817,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 효목로 13-1 (효목동)",
+   "tel": "053-742-9825",
+   "telRaw": "0537429825",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1839,8 +1839,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A7%84%EB%AA%85%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%A7%84%EB%AA%85%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A7%84%EB%AA%85%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12714000269",
@@ -1869,9 +1869,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 동구 팔공산로254길 27 (도학동)",
+   "tel": "053-985-2115",
+   "telRaw": "0539852115",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1891,8 +1891,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%99%ED%99%94%EC%82%AC%20%EC%9E%90%EB%B9%84%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8F%99%ED%99%94%EC%82%AC%20%EC%9E%90%EB%B9%84%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%99%ED%99%94%EC%82%AC%20%EC%9E%90%EB%B9%84%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12717000001",
@@ -1921,9 +1921,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 가르뱅이로21길 3 (상리동)",
+   "tel": "053-567-0650",
+   "telRaw": "0535670650",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1943,8 +1943,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B0%B8%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%B0%B8%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B0%B8%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12717000003",
@@ -1973,9 +1973,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 국채보상로81안길 8 (비산동)",
+   "tel": "053-521-0741",
+   "telRaw": "0535210741",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1995,8 +1995,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B3%B4%EC%9D%80%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B3%B4%EC%9D%80%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B3%B4%EC%9D%80%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12717000004",
@@ -2025,9 +2025,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 원대로13길 38-14 (원대동3가)",
+   "tel": "053-357-3469",
+   "telRaw": "0533573469",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2047,8 +2047,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%98%9C%EB%AF%BC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%98%9C%EB%AF%BC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%98%9C%EB%AF%BC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12717000032",
@@ -2077,9 +2077,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 북비산로 270 (평리동)",
+   "tel": "053-527-5367",
+   "telRaw": "0535275367",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2099,8 +2099,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%88%EB%9E%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%88%EB%9E%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EB%9E%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12717000112",
@@ -2129,9 +2129,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 가르뱅이로16길 26 (상리동)",
+   "tel": "053-527-9990",
+   "telRaw": "0535279990",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2151,8 +2151,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%83%AC%EB%A1%AC%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%83%AC%EB%A1%AC%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%83%AC%EB%A1%AC%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12717000144",
@@ -2181,9 +2181,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 국채보상로 7 (이현동)",
+   "tel": "053-555-3800",
+   "telRaw": "0535553800",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2203,8 +2203,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EB%8C%80%EA%B5%AC%EC%8B%A4%EB%B2%84%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%EB%8C%80%EA%B5%AC%EC%8B%A4%EB%B2%84%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%EB%8C%80%EA%B5%AC%EC%8B%A4%EB%B2%84%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12717000150",
@@ -2233,9 +2233,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 북비산로 365 (비산동)",
+   "tel": "053-358-0100",
+   "telRaw": "0533580100",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2255,8 +2255,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B0%B8%EC%82%AC%EB%9E%91%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%B0%B8%EC%82%AC%EB%9E%91%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B0%B8%EC%82%AC%EB%9E%91%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12717000237",
@@ -2285,9 +2285,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 통학로 175-6 (평리동)",
+   "tel": "053-556-9988",
+   "telRaw": "0535569988",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2307,8 +2307,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%B4%EA%B3%A0%ED%96%A5%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%B4%EA%B3%A0%ED%96%A5%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%82%B4%EA%B3%A0%ED%96%A5%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12717000250",
@@ -2337,9 +2337,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 평리로 306 (내당동)",
+   "tel": "053-222-9200",
+   "telRaw": "0532229200",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2359,8 +2359,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EC%8B%A0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EC%8B%A0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EC%8B%A0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12717000344",
@@ -2389,9 +2389,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 가르뱅이로21길 3 (상리동)",
+   "tel": "053-262-2770",
+   "telRaw": "0532622770",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2411,8 +2411,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B0%B8%EC%82%AC%EB%9E%91%EC%9D%B8%EC%A7%80%EB%A7%88%EC%9D%84%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%B0%B8%EC%82%AC%EB%9E%91%EC%9D%B8%EC%A7%80%EB%A7%88%EC%9D%84%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B0%B8%EC%82%AC%EB%9E%91%EC%9D%B8%EC%A7%80%EB%A7%88%EC%9D%84%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12717000350",
@@ -2441,9 +2441,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 국채보상로 272 (평리동)",
+   "tel": "053-568-9988",
+   "telRaw": "0535689988",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2463,8 +2463,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%9C%EB%8B%88%EC%96%B4%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%8B%9C%EB%8B%88%EC%96%B4%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8B%9C%EB%8B%88%EC%96%B4%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12717000377",
@@ -2493,9 +2493,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 당산로 231-2 (내당동)",
+   "tel": "053-643-3000",
+   "telRaw": "0536433000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2515,8 +2515,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%AF%BC%EB%93%A4%EB%A0%88%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%AF%BC%EB%93%A4%EB%A0%88%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%AF%BC%EB%93%A4%EB%A0%88%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12717000382",
@@ -2545,9 +2545,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 통학로38길 13 (평리동)",
+   "tel": "053-556-8800",
+   "telRaw": "0535568800",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2567,8 +2567,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%98%EC%96%80%EB%AF%BC%EB%93%A4%EB%A0%88%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%98%EC%96%80%EB%AF%BC%EB%93%A4%EB%A0%88%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%98%EC%96%80%EB%AF%BC%EB%93%A4%EB%A0%88%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12717000386",
@@ -2597,9 +2597,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 서대구로 298 (비산동)",
+   "tel": "053-355-1115",
+   "telRaw": "0533551115",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2619,8 +2619,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EC%82%B0%EB%A7%88%EB%8D%94%ED%99%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8F%99%EC%82%B0%EB%A7%88%EB%8D%94%ED%99%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%99%EC%82%B0%EB%A7%88%EB%8D%94%ED%99%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12717000400",
@@ -2649,9 +2649,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 북비산로 246 (평리동)",
+   "tel": "053-716-4001",
+   "telRaw": "0537164001",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2671,8 +2671,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%9E%EC%82%B0%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%95%9E%EC%82%B0%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%95%9E%EC%82%B0%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12717000411",
@@ -2701,9 +2701,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 통학로13길 6 (평리동)",
+   "tel": "053-267-5141",
+   "telRaw": "0532675141",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2723,8 +2723,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B4%84%EB%B4%84%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B4%84%EB%B4%84%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B4%84%EB%B4%84%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12717000434",
@@ -2753,9 +2753,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 새방로 137 (상리동)",
+   "tel": "053-554-8899",
+   "telRaw": "0535548899",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2775,8 +2775,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%98%EB%8A%98%EB%A7%88%EB%A3%A8%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%98%EB%8A%98%EB%A7%88%EB%A3%A8%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%98%EB%8A%98%EB%A7%88%EB%A3%A8%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12717000497",
@@ -2805,9 +2805,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 서구 고성로 9 (원대동3가)",
+   "tel": "053-567-8119",
+   "telRaw": "0535678119",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2827,8 +2827,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%BC%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%82%BC%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%82%BC%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12720000004",
@@ -2857,9 +2857,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 중앙대로 122 (봉덕동)",
+   "tel": "053-477-3334",
+   "telRaw": "0534773334",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2879,8 +2879,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%AC%B4%EB%9F%89%EC%88%98%EC%A0%84%20%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%AC%B4%EB%9F%89%EC%88%98%EC%A0%84%20%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%AC%B4%EB%9F%89%EC%88%98%EC%A0%84%20%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12720000011",
@@ -2909,9 +2909,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 이천로28길 8-18 (이천동)",
+   "tel": "053-472-2222",
+   "telRaw": "0534722222",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2931,8 +2931,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%AC%EB%9E%98%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%AC%EB%9E%98%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%AC%EB%9E%98%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12720000052",
@@ -2961,9 +2961,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 현충로 90 (대명동)",
+   "tel": "053-656-1222",
+   "telRaw": "0536561222",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2983,8 +2983,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%A7%8C%EC%88%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%A7%8C%EC%88%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%A7%8C%EC%88%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12720000081",
@@ -3013,9 +3013,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 성당로 86-1 (대명동)",
+   "tel": "053-654-7171",
+   "telRaw": "0536547171",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3035,8 +3035,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9C%B4%EB%A7%88%EB%82%98%EB%91%90%EB%A5%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%9C%B4%EB%A7%88%EB%82%98%EB%91%90%EB%A5%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9C%B4%EB%A7%88%EB%82%98%EB%91%90%EB%A5%98%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12720000088",
@@ -3065,9 +3065,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 용두2길 37 (봉덕동)",
+   "tel": "053-637-3397",
+   "telRaw": "0536373397",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3087,8 +3087,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%95%9E%EC%82%B0%EA%B3%A0%EC%9D%84%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%95%9E%EC%82%B0%EA%B3%A0%EC%9D%84%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%95%9E%EC%82%B0%EA%B3%A0%EC%9D%84%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12720000090",
@@ -3117,9 +3117,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 두류공원로 89 (대명동)",
+   "tel": "053-216-7427",
+   "telRaw": "0532167427",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3139,8 +3139,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%A8%EB%88%84%EB%A6%AC%EC%9A%94%EC%96%91%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%A8%EB%88%84%EB%A6%AC%EC%9A%94%EC%96%91%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%A8%EB%88%84%EB%A6%AC%EC%9A%94%EC%96%91%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12720000100",
@@ -3169,9 +3169,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 대명로36길 71-13 (대명동)",
+   "tel": "053-651-5352",
+   "telRaw": "0536515352",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3191,8 +3191,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%88%EB%9E%8C%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%88%EB%9E%8C%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EB%9E%8C%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12720000160",
@@ -3221,9 +3221,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 두류공원로 96 (대명동)",
+   "tel": "053-628-8833",
+   "telRaw": "0536288833",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3243,8 +3243,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%80%ED%86%A8%EB%A6%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B0%80%ED%86%A8%EB%A6%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B0%80%ED%86%A8%EB%A6%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "corp",
-   "ownerLabel": "법인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12720000175",
@@ -3273,9 +3273,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 명덕로 72 1~3층 (대명동)",
+   "tel": "053-254-3200",
+   "telRaw": "0532543200",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3295,8 +3295,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EB%AA%85%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EB%AA%85%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EB%AA%85%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12720000207",
@@ -3325,9 +3325,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 대명남로 103 (대명동)",
+   "tel": "053-625-0800",
+   "telRaw": "0536250800",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3347,8 +3347,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EB%8D%95%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EB%8D%95%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EB%8D%95%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12720000275",
@@ -3377,9 +3377,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 대명서로 47-2 (대명동)",
+   "tel": "053-571-6800",
+   "telRaw": "0535716800",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3399,8 +3399,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B2%AD%EC%B6%98%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%B2%AD%EC%B6%98%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B2%AD%EC%B6%98%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12720000308",
@@ -3429,9 +3429,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 현충로 175 (대명동)",
+   "tel": "053-267-8899",
+   "telRaw": "0532678899",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3451,8 +3451,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%BC%EC%84%B1%EC%98%A8%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%82%BC%EC%84%B1%EC%98%A8%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%82%BC%EC%84%B1%EC%98%A8%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12720000362",
@@ -3481,9 +3481,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 양지북길 126 (대명동)",
+   "tel": "053-652-5353",
+   "telRaw": "0536525353",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3503,8 +3503,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%98%84%EB%8C%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%98%84%EB%8C%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12720000366",
@@ -3533,9 +3533,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 남구 대덕초등길 66 (대명동)",
+   "tel": "053-624-5266",
+   "telRaw": "0536245266",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3555,8 +3555,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9E%AC%ED%99%9C%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9E%AC%ED%99%9C%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9E%AC%ED%99%9C%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000448",
@@ -3585,9 +3585,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 장태실길 13 (팔달동)",
+   "tel": "053-716-7888",
+   "telRaw": "0537167888",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3607,8 +3607,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%B0%EC%84%B8%EC%88%B2%EC%86%8D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%B0%EC%84%B8%EC%88%B2%EC%86%8D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%B0%EC%84%B8%EC%88%B2%EC%86%8D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000466",
@@ -3637,9 +3637,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 침산남로 96 (침산동)",
+   "tel": "053-341-3526",
+   "telRaw": "0533413526",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3659,8 +3659,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B5%AC%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EA%B5%AC%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000482",
@@ -3689,9 +3689,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 주좌길 26-17 (학정동)",
+   "tel": "053-312-1003",
+   "telRaw": "0533121003",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3711,8 +3711,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%A0%EC%84%B8%EA%B3%84%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%8B%A0%EC%84%B8%EA%B3%84%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8B%A0%EC%84%B8%EA%B3%84%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000489",
@@ -3741,9 +3741,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 도남중앙로9길 1 3~4층 (국우동)",
+   "tel": "053-324-9988",
+   "telRaw": "0533249988",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3763,8 +3763,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%AC%EB%9E%91%EB%AA%A8%EC%95%84%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%82%AC%EB%9E%91%EB%AA%A8%EC%95%84%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%82%AC%EB%9E%91%EB%AA%A8%EC%95%84%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000512",
@@ -3793,9 +3793,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 칠곡중앙대로 450 305호,405호 (읍내동)",
+   "tel": "053-325-9988",
+   "telRaw": "0533259988",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3815,8 +3815,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8A%A4%EB%A7%88%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%8A%A4%EB%A7%88%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8A%A4%EB%A7%88%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000541",
@@ -3845,9 +3845,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 팔거천동로 206 4층,5층 (동천동)",
+   "tel": "053-313-0691",
+   "telRaw": "0533130691",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3867,8 +3867,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%95%EB%B6%81%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B0%95%EB%B6%81%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B0%95%EB%B6%81%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000565",
@@ -3897,9 +3897,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 칠곡중앙대로 447 3층, 5~8층 (관음동)",
+   "tel": "053-326-8899",
+   "telRaw": "0533268899",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3919,8 +3919,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B5%AC%ED%83%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%ED%83%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EA%B5%AC%ED%83%91%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000566",
@@ -3949,9 +3949,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 산격로 17 (산격동)",
+   "tel": "053-359-0001",
+   "telRaw": "0533590001",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -3971,8 +3971,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9D%AC%EC%97%B0%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%9D%AC%EC%97%B0%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9D%AC%EC%97%B0%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000574",
@@ -4001,9 +4001,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 복현로20길 12-10 (복현동)",
+   "tel": "053-982-4470",
+   "telRaw": "0539824470",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4023,8 +4023,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9E%A5%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9E%A5%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9E%A5%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000618",
@@ -4053,9 +4053,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 학정로42길 26-24 (구암동)",
+   "tel": "053-242-4939",
+   "telRaw": "0532424939",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4075,8 +4075,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%2B%EB%A7%88%EC%8B%A4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%2B%EB%A7%88%EC%8B%A4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%2B%EB%A7%88%EC%8B%A4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000649",
@@ -4105,9 +4105,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 옥산로17길 47-1 (침산동)",
+   "tel": "053-353-1188",
+   "telRaw": "0533531188",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4127,8 +4127,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8A%98%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8A%98%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8A%98%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000667",
@@ -4157,9 +4157,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 복현로20길 12-10 2,3층 (복현동)",
+   "tel": "053-477-7770",
+   "telRaw": "0534777770",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4179,8 +4179,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9E%A5%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%902%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9E%A5%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%902%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9E%A5%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%902%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000683",
@@ -4209,9 +4209,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 침산남로13길 30 1동4층 (침산동)",
+   "tel": "053-351-0775",
+   "telRaw": "0533510775",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4231,8 +4231,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B5%BF%EB%AA%A8%EB%8B%9D%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B5%BF%EB%AA%A8%EB%8B%9D%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B5%BF%EB%AA%A8%EB%8B%9D%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000688",
@@ -4261,9 +4261,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 태전로13길 10-33 (태전동)",
+   "tel": "053-314-4577",
+   "telRaw": "0533144577",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4283,8 +4283,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%96%B8%EC%A0%9C%EB%82%98%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%96%B8%EC%A0%9C%EB%82%98%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%96%B8%EC%A0%9C%EB%82%98%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000690",
@@ -4313,9 +4313,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 연암로22길 16 (산격동)",
+   "tel": "053-951-1001",
+   "telRaw": "0539511001",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4335,8 +4335,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B4%84%EA%BD%83%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B4%84%EA%BD%83%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B4%84%EA%BD%83%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000695",
@@ -4365,9 +4365,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 동변로20길 26 (동변동)",
+   "tel": "053-954-0301",
+   "telRaw": "0539540301",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4387,8 +4387,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%99%EC%84%9C%EB%B3%80%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8F%99%EC%84%9C%EB%B3%80%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%99%EC%84%9C%EB%B3%80%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12723000708",
@@ -4417,9 +4417,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 오봉로6길 7 (노원동1가)",
+   "tel": "053-356-9990",
+   "telRaw": "0533569990",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4439,8 +4439,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B9%A8%EC%82%B0%ED%83%91%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%B9%A8%EC%82%B0%ED%83%91%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B9%A8%EC%82%B0%ED%83%91%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000709",
@@ -4469,9 +4469,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 환성정길 31-16 (서변동)",
+   "tel": "053-953-8889",
+   "telRaw": "0539538889",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4491,8 +4491,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%A4%EB%A1%9C%EC%95%94%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%8B%A4%EB%A1%9C%EC%95%94%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8B%A4%EB%A1%9C%EC%95%94%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12723000714",
@@ -4521,9 +4521,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 학정로42길 40 (구암동)",
+   "tel": "053-263-1800",
+   "telRaw": "0532631800",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4543,8 +4543,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%95%ED%96%A5%EC%8B%A4%EB%B2%84%EB%B9%8C%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%95%ED%96%A5%EC%8B%A4%EB%B2%84%EB%B9%8C%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%95%ED%96%A5%EC%8B%A4%EB%B2%84%EB%B9%8C%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000732",
@@ -4573,9 +4573,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 칠곡중앙대로91길 5-3 (관음동)",
+   "tel": "053-324-9980",
+   "telRaw": "0533249980",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4595,8 +4595,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%96%89%EB%B3%B5%EC%88%B2%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%EC%88%B2%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%EC%88%B2%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000740",
@@ -4625,9 +4625,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 침산남로 92 8~11층 (침산동)",
+   "tel": "053-357-1500",
+   "telRaw": "0533571500",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4647,8 +4647,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B2%AD%EB%8B%B4%EB%8B%A5%ED%84%B0%EC%8A%A4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%B2%AD%EB%8B%B4%EB%8B%A5%ED%84%B0%EC%8A%A4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B2%AD%EB%8B%B4%EB%8B%A5%ED%84%B0%EC%8A%A4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12723000751",
@@ -4677,9 +4677,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 학정로48길 42-6 (구암동)",
+   "tel": "053-710-0002",
+   "telRaw": "0537100002",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4699,8 +4699,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B1%84%EC%86%A1%ED%99%94%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%B1%84%EC%86%A1%ED%99%94%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B1%84%EC%86%A1%ED%99%94%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000754",
@@ -4729,9 +4729,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 동화천로 245 4층 (연경동)",
+   "tel": "053-982-1120",
+   "telRaw": "0539821120",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4751,8 +4751,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%88%98%EB%8B%B4%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%88%98%EB%8B%B4%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%88%98%EB%8B%B4%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000783",
@@ -4781,9 +4781,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 관음중앙로33길 8-1 (읍내동)",
+   "tel": "053-326-5279",
+   "telRaw": "0533265279",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4803,8 +4803,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EB%88%84%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EB%88%84%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EB%88%84%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000785",
@@ -4833,9 +4833,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 팔거천동로 206 501호 (동천동)",
+   "tel": "053-313-0691",
+   "telRaw": "0533130691",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4855,8 +4855,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%95%EB%B6%81%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B0%95%EB%B6%81%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B0%95%EB%B6%81%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000018",
@@ -4885,9 +4885,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 칠곡중앙대로77길 14 (태전동)",
+   "tel": "053-323-9343",
+   "telRaw": "0533239343",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4907,8 +4907,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B3%B5%EC%9D%8C%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B3%B5%EC%9D%8C%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B3%B5%EC%9D%8C%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12723000106",
@@ -4937,9 +4937,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 칠곡중앙대로 508 (읍내동)",
+   "tel": "053-325-5979",
+   "telRaw": "0533255979",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -4959,8 +4959,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B2%BD%EC%9E%A5%EA%B8%B0%EC%9A%94%EC%96%91%EA%B8%B0%EA%B4%80%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EA%B2%BD%EC%9E%A5%EA%B8%B0%EC%9A%94%EC%96%91%EA%B8%B0%EA%B4%80%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EA%B2%BD%EC%9E%A5%EA%B8%B0%EC%9A%94%EC%96%91%EA%B8%B0%EA%B4%80%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12723000107",
@@ -4989,9 +4989,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 도남길 92-52 (도남동)",
+   "tel": "053-327-0003",
+   "telRaw": "0533270003",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5011,8 +5011,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EC%84%B1%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EC%84%B1%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EC%84%B1%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12723000172",
@@ -5041,9 +5041,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 학정로42길 26-11 (구암동)",
+   "tel": "053-353-9592",
+   "telRaw": "0533539592",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5063,8 +5063,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EC%8B%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EC%8B%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EC%8B%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000177",
@@ -5093,9 +5093,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 영송로 36-6 (태전동)",
+   "tel": "053-314-0800",
+   "telRaw": "0533140800",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5115,8 +5115,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%83%88%EB%B3%95%EC%8B%A4%EB%B2%84%EB%B9%8C%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%83%88%EB%B3%95%EC%8B%A4%EB%B2%84%EB%B9%8C%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%83%88%EB%B3%95%EC%8B%A4%EB%B2%84%EB%B9%8C%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12723000196",
@@ -5145,9 +5145,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 칠곡중앙대로 426 (읍내동)",
+   "tel": "053-741-8899",
+   "telRaw": "0537418899",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5167,8 +5167,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=e-%ED%8E%B8%ED%95%9C%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/e-%ED%8E%B8%ED%95%9C%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=e-%ED%8E%B8%ED%95%9C%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000244",
@@ -5197,9 +5197,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 호암로 30 5층 (칠성동2가)",
+   "tel": "053-353-0688",
+   "telRaw": "0533530688",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5219,8 +5219,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%96%89%EB%B3%B5%ED%95%9C%EB%B0%B1%EC%84%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%ED%95%9C%EB%B0%B1%EC%84%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%ED%95%9C%EB%B0%B1%EC%84%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000259",
@@ -5249,9 +5249,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 관음동로9길 22 (관음동)",
+   "tel": "053-322-0100",
+   "telRaw": "0533220100",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5271,8 +5271,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%98%B8%EC%82%B0%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%98%B8%EC%82%B0%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%98%B8%EC%82%B0%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000266",
@@ -5301,9 +5301,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 신천동로 740 (대현동)",
+   "tel": "053-958-8884",
+   "telRaw": "0539588884",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5323,8 +5323,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EB%A6%BC%ED%9A%A8%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EB%A6%BC%ED%9A%A8%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EB%A6%BC%ED%9A%A8%EC%82%AC%EB%9E%91%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000315",
@@ -5353,9 +5353,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 칠곡중앙대로 525 (읍내동)",
+   "tel": "053-322-8801",
+   "telRaw": "0533228801",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5375,8 +5375,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%95%EB%B6%81%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B0%95%EB%B6%81%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B0%95%EB%B6%81%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000329",
@@ -5405,9 +5405,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 내곡로 123 (사수동)",
+   "tel": "053-324-1188",
+   "telRaw": "0533241188",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5427,8 +5427,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8C%8C%ED%8B%B0%EB%A7%88%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%8C%8C%ED%8B%B0%EB%A7%88%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%8C%8C%ED%8B%B0%EB%A7%88%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12723000346",
@@ -5457,9 +5457,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 대천로 49-8 (읍내동)",
+   "tel": "053-313-5300",
+   "telRaw": "0533135300",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5479,8 +5479,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%BC%EC%8B%AC%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9D%BC%EC%8B%AC%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%BC%EC%8B%AC%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000388",
@@ -5509,9 +5509,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 팔달로 191 5층 (노원동2가)",
+   "tel": "053-355-7232",
+   "telRaw": "0533557232",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5531,8 +5531,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12723000410",
@@ -5561,9 +5561,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 북구 칠성남로36길 6 (칠성동2가)",
+   "tel": "053-718-1500",
+   "telRaw": "0537181500",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5583,8 +5583,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B2%9C%EC%9C%A0%EC%9B%90%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%B2%9C%EC%9C%A0%EC%9B%90%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B2%9C%EC%9C%A0%EC%9B%90%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12726000007",
@@ -5613,9 +5613,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 수성구 신천동로 75 (상동)",
+   "tel": "053-767-1189",
+   "telRaw": "0537671189",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5635,8 +5635,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%99%94%EC%84%B1%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%99%94%EC%84%B1%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%99%94%EC%84%B1%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12726000044",
@@ -5665,9 +5665,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 수성구 공경로 53 (만촌동)",
+   "tel": "053-744-3638",
+   "telRaw": "0537443638",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5687,8 +5687,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%A7%88%EC%95%BC%EC%86%8C%EA%B7%9C%EB%AA%A8%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%A7%88%EC%95%BC%EC%86%8C%EA%B7%9C%EB%AA%A8%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%A7%88%EC%95%BC%EC%86%8C%EA%B7%9C%EB%AA%A8%EB%85%B8%EC%9D%B8%EC%A2%85%ED%95%A9%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12726000150",
@@ -5717,9 +5717,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 수성구 성동로 74-16 (사월동)",
+   "tel": "053-795-9595",
+   "telRaw": "0537959595",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5739,8 +5739,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EB%A6%BC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EB%A6%BC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EB%A6%BC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12726000180",
@@ -5769,9 +5769,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 수성구 파동로51길 96 (파동)",
+   "tel": "053-766-5767",
+   "telRaw": "0537665767",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5791,8 +5791,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%B4%EC%98%A4%EB%A6%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%B4%EC%98%A4%EB%A6%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%B4%EC%98%A4%EB%A6%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12726000198",
@@ -5821,9 +5821,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 수성구 만촌로 93 (만촌동)",
+   "tel": "053-753-7775",
+   "telRaw": "0537537775",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5843,8 +5843,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B5%AC%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EA%B5%AC%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12726000270",
@@ -5873,9 +5873,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 수성구 지범로27길 23 (지산동)",
+   "tel": "053-755-2629",
+   "telRaw": "0537552629",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5895,8 +5895,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%B4%EB%B6%80%EB%AA%A8%EC%9A%94%EC%96%91%EB%8F%8C%EB%B4%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%9A%94%EC%96%91%EB%8F%8C%EB%B4%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%82%B4%EB%B6%80%EB%AA%A8%EC%9A%94%EC%96%91%EB%8F%8C%EB%B4%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12726000400",
@@ -5925,9 +5925,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 수성구 팔현길 126-11 (고모동)",
+   "tel": "053-290-5004",
+   "telRaw": "0532905004",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5947,8 +5947,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%84%EC%9B%90%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8F%84%EC%9B%90%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%84%EC%9B%90%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12726000455",
@@ -5977,9 +5977,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 수성구 달구벌대로569길 17 (연호동)",
+   "tel": "053-213-2629",
+   "telRaw": "0532132629",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -5999,8 +5999,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%B4%EB%B6%80%EB%AA%A8%EC%9A%94%EC%96%91%EC%9E%AC%ED%99%9C%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%B4%EB%B6%80%EB%AA%A8%EC%9A%94%EC%96%91%EC%9E%AC%ED%99%9C%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%82%B4%EB%B6%80%EB%AA%A8%EC%9A%94%EC%96%91%EC%9E%AC%ED%99%9C%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12726000458",
@@ -6029,9 +6029,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 수성구 희망로 93-2 1~5층층 (중동)",
+   "tel": "053-767-8899",
+   "telRaw": "0537678899",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6051,8 +6051,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%88%98%EC%84%B1%EC%9C%A4%EC%A0%95%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%88%98%EC%84%B1%EC%9C%A4%EC%A0%95%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%88%98%EC%84%B1%EC%9C%A4%EC%A0%95%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "etc",
+   "ownerLabel": "기타"
   },
   {
    "id": "12726000459",
@@ -6081,9 +6081,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 수성구 천을로 199 1~5층층 (매호동)",
+   "tel": "053-754-7500",
+   "telRaw": "0537547500",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6103,8 +6103,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8D%94%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8D%94%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8D%94%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%88%98%EC%84%B1%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12729000024",
@@ -6133,9 +6133,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 진천로3길 80 (진천동)",
+   "tel": "053-631-1220",
+   "telRaw": "0536311220",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6155,8 +6155,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B5%AC%EC%83%98%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%EC%83%98%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EA%B5%AC%EC%83%98%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%84%BC%ED%84%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12729000040",
@@ -6185,9 +6185,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 달구벌대로 1750 (두류동)",
+   "tel": "053-606-1666",
+   "telRaw": "0536061666",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6207,8 +6207,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%9C%EC%98%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%8B%9C%EC%98%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8B%9C%EC%98%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12729000096",
@@ -6237,9 +6237,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 대명천로10길 3 (성당동)",
+   "tel": "053-628-9911",
+   "telRaw": "0536289911",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6259,8 +6259,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B5%BF%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B5%BF%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B5%BF%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12729000180",
@@ -6289,9 +6289,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 두류공원로28길 31 (성당동)",
+   "tel": "053-653-7001",
+   "telRaw": "0536537001",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6311,8 +6311,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%88%EC%88%98%EB%A7%88%EC%9D%84%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%88%EC%88%98%EB%A7%88%EC%9D%84%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EC%88%98%EB%A7%88%EC%9D%84%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12729000212",
@@ -6341,9 +6341,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 조암남로14길 19 (월성동)",
+   "tel": "053-637-5555",
+   "telRaw": "0536375555",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6363,8 +6363,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B2%BD%EB%B6%81%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B2%BD%EB%B6%81%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B2%BD%EB%B6%81%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000250",
@@ -6393,9 +6393,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 달구벌대로264안길 17 (이곡동)",
+   "tel": "053-582-0264",
+   "telRaw": "0535820264",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6415,8 +6415,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%84%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%84%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%84%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000252",
@@ -6445,9 +6445,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 문화회관3길 25 (장기동)",
+   "tel": "053-716-6123",
+   "telRaw": "0537166123",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6467,8 +6467,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%83%81%EB%A1%9D%EC%88%98%20%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%83%81%EB%A1%9D%EC%88%98%20%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%83%81%EB%A1%9D%EC%88%98%20%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12729000261",
@@ -6497,9 +6497,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 성당로 195 6층 (성당동)",
+   "tel": "053-628-9771",
+   "telRaw": "0536289771",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6519,8 +6519,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EB%8B%B9%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EB%8B%B9%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EB%8B%B9%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000421",
@@ -6549,9 +6549,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 중흥로16길 65 (송현동)",
+   "tel": "053-655-8880",
+   "telRaw": "0536558880",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6571,8 +6571,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EC%9A%B4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EC%9A%B4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EC%9A%B4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000428",
@@ -6601,9 +6601,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 와룡로 27 (본동)",
+   "tel": "053-523-5367",
+   "telRaw": "0535235367",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6623,8 +6623,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%88%EB%9E%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%88%EB%9E%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EB%9E%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000452",
@@ -6653,9 +6653,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 월배로80길 96-11 (송현동)",
+   "tel": "053-652-6014",
+   "telRaw": "0536526014",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6675,8 +6675,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%86%A1%ED%98%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%86%A1%ED%98%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%86%A1%ED%98%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000496",
@@ -6705,9 +6705,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 대명천로16길 11 (성당동)",
+   "tel": "053-629-1300",
+   "telRaw": "0536291300",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6727,8 +6727,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%96%89%EB%B3%B5%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000542",
@@ -6757,9 +6757,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 명천로 10-4 (대곡동)",
+   "tel": "053-213-3363",
+   "telRaw": "0532133363",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6779,8 +6779,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%80%EA%B9%8C%EC%9A%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B0%80%EA%B9%8C%EC%9A%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B0%80%EA%B9%8C%EC%9A%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000569",
@@ -6809,9 +6809,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 월배로24길 88 (진천동)",
+   "tel": "053-623-5133",
+   "telRaw": "0536235133",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6831,8 +6831,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%AC%EB%9E%91%EB%A7%88%EC%9D%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%82%AC%EB%9E%91%EB%A7%88%EC%9D%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%82%AC%EB%9E%91%EB%A7%88%EC%9D%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000589",
@@ -6861,9 +6861,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 와룡로15길 59 (본리동)",
+   "tel": "053-562-4288",
+   "telRaw": "0535624288",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6883,8 +6883,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%8B%AC%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%8B%AC%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%8B%AC%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12729000610",
@@ -6913,9 +6913,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 갈밭로4길 43 (대곡동)",
+   "tel": "053-642-7799",
+   "telRaw": "0536427799",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6935,8 +6935,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%88%98%EB%AA%A9%EC%9B%90%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%88%98%EB%AA%A9%EC%9B%90%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%88%98%EB%AA%A9%EC%9B%90%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12729000621",
@@ -6965,9 +6965,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 갈밭로4길 39 (대곡동)",
+   "tel": "053-243-8833",
+   "telRaw": "0532438833",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -6987,8 +6987,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B3%A1%EA%B0%80%ED%86%A8%EB%A6%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EA%B3%A1%EA%B0%80%ED%86%A8%EB%A6%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EA%B3%A1%EA%B0%80%ED%86%A8%EB%A6%AD%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "corp",
-   "ownerLabel": "법인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000625",
@@ -7017,9 +7017,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 장기로10길 51 (성당동)",
+   "tel": "053-256-6666",
+   "telRaw": "0532566666",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7039,8 +7039,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%91%90%EB%A5%98%EC%88%B2%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%91%90%EB%A5%98%EC%88%B2%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%91%90%EB%A5%98%EC%88%B2%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000629",
@@ -7069,9 +7069,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 상화북로5길 5 (진천동)",
+   "tel": "053-267-7822",
+   "telRaw": "0532677822",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7091,8 +7091,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%98%84%EB%8C%80%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%98%84%EB%8C%80%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000652",
@@ -7121,9 +7121,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 학산로 16 3층층 (월성동)",
+   "tel": "053-632-9980",
+   "telRaw": "0536329980",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7143,8 +7143,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%AC%EC%84%9C%ED%95%9C%EB%8F%85%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%AC%EC%84%9C%ED%95%9C%EB%8F%85%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%AC%EC%84%9C%ED%95%9C%EB%8F%85%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000672",
@@ -7173,9 +7173,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 구마로12길 73 (본동)",
+   "tel": "053-633-1439",
+   "telRaw": "0536331439",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7195,8 +7195,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%80%EB%B4%84%20%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B0%80%EB%B4%84%20%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B0%80%EB%B4%84%20%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000692",
@@ -7225,9 +7225,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 서당로12길 36 (신당동)",
+   "tel": "053-593-3600",
+   "telRaw": "0535933600",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7247,8 +7247,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B0%B8%EC%A1%B0%EC%9D%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%B0%B8%EC%A1%B0%EC%9D%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B0%B8%EC%A1%B0%EC%9D%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12729000720",
@@ -7277,9 +7277,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 성지로14안길 48 (용산동)",
+   "tel": "053-710-3687",
+   "telRaw": "0537103687",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7299,8 +7299,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B0%EB%A6%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B0%EB%A6%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9A%B0%EB%A6%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12729000752",
@@ -7329,9 +7329,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 월곡로 113-15 (도원동)",
+   "tel": "053-638-8253",
+   "telRaw": "0536388253",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7351,8 +7351,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%AC%EC%84%9C%EB%8F%84%EC%9B%90%20%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%AC%EC%84%9C%EB%8F%84%EC%9B%90%20%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%AC%EC%84%9C%EB%8F%84%EC%9B%90%20%EC%8B%A4%EB%B2%84%ED%99%88%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000774",
@@ -7381,9 +7381,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 선원로14길 10 (신당동)",
+   "tel": "053-710-9921",
+   "telRaw": "0537109921",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7403,8 +7403,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%93%9C%EB%A6%BC%EC%9B%90%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%93%9C%EB%A6%BC%EC%9B%90%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%93%9C%EB%A6%BC%EC%9B%90%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000783",
@@ -7433,9 +7433,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 송현로7안길 23-21 (상인동)",
+   "tel": "053-631-3579",
+   "telRaw": "0536313579",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7455,8 +7455,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%94%EB%A5%B8%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B0%94%EB%A5%B8%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B0%94%EB%A5%B8%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12729000788",
@@ -7485,9 +7485,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달서구 학산로 16 4층 (월성동)",
+   "tel": "053-643-3735",
+   "telRaw": "0536433735",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7507,8 +7507,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%AA%85%EB%B3%B4%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%AA%85%EB%B3%B4%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%AA%85%EB%B3%B4%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%9C%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000002",
@@ -7537,9 +7537,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 가창면 가창로 1025 (가창면)",
+   "tel": "053-768-3180",
+   "telRaw": "0537683180",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7559,8 +7559,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%A0%EC%95%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%8B%A0%EC%95%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8B%A0%EC%95%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12771000006",
@@ -7589,9 +7589,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 논공읍 논공로 210 (논공읍)",
+   "tel": "053-616-2141",
+   "telRaw": "0536162141",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7641,9 +7641,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 현풍읍 현풍동로27길 25 (현풍읍)",
+   "tel": "053-611-3778",
+   "telRaw": "0536113778",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7663,8 +7663,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%96%89%EB%B3%B5%ED%95%9C%ED%9A%A8%EA%B2%BD%28%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%29%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%ED%95%9C%ED%9A%A8%EA%B2%BD%28%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%29%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%ED%95%9C%ED%9A%A8%EA%B2%BD%28%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%29%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12771000042",
@@ -7693,9 +7693,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 가창면 가창로 1025 (가창면)",
+   "tel": "053-761-5225",
+   "telRaw": "0537615225",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7715,8 +7715,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%86%8C%EB%A7%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%86%8C%EB%A7%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%86%8C%EB%A7%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12771000052",
@@ -7745,9 +7745,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 하빈면 기곡길 209 (하빈면)",
+   "tel": "053-584-0085",
+   "telRaw": "0535840085",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7767,8 +7767,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%B0%EA%B4%91%EC%8B%9C%EB%8B%88%EC%96%B4%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%B0%EA%B4%91%EC%8B%9C%EB%8B%88%EC%96%B4%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%B0%EA%B4%91%EC%8B%9C%EB%8B%88%EC%96%B4%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12771000057",
@@ -7797,9 +7797,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 화원읍 성화로 40 (화원읍)",
+   "tel": "053-643-1166",
+   "telRaw": "0536431166",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7819,8 +7819,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B9%84%EC%8A%AC%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%B9%84%EC%8A%AC%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B9%84%EC%8A%AC%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12771000062",
@@ -7849,9 +7849,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 가창면 가창로 175 (가창면)",
+   "tel": "053-766-4100",
+   "telRaw": "0537664100",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7871,8 +7871,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%ED%8C%A8%EB%B0%80%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%ED%8C%A8%EB%B0%80%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%ED%8C%A8%EB%B0%80%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12771000070",
@@ -7901,9 +7901,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 화원읍 명천로 331 (화원읍)",
+   "tel": "053-644-9988",
+   "telRaw": "0536449988",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7923,8 +7923,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8A%98%ED%91%B8%EB%A5%B8%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%8A%98%ED%91%B8%EB%A5%B8%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8A%98%ED%91%B8%EB%A5%B8%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12771000086",
@@ -7953,9 +7953,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 하빈면 하산길 123-23 (하빈면)",
+   "tel": "053-606-3000",
+   "telRaw": "0536063000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -7975,8 +7975,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B5%AC%EB%B3%B4%ED%9B%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%EB%B3%B4%ED%9B%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EA%B5%AC%EB%B3%B4%ED%9B%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12771000094",
@@ -8005,9 +8005,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 논공읍 노이4길 28 (논공읍)",
+   "tel": "053-617-7117",
+   "telRaw": "0536177117",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8027,8 +8027,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%90%EB%8D%B4%EB%8F%99%EC%82%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%90%EB%8D%B4%EB%8F%99%EC%82%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%90%EB%8D%B4%EB%8F%99%EC%82%B0%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12771000110",
@@ -8057,9 +8057,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 가창면 가창로 1049 (가창면)",
+   "tel": "053-767-2619",
+   "telRaw": "0537672619",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8079,8 +8079,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%A4%EC%82%AC%EB%9E%91%EC%9E%AC%ED%99%9C%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%A4%EC%82%AC%EB%9E%91%EC%9E%AC%ED%99%9C%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%A4%EC%82%AC%EB%9E%91%EC%9E%AC%ED%99%9C%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000127",
@@ -8109,9 +8109,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 다사읍 세천로10길 36-5 (다사읍)",
+   "tel": "053-583-1155",
+   "telRaw": "0535831155",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8131,8 +8131,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EC%8B%AC%ED%9E%90%EB%A7%81%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EC%8B%AC%ED%9E%90%EB%A7%81%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EC%8B%AC%ED%9E%90%EB%A7%81%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000139",
@@ -8161,9 +8161,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 다사읍 서재로31길 6 (다사읍)",
+   "tel": "053-587-4241",
+   "telRaw": "0535874241",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8183,8 +8183,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%9E%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%EC%9E%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%EC%9E%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000151",
@@ -8213,9 +8213,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 화원읍 명천로 192 (화원읍)",
+   "tel": "053-632-8811",
+   "telRaw": "0536328811",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8235,8 +8235,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%99%94%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%ED%99%94%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%99%94%EC%9B%90%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000173",
@@ -8265,9 +8265,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 가창면 가창로10길 10 (가창면)",
+   "tel": "053-767-7100",
+   "telRaw": "0537677100",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8287,8 +8287,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8D%94%EB%82%98%EC%9D%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%8D%94%EB%82%98%EC%9D%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8D%94%EB%82%98%EC%9D%80%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000184",
@@ -8317,9 +8317,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 다사읍 죽곡1길 16-8 (다사읍)",
+   "tel": "053-588-5644",
+   "telRaw": "0535885644",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8339,8 +8339,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%A4%EC%82%AC%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%A4%EC%82%AC%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%A4%EC%82%AC%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000190",
@@ -8369,9 +8369,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 옥포읍 돌미상업로1길 16 7층 (옥포읍)",
+   "tel": "053-616-9090",
+   "telRaw": "0536169090",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8391,8 +8391,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%80%EC%A1%B1%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EA%B0%80%EC%A1%B1%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B0%80%EC%A1%B1%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000214",
@@ -8421,9 +8421,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 다사읍 다사로 25 (다사읍)",
+   "tel": "053-583-2646",
+   "telRaw": "0535832646",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8443,8 +8443,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A3%BD%EA%B3%A1%EA%B3%A8%EB%93%A0%EB%9D%BC%EC%9D%B4%ED%94%84%EC%BC%80%EC%96%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%A3%BD%EA%B3%A1%EA%B3%A8%EB%93%A0%EB%9D%BC%EC%9D%B4%ED%94%84%EC%BC%80%EC%96%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A3%BD%EA%B3%A1%EA%B3%A8%EB%93%A0%EB%9D%BC%EC%9D%B4%ED%94%84%EC%BC%80%EC%96%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000216",
@@ -8473,9 +8473,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 논공읍 금강로10길 19 (논공읍)",
+   "tel": "053-611-7119",
+   "telRaw": "0536117119",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8495,8 +8495,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%8B%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8B%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000225",
@@ -8525,9 +8525,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 유가읍 테크노상업로4길 8-11 4층 (유가읍)",
+   "tel": "053-617-9999",
+   "telRaw": "0536179999",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8547,8 +8547,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%AC%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%AC%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%AC%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000229",
@@ -8577,9 +8577,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 현풍읍 테크노상업로 20 5~7층호 (현풍읍)",
+   "tel": "053-716-1400",
+   "telRaw": "0537161400",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8599,8 +8599,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%A0%ED%97%88%EB%B8%8C%20%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%A0%ED%97%88%EB%B8%8C%20%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%A0%ED%97%88%EB%B8%8C%20%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12771000244",
@@ -8629,9 +8629,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 유가읍 테크노상업로4길 8-11 2,3층 (유가읍)",
+   "tel": "053-636-7676",
+   "telRaw": "0536367676",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8651,8 +8651,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%AC%EC%84%B1%EB%A7%88%EC%9D%8C%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%AC%EC%84%B1%EB%A7%88%EC%9D%8C%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%AC%EC%84%B1%EB%A7%88%EC%9D%8C%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000256",
@@ -8681,9 +8681,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 현풍읍 테크노상업로 34 (현풍읍)",
+   "tel": "053-615-9988",
+   "telRaw": "0536159988",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8703,8 +8703,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%98%84%ED%92%8D%ED%9A%A8%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%ED%98%84%ED%92%8D%ED%9A%A8%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%98%84%ED%92%8D%ED%9A%A8%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000265",
@@ -8733,9 +8733,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 논공읍 금강로10길 6-8 (논공읍)",
+   "tel": "053-617-0900",
+   "telRaw": "0536170900",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8755,8 +8755,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%A7%88%EC%9D%8C%EB%8B%A4%ED%95%B4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%A7%88%EC%9D%8C%EB%8B%A4%ED%95%B4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%A7%88%EC%9D%8C%EB%8B%A4%ED%95%B4%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000275",
@@ -8785,9 +8785,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 다사읍 다사로4길 25 (다사읍)",
+   "tel": "053-588-7090",
+   "telRaw": "0535887090",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8807,8 +8807,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8A%A4%EB%A7%88%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%8A%A4%EB%A7%88%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8A%A4%EB%A7%88%EC%9D%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000282",
@@ -8837,9 +8837,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 화원읍 성천로42길 33-13 (화원읍)",
+   "tel": "053-247-9988",
+   "telRaw": "0532479988",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8859,8 +8859,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%95%9C%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%ED%95%9C%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%95%9C%EC%84%B1%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000292",
@@ -8889,9 +8889,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 논공읍 금강로10길 15 (논공읍)",
+   "tel": "053-611-7118",
+   "telRaw": "0536117118",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8911,8 +8911,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8C%80%EA%B5%AC%EC%8B%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%8C%80%EA%B5%AC%EC%8B%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "12771000315",
@@ -8941,9 +8941,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 유가읍 테크노대로5길 108 (유가읍)",
+   "tel": "053-616-0009",
+   "telRaw": "0536160009",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -8963,8 +8963,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%AA%85%ED%92%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%AA%85%ED%92%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%AA%85%ED%92%88%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "12771000320",
@@ -8993,9 +8993,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 달성군 현풍읍 테크노북로 51 (현풍읍)",
+   "tel": "053-611-4488",
+   "telRaw": "0536114488",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -9015,8 +9015,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%A4%EC%8B%9C%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%A4%EC%8B%9C%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%A4%EC%8B%9C%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8B%AC%EC%84%B1%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "14772000013",
@@ -9045,9 +9045,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 군위군 군위읍 대북길 131 (군위읍)",
+   "tel": "054-382-1288",
+   "telRaw": "0543821288",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -9067,8 +9067,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=SMS%EA%B7%B8%EB%A6%B0%ED%9E%90%20%EA%B5%B0%EC%9C%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B5%B0%EC%9C%84%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/SMS%EA%B7%B8%EB%A6%B0%ED%9E%90%20%EA%B5%B0%EC%9C%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B5%B0%EC%9C%84%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=SMS%EA%B7%B8%EB%A6%B0%ED%9E%90%20%EA%B5%B0%EC%9C%84%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B5%B0%EC%9C%84%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "14772000029",
@@ -9097,9 +9097,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "대구광역시 군위군 부계면 한티로 2246 (부계면)",
+   "tel": "054-383-0356",
+   "telRaw": "0543830356",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -9119,8 +9119,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%B1%EC%86%A1%ED%95%9C%EB%A7%88%EC%9D%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B5%B0%EC%9C%84%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%B0%B1%EC%86%A1%ED%95%9C%EB%A7%88%EC%9D%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B5%B0%EC%9C%84%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B0%B1%EC%86%A1%ED%95%9C%EB%A7%88%EC%9D%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C%20%EA%B5%B0%EC%9C%84%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   }
  ]
 }

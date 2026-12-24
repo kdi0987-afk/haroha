@@ -13,12 +13,12 @@
    "성북구": "290",
    "중랑구": "260"
   },
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "count": 16,
   "gradeBasis": "2025년 정기평가",
   "countBasis": "2026년 12월 공단 신고값",
   "source": "국민건강보험공단 장기요양기관 시설별 상세·신고값(2026-12) + 각 시설 공개 자료(요양24·구글 후기) 정리",
-  "note": "정원·현원·대기·성별 인원은 공단 신고값이며, 방문 전 전화로 최신 자리를 확인하세요.",
+  "note": "정원·현원·대기·성별 인원은 공단 신고값이며, 방문 전 전화로 최신 자리를 확인하세요. 2026-12-24 공단 시설별 상세조회(15058856) 일반현황으로 설립구분(ownerType/ownerLabel)·전화번호·주소·지정일 보강.",
   "curated": true,
   "detailCount": 16
  },
@@ -177,8 +177,8 @@
    "kind": "A03",
    "designated": "2017-06-13",
    "reported": "2017-06-13",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "gil",
@@ -229,8 +229,8 @@
    "kind": "A03",
    "designated": "2013-10-07",
    "reported": "2013-10-04",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "sungshin",
@@ -281,8 +281,8 @@
    "kind": "A03",
    "designated": "2012-09-21",
    "reported": "2012-09-21",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "jungnang",
@@ -386,8 +386,8 @@
    "kind": "A03",
    "designated": "2008-06-23",
    "reported": "2001-05-11",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "bumo",
@@ -438,8 +438,8 @@
    "kind": "A03",
    "designated": "2010-03-01",
    "reported": "2010-03-01",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "yurin",
@@ -489,8 +489,8 @@
    "kind": "A03",
    "designated": "2010-03-01",
    "reported": "2010-03-01",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "jingak",
@@ -541,8 +541,8 @@
    "kind": "A03",
    "designated": "2009-09-18",
    "reported": "2009-09-18",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "youngki",
@@ -593,8 +593,8 @@
    "kind": "A03",
    "designated": "2008-06-10",
    "reported": "2005-03-03",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "neulsarang",
@@ -643,8 +643,8 @@
    "kind": "A03",
    "designated": "2010-07-26",
    "reported": "2010-07-26",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "aplushappy",
@@ -694,8 +694,8 @@
    "kind": "A03",
    "designated": "2015-11-04",
    "reported": "2015-11-04",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "nowonbokji",
@@ -746,8 +746,8 @@
    "kind": "A03",
    "designated": "2013-06-11",
    "reported": "2013-06-10",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "nowonsilver",
@@ -798,8 +798,8 @@
    "kind": "A03",
    "designated": "2010-06-01",
    "reported": "2010-06-01",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "epogeun",
@@ -851,8 +851,8 @@
    "kind": "A03",
    "designated": "2023-10-30",
    "reported": "2023-10-20",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   }
  ]
 }

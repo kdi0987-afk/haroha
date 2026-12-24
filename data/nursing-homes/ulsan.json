@@ -12,10 +12,10 @@
   ],
   "count": 57,
   "detailCount": 0,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "curated": false,
   "source": "국민건강보험공단 장기요양기관 검색 서비스(15059029)",
-  "note": "공단 검색 API 목록 기준(기관유형 A03 노인요양시설). 상세(정원·현원·대기 등)는 detail=true인 항목만 반영."
+  "note": "공단 검색 API 목록 기준(기관유형 A03 노인요양시설). 상세(정원·현원·대기 등)는 detail=true인 항목만 반영. 2026-12-24 공단 시설별 상세조회(15058856) 일반현황으로 설립구분(ownerType/ownerLabel)·전화번호·주소·지정일 보강."
  },
  "items": [
   {
@@ -45,9 +45,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 성안1길 163 (성안동)",
+   "tel": "052-244-0066",
+   "telRaw": "0522440066",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -67,8 +67,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B5%AD%EB%AF%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B5%AD%EB%AF%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B5%AD%EB%AF%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13111000007",
@@ -97,9 +97,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 성안9길 18 (성안동)",
+   "tel": "052-248-7500",
+   "telRaw": "0522487500",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -119,8 +119,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8A%98%ED%91%B8%EB%A5%B8%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8A%98%ED%91%B8%EB%A5%B8%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8A%98%ED%91%B8%EB%A5%B8%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13111000008",
@@ -149,9 +149,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 성안9길 18 (성안동)",
+   "tel": "052-243-0005",
+   "telRaw": "0522430005",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -171,8 +171,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8A%98%ED%91%B8%EB%A5%B8%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8A%98%ED%91%B8%EB%A5%B8%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8A%98%ED%91%B8%EB%A5%B8%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13111000009",
@@ -201,9 +201,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 산전길 131 (동동)",
+   "tel": "052-281-0691",
+   "telRaw": "0522810691",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -223,8 +223,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%88%EB%9E%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%88%EB%9E%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EB%9E%91%EC%86%8C%EA%B7%9C%EB%AA%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13111000082",
@@ -253,9 +253,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 백양로 205 (성안동)",
+   "tel": "052-222-8155",
+   "telRaw": "0522228155",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -275,8 +275,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%B1%EC%A0%95%EC%95%A0%20%EA%B1%B4%EA%B0%95%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B0%B1%EC%A0%95%EC%95%A0%20%EA%B1%B4%EA%B0%95%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B0%B1%EC%A0%95%EC%95%A0%20%EA%B1%B4%EA%B0%95%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13111000143",
@@ -305,9 +305,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 성안1길 169 (성안동)",
+   "tel": "052-958-0100",
+   "telRaw": "0529580100",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -327,8 +327,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EC%9E%90%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EC%9E%90%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EC%9E%90%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13111000163",
@@ -357,9 +357,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 해오름길 11-8 상가동 (반구동)",
+   "tel": "052-945-1945",
+   "telRaw": "0529451945",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -379,8 +379,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EC%A0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EC%A0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EC%A0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13111000175",
@@ -409,9 +409,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 백양로 147 (성안동)",
+   "tel": "052-246-8061",
+   "telRaw": "0522468061",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -461,9 +461,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 백양로 104-1 (성안동)",
+   "tel": "052-246-1004",
+   "telRaw": "0522461004",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -483,8 +483,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%A8%EB%88%84%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%A8%EB%88%84%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%A8%EB%88%84%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13111000188",
@@ -513,9 +513,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 성안로 127 (성안동)",
+   "tel": "052-212-9989",
+   "telRaw": "0522129989",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -535,8 +535,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=9988%EC%84%B1%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/9988%EC%84%B1%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=9988%EC%84%B1%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13111000194",
@@ -565,9 +565,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 번영로 432 4-7층 (복산동)",
+   "tel": "052-297-4647",
+   "telRaw": "0522974647",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -587,8 +587,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%98%EB%8F%84%EB%9E%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%98%EB%8F%84%EB%9E%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%82%98%EB%8F%84%EB%9E%8C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13111000200",
@@ -617,9 +617,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 반구정12길 75 (반구동)",
+   "tel": "052-911-9234",
+   "telRaw": "0529119234",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -639,8 +639,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9C%84%EB%93%9C%EC%9A%B0%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9C%84%EB%93%9C%EC%9A%B0%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9C%84%EB%93%9C%EC%9A%B0%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13111000203",
@@ -669,9 +669,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 학성로 115 (옥교동)",
+   "tel": "052-978-8000",
+   "telRaw": "0529788000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -691,8 +691,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%91%B8%EB%A5%B8%EC%84%B8%EC%83%81%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%91%B8%EB%A5%B8%EC%84%B8%EC%83%81%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%91%B8%EB%A5%B8%EC%84%B8%EC%83%81%ED%9A%A8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13111000212",
@@ -721,9 +721,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 구교9길 5 (반구동)",
+   "tel": "052-293-9006",
+   "telRaw": "0522939006",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -743,8 +743,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B2%A0%EB%A6%AC%EA%B5%BF%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%B2%A0%EB%A6%AC%EA%B5%BF%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B2%A0%EB%A6%AC%EA%B5%BF%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13111000225",
@@ -773,9 +773,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 구교6길 6 201호 (반구동)",
+   "tel": "052-260-3191",
+   "telRaw": "0522603191",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -795,8 +795,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%88%EC%8B%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%88%EC%8B%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%88%EC%8B%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13111000243",
@@ -825,9 +825,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 중구 성안2길 27 (성안동)",
+   "tel": "052-246-2004",
+   "telRaw": "0522462004",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -847,8 +847,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%A8%EB%88%84%EB%A6%AC%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%A8%EB%88%84%EB%A6%AC%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%A8%EB%88%84%EB%A6%AC%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%A4%91%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13114000063",
@@ -877,9 +877,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 남구 산업로303번길 29 (선암동)",
+   "tel": "052-268-2056",
+   "telRaw": "0522682056",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -899,8 +899,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B0%80%EC%98%A8%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B0%80%EC%98%A8%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B0%80%EC%98%A8%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13114000147",
@@ -929,9 +929,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 남구 두왕로322번길 6-10 (신정동)",
+   "tel": "052-277-9000",
+   "telRaw": "0522779000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -951,8 +951,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B8%EC%82%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B8%EC%82%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9A%B8%EC%82%B0%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13114000155",
@@ -981,9 +981,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 남구 중앙로 287 (신정동)",
+   "tel": "052-258-5174",
+   "telRaw": "0522585174",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1003,8 +1003,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8A%90%ED%8B%B0%EB%82%98%EB%AC%B4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8A%90%ED%8B%B0%EB%82%98%EB%AC%B4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8A%90%ED%8B%B0%EB%82%98%EB%AC%B4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13114000177",
@@ -1033,9 +1033,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 남구 두왕로 335 (신정동)",
+   "tel": "052-269-3500",
+   "telRaw": "0522693500",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1055,8 +1055,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%98%A4%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%98%A4%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%98%A4%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13114000217",
@@ -1085,9 +1085,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 남구 번영로 178-1 (달동)",
+   "tel": "052-261-5055",
+   "telRaw": "0522615055",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1107,8 +1107,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%96%89%EB%B3%B5%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%EC%82%AC%EB%9E%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13114000264",
@@ -1137,9 +1137,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 남구 대학로 144 5~8층 (무거동)",
+   "tel": "052-277-8881",
+   "telRaw": "0522778881",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1159,8 +1159,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8E%98%EB%B0%80%EB%A6%AC%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%8E%98%EB%B0%80%EB%A6%AC%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%8E%98%EB%B0%80%EB%A6%AC%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13114000269",
@@ -1189,9 +1189,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 남구 삼산로 32 지하1층~5층 (신정동)",
+   "tel": "052-276-0001",
+   "telRaw": "0522760001",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1211,8 +1211,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B3%B5%EC%97%85%ED%83%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B3%B5%EC%97%85%ED%83%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B3%B5%EC%97%85%ED%83%91%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13114000273",
@@ -1241,9 +1241,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 남구 신정로106번길 4 지하1~5층 (신정동)",
+   "tel": "052-700-0099",
+   "telRaw": "0527000099",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1263,8 +1263,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8A%98%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8A%98%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8A%98%EB%B4%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13114000305",
@@ -1293,9 +1293,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 남구 중앙로 92 (신정동)",
+   "tel": "052-257-8899",
+   "telRaw": "0522578899",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1315,8 +1315,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%98%9C%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%98%9C%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%98%9C%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%82%A8%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13117000004",
@@ -1345,9 +1345,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 동구 봉수로 28 (방어동)",
+   "tel": "052-252-6200",
+   "telRaw": "0522526200",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1367,8 +1367,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8B%A4%EB%B9%84%EB%8B%A4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%8B%A4%EB%B9%84%EB%8B%A4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8B%A4%EB%B9%84%EB%8B%A4%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13117000038",
@@ -1397,9 +1397,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 동구 방어진순환도로 1271 (서부동)",
+   "tel": "052-252-1100",
+   "telRaw": "0522521100",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1419,8 +1419,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B8%EC%82%B0%EB%8F%99%EA%B5%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B8%EC%82%B0%EB%8F%99%EA%B5%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9A%B8%EC%82%B0%EB%8F%99%EA%B5%AC%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "public",
+   "ownerLabel": "지자체"
   },
   {
    "id": "13117000090",
@@ -1449,9 +1449,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 동구 대송로 142-1 (화정동)",
+   "tel": "052-252-0606",
+   "telRaw": "0522520606",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1471,8 +1471,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%99%94%EC%A0%95%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%ED%99%94%EC%A0%95%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%99%94%EC%A0%95%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%8F%99%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13120000001",
@@ -1501,9 +1501,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 북구 덕곡길 47 (천곡동)",
+   "tel": "052-286-7111",
+   "telRaw": "0522867111",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1523,8 +1523,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B8%EC%82%B0%EB%AA%85%EC%84%B1%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B8%EC%82%B0%EB%AA%85%EC%84%B1%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9A%B8%EC%82%B0%EB%AA%85%EC%84%B1%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13120000014",
@@ -1553,9 +1553,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 북구 농서로 71-30 (상안동)",
+   "tel": "052-295-0003",
+   "telRaw": "0522950003",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1575,8 +1575,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%98%EB%A6%BC%EC%A2%85%ED%95%A9%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%98%EB%A6%BC%EC%A2%85%ED%95%A9%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%98%EB%A6%BC%EC%A2%85%ED%95%A9%EB%B3%B5%EC%A7%80%EC%84%BC%ED%84%B0%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13120000077",
@@ -1605,9 +1605,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 북구 두부곡1길 20 (연암동)",
+   "tel": "052-288-3358",
+   "telRaw": "0522883358",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1627,8 +1627,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B8%EC%82%B0%ED%98%84%EB%8C%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B8%EC%82%B0%ED%98%84%EB%8C%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9A%B8%EC%82%B0%ED%98%84%EB%8C%80%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13120000113",
@@ -1657,9 +1657,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 북구 명촌1길 17-4 2층 (진장동)",
+   "tel": "052-716-6991",
+   "telRaw": "0527166991",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1679,8 +1679,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%B0%EC%84%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%B0%EC%84%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%B0%EC%84%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13120000124",
@@ -1709,9 +1709,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 북구 중산공업로 167 (중산동)",
+   "tel": "052-286-8800",
+   "telRaw": "0522868800",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1731,8 +1731,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B8%EC%82%B0%EB%B6%81%EA%B5%AC%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%84%BC%ED%84%B0%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B8%EC%82%B0%EB%B6%81%EA%B5%AC%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%84%BC%ED%84%B0%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9A%B8%EC%82%B0%EB%B6%81%EA%B5%AC%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%84%BC%ED%84%B0%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "public",
+   "ownerLabel": "지자체"
   },
   {
    "id": "13120000126",
@@ -1761,9 +1761,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 북구 무룡로 128 (연암동)",
+   "tel": "052-288-3590",
+   "telRaw": "0522883590",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1783,8 +1783,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EA%B8%88%EB%B9%9B%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EA%B8%88%EB%B9%9B%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EA%B8%88%EB%B9%9B%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13120000145",
@@ -1813,9 +1813,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 북구 아진로 31 (상안동)",
+   "tel": "052-282-2336",
+   "telRaw": "0522822336",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1835,8 +1835,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%86%8D%EC%86%8C%EC%95%84%EB%8A%91%ED%95%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EB%86%8D%EC%86%8C%EC%95%84%EB%8A%91%ED%95%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%86%8D%EC%86%8C%EC%95%84%EB%8A%91%ED%95%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13120000147",
@@ -1865,9 +1865,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 북구 지당3길 16 (송정동)",
+   "tel": "052-289-8800",
+   "telRaw": "0522898800",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1887,8 +1887,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%86%A1%EC%A0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "naverUrl": "https://map.naver.com/p/search/%EC%86%A1%EC%A0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%86%A1%EC%A0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EB%B6%81%EA%B5%AC",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13171000008",
@@ -1917,9 +1917,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 두동면 두동로 1079-43 (두동면)",
+   "tel": "052-262-2023",
+   "telRaw": "0522622023",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1939,8 +1939,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%B0%ED%99%94%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%B0%ED%99%94%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%B0%ED%99%94%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13171000010",
@@ -1969,9 +1969,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 두서면 박달로 110-32 (두서면)",
+   "tel": "052-263-7971",
+   "telRaw": "0522637971",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1991,8 +1991,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EB%8F%84%EC%9D%98%EC%A7%91%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EB%8F%84%EC%9D%98%EC%A7%91%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EB%8F%84%EC%9D%98%EC%A7%91%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13171000011",
@@ -2021,9 +2021,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 온산읍 산성길 62-7 (온산읍)",
+   "tel": "052-707-1101",
+   "telRaw": "0527071101",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2043,8 +2043,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%8B%A0%EA%B4%91%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%8B%A0%EA%B4%91%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%8B%A0%EA%B4%91%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13171000012",
@@ -2073,9 +2073,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 삼동면 삼동로 670-18 (삼동면)",
+   "tel": "052-254-3101",
+   "telRaw": "0522543101",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2095,8 +2095,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B8%EC%82%B0%EB%85%B8%EC%9D%B8%EC%9D%98%EC%A7%91%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B8%EC%82%B0%EB%85%B8%EC%9D%B8%EC%9D%98%EC%A7%91%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9A%B8%EC%82%B0%EB%85%B8%EC%9D%B8%EC%9D%98%EC%A7%91%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13171000013",
@@ -2125,9 +2125,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 웅촌면 부채골길 57 (웅촌면)",
+   "tel": "052-261-7533",
+   "telRaw": "0522617533",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2147,8 +2147,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EB%AA%A8%EC%9D%98%EC%A7%91%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EB%AA%A8%EC%9D%98%EC%A7%91%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EB%AA%A8%EC%9D%98%EC%A7%91%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13171000014",
@@ -2177,9 +2177,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 언양읍 언양로 661-111 (언양읍)",
+   "tel": "052-263-3080",
+   "telRaw": "0522633080",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2199,8 +2199,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8F%84%EC%86%94%EC%B2%9C%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%8F%84%EC%86%94%EC%B2%9C%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8F%84%EC%86%94%EC%B2%9C%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13171000015",
@@ -2229,9 +2229,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 삼동면 삼동로 670-18 (삼동면)",
+   "tel": "052-254-0788",
+   "telRaw": "0522540788",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2251,8 +2251,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B8%EC%82%B0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B8%EC%82%B0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9A%B8%EC%82%B0%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13171000018",
@@ -2281,9 +2281,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 두서면 외와4길 25 (두서면)",
+   "tel": "052-264-1400",
+   "telRaw": "0522641400",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2303,8 +2303,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%82%B4%EC%99%80%EB%8F%99%EC%82%B0%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%82%B4%EC%99%80%EB%8F%99%EC%82%B0%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%82%B4%EC%99%80%EB%8F%99%EC%82%B0%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13171000090",
@@ -2333,9 +2333,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 삼남읍 향교로 78 (삼남읍)",
+   "tel": "052-263-7942",
+   "telRaw": "0522637942",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2355,8 +2355,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%AF%B8%EC%86%8C%EC%8B%A4%EB%B2%84%ED%99%88%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%AF%B8%EC%86%8C%EC%8B%A4%EB%B2%84%ED%99%88%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%AF%B8%EC%86%8C%EC%8B%A4%EB%B2%84%ED%99%88%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13171000095",
@@ -2385,9 +2385,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 삼남읍 상평강변길 29 (삼남읍)",
+   "tel": "052-263-9119",
+   "telRaw": "0522639119",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2407,8 +2407,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%96%89%EB%B3%B5%ED%95%9C%EC%8B%A4%EB%B2%84%ED%99%88%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%ED%96%89%EB%B3%B5%ED%95%9C%EC%8B%A4%EB%B2%84%ED%99%88%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%96%89%EB%B3%B5%ED%95%9C%EC%8B%A4%EB%B2%84%ED%99%88%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13171000134",
@@ -2437,9 +2437,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 서생면 해맞이로 897-3 (서생면)",
+   "tel": "052-239-6800",
+   "telRaw": "0522396800",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2459,8 +2459,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%83%9D%EC%8B%A4%EB%B2%84%ED%99%88%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%EC%83%9D%EC%8B%A4%EB%B2%84%ED%99%88%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%EC%83%9D%EC%8B%A4%EB%B2%84%ED%99%88%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13171000167",
@@ -2489,9 +2489,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 범서읍 천상1길 26-14 (범서읍)",
+   "tel": "052-248-1600",
+   "telRaw": "0522481600",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2511,8 +2511,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B2%9C%EC%83%81%EC%86%8C%EB%A7%9D%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%B2%9C%EC%83%81%EC%86%8C%EB%A7%9D%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B2%9C%EC%83%81%EC%86%8C%EB%A7%9D%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13171000172",
@@ -2541,9 +2541,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 범서읍 관문로 324-2 (범서읍)",
+   "tel": "052-707-0213",
+   "telRaw": "0527070213",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2563,8 +2563,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%B2%99%EA%B3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%B2%99%EA%B3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%B2%99%EA%B3%BC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13171000175",
@@ -2593,9 +2593,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 범서읍 지지길 40 (범서읍)",
+   "tel": "052-248-5885",
+   "telRaw": "0522485885",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2615,8 +2615,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%AC%EB%9E%91%EC%9D%98%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%82%AC%EB%9E%91%EC%9D%98%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%82%AC%EB%9E%91%EC%9D%98%EB%85%B8%EC%9D%B8%EC%A0%84%EB%AC%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13171000176",
@@ -2645,9 +2645,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 온양읍 옥수곡길 31 (온양읍)",
+   "tel": "052-239-4462",
+   "telRaw": "0522394462",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2667,8 +2667,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%B0%B1%EC%96%91%EC%8B%A4%EB%B2%84%ED%99%88%20%EC%A0%84%EC%9B%90%EC%83%9D%ED%99%9C%EC%96%B4%EB%A5%B4%EC%8B%A0%EC%9D%98%EC%A7%91%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%B0%B1%EC%96%91%EC%8B%A4%EB%B2%84%ED%99%88%20%EC%A0%84%EC%9B%90%EC%83%9D%ED%99%9C%EC%96%B4%EB%A5%B4%EC%8B%A0%EC%9D%98%EC%A7%91%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%B0%B1%EC%96%91%EC%8B%A4%EB%B2%84%ED%99%88%20%EC%A0%84%EC%9B%90%EC%83%9D%ED%99%9C%EC%96%B4%EB%A5%B4%EC%8B%A0%EC%9D%98%EC%A7%91%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13171000206",
@@ -2697,9 +2697,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 온산읍 온덕1길 39 5,6층 (온산읍)",
+   "tel": "052-237-8855",
+   "telRaw": "0522378855",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2719,8 +2719,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%9C%EC%9A%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%9C%EC%9A%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%9C%EC%9A%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13171000227",
@@ -2749,9 +2749,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 상북면 상북로 320 1층 (상북면)",
+   "tel": "052-263-3335",
+   "telRaw": "0522633335",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2771,8 +2771,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EB%8B%B4%EC%9D%98%EC%A7%91%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EB%8B%B4%EC%9D%98%EC%A7%91%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EB%8B%B4%EC%9D%98%EC%A7%91%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13171000244",
@@ -2801,9 +2801,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 삼남읍 자수정로 91 (삼남읍)",
+   "tel": "052-707-1177",
+   "telRaw": "0527071177",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2823,8 +2823,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%BC%EB%82%A8%EC%95%8C%ED%94%84%EC%8A%A4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%82%BC%EB%82%A8%EC%95%8C%ED%94%84%EC%8A%A4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%82%BC%EB%82%A8%EC%95%8C%ED%94%84%EC%8A%A4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13171000252",
@@ -2853,9 +2853,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 온양읍 솔밭1길 30-9 (온양읍)",
+   "tel": "052-239-8820",
+   "telRaw": "0522398820",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2875,8 +2875,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%AF%BC%EB%93%A4%EB%A0%88%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EB%AF%BC%EB%93%A4%EB%A0%88%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%AF%BC%EB%93%A4%EB%A0%88%EC%8B%A4%EB%B2%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13171000256",
@@ -2905,9 +2905,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 범서읍 송현길 75 (범서읍)",
+   "tel": "052-241-9009",
+   "telRaw": "0522419009",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2927,8 +2927,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%9A%A8%EC%9E%90%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%ED%9A%A8%EC%9E%90%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%9A%A8%EC%9E%90%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13171000288",
@@ -2957,9 +2957,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "울산광역시 울주군 범서읍 천상길 68 (범서읍)",
+   "tel": "052-713-8855",
+   "telRaw": "0527138855",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -2979,8 +2979,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B8%EC%82%B0%ED%98%B8%EC%88%98%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B8%EC%82%B0%ED%98%B8%EC%88%98%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9A%B8%EC%82%B0%ED%98%B8%EC%88%98%EC%9A%94%EC%96%91%EC%9B%90%20%EC%9A%B8%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%9A%B8%EC%A3%BC%EA%B5%B0",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   }
  ]
 }

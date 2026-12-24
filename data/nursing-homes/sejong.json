@@ -8,10 +8,10 @@
   ],
   "count": 24,
   "detailCount": 0,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "curated": false,
   "source": "국민건강보험공단 장기요양기관 검색 서비스(15059029)",
-  "note": "공단 검색 API 목록 기준(기관유형 A03 노인요양시설). 상세(정원·현원·대기 등)는 detail=true인 항목만 반영."
+  "note": "공단 검색 API 목록 기준(기관유형 A03 노인요양시설). 상세(정원·현원·대기 등)는 detail=true인 항목만 반영. 2026-12-24 공단 시설별 상세조회(15058856) 일반현황으로 설립구분(ownerType/ownerLabel)·전화번호·주소·지정일 보강."
  },
  "items": [
   {
@@ -41,9 +41,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 조치원읍 조치원5길 11 (조치원읍)",
+   "tel": "044-865-1101",
+   "telRaw": "0448651101",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -63,8 +63,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%EC%97%90%EB%8D%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EC%97%90%EB%8D%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%A2%85%EC%97%90%EB%8D%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000090",
@@ -93,9 +93,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 조치원읍 충현로 101 (조치원읍)",
+   "tel": "044-862-1755",
+   "telRaw": "0448621755",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -115,8 +115,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%EC%B2%9C%EC%95%A0%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EC%B2%9C%EC%95%A0%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%A2%85%EC%B2%9C%EC%95%A0%EC%95%88%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000099",
@@ -145,9 +145,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 금남면 성덕영곡길 97-9 (금남면)",
+   "tel": "044-867-1365",
+   "telRaw": "0448671365",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -167,8 +167,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B1%EB%8D%95%ED%9A%A8%EC%84%B1%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B1%EB%8D%95%ED%9A%A8%EC%84%B1%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B1%EB%8D%95%ED%9A%A8%EC%84%B1%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000113",
@@ -197,9 +197,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 전동면 솔티로 361-15 (전동면)",
+   "tel": "044-866-9740",
+   "telRaw": "0448669740",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -219,8 +219,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%ED%8F%89%EA%B0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%ED%8F%89%EA%B0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%A2%85%EC%8B%A4%EB%B2%84%ED%83%80%EC%9A%B4%20%ED%8F%89%EA%B0%95%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000133",
@@ -249,9 +249,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 전동면 금이로 441-6 (전동면)",
+   "tel": "044-862-0123",
+   "telRaw": "0448620123",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -271,8 +271,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=VIP%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/VIP%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=VIP%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000150",
@@ -301,9 +301,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 금남면 성덕영곡길 150 (금남면)",
+   "tel": "044-866-8660",
+   "telRaw": "0448668660",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -323,8 +323,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%ED%95%B4%EB%B0%80%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%ED%95%B4%EB%B0%80%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%A2%85%ED%95%B4%EB%B0%80%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000160",
@@ -353,9 +353,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 마음로 272-3 3,6층 (고운동)",
+   "tel": "044-905-2000",
+   "telRaw": "0449052000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -375,8 +375,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%EB%A7%88%EC%9D%8C%EC%88%B2%EC%9A%94%EC%96%91%EC%9B%90%20%EA%B3%A0%EC%9A%B4%EC%A0%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EB%A7%88%EC%9D%8C%EC%88%B2%EC%9A%94%EC%96%91%EC%9B%90%20%EA%B3%A0%EC%9A%B4%EC%A0%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%A2%85%EB%A7%88%EC%9D%8C%EC%88%B2%EC%9A%94%EC%96%91%EC%9B%90%20%EA%B3%A0%EC%9A%B4%EC%A0%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13611000162",
@@ -405,9 +405,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 장군면 정계길 154 (장군면)",
+   "tel": "044-905-1000",
+   "telRaw": "0449051000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -427,8 +427,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EB%8D%94%20%EC%82%AC%EB%9E%91%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EB%8D%94%20%EC%82%AC%EB%9E%91%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EB%8D%94%20%EC%82%AC%EB%9E%91%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000166",
@@ -457,9 +457,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 조치원읍 충현로 3 3,4,5층 (조치원읍)",
+   "tel": "044-862-4008",
+   "telRaw": "0448624008",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -479,8 +479,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%A2%85%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000167",
@@ -509,9 +509,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 조치원읍 새내로 197-6 (조치원읍)",
+   "tel": "044-867-1253",
+   "telRaw": "0448671253",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -531,8 +531,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%EA%B5%BF%EB%AA%A8%EB%8B%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EA%B5%BF%EB%AA%A8%EB%8B%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%A2%85%EA%B5%BF%EB%AA%A8%EB%8B%9D%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000168",
@@ -561,9 +561,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 금남면 도남2길 70 (금남면)",
+   "tel": "044-866-3000",
+   "telRaw": "0448663000",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -583,8 +583,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A1%B0%EC%9D%B4%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A1%B0%EC%9D%B4%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A1%B0%EC%9D%B4%EC%8B%A4%EB%B2%84%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000182",
@@ -613,9 +613,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 조치원읍 수원지1길 16 (조치원읍)",
+   "tel": "044-864-8521",
+   "telRaw": "0448648521",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -665,9 +665,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 조치원읍 문화6길 6 (조치원읍)",
+   "tel": "044-868-7172",
+   "telRaw": "0448687172",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -687,8 +687,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9D%B4%EB%A3%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%9D%B4%EB%A3%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9D%B4%EB%A3%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000220",
@@ -717,9 +717,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 세종로 1234-12 4, 5층 (아름동)",
+   "tel": "044-866-8300",
+   "telRaw": "0448668300",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -739,8 +739,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%A2%85%ED%94%8C%EB%9E%98%ED%8B%B0%EB%8A%84%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000224",
@@ -769,9 +769,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 장군면 영평사길 3-8 (장군면)",
+   "tel": "044-862-8890",
+   "telRaw": "0448628890",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -791,8 +791,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%97%84%EB%A7%88%EC%9D%98%20%EC%A0%95%EC%9B%90%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%97%84%EB%A7%88%EC%9D%98%20%EC%A0%95%EC%9B%90%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%97%84%EB%A7%88%EC%9D%98%20%EC%A0%95%EC%9B%90%20%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000225",
@@ -821,9 +821,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 달빛1로 131 5층 (아름동)",
+   "tel": "044-864-7655",
+   "telRaw": "0448647655",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -843,8 +843,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%EB%A7%88%EC%9D%8C%EC%88%B2%EC%9A%94%EC%96%91%EC%9B%90%EC%95%84%EB%A6%84%EC%A0%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EB%A7%88%EC%9D%8C%EC%88%B2%EC%9A%94%EC%96%91%EC%9B%90%EC%95%84%EB%A6%84%EC%A0%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%A2%85%EB%A7%88%EC%9D%8C%EC%88%B2%EC%9A%94%EC%96%91%EC%9B%90%EC%95%84%EB%A6%84%EC%A0%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13611000228",
@@ -873,9 +873,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 장군면 장척로 392 (장군면)",
+   "tel": "044-866-3275",
+   "telRaw": "0448663275",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -895,8 +895,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%9A%B0%EB%A6%AC%ED%95%A8%EA%BB%98%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%9A%B0%EB%A6%AC%ED%95%A8%EA%BB%98%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%9A%B0%EB%A6%AC%ED%95%A8%EA%BB%98%EC%9E%AC%ED%99%9C%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13611000233",
@@ -925,9 +925,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 조치원읍 장안로 70 (조치원읍)",
+   "tel": "044-868-0222",
+   "telRaw": "0448680222",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -947,8 +947,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%A2%85%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000235",
@@ -977,9 +977,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 연서면 월성로 141 (연서면)",
+   "tel": "044-863-7003",
+   "telRaw": "0448637003",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -999,8 +999,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%EB%85%B8%EB%B8%94%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EB%85%B8%EB%B8%94%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%A2%85%EB%85%B8%EB%B8%94%EC%BC%80%EC%96%B4%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "private",
+   "ownerLabel": "개인"
   },
   {
    "id": "13611000061",
@@ -1029,9 +1029,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 연서면 두루봉길 7-14 (연서면)",
+   "tel": "044-867-1578",
+   "telRaw": "0448671578",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1051,8 +1051,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%EC%9A%B0%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%EC%9A%B0%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%A2%85%EC%9A%B0%EB%A6%AC%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "13611000067",
@@ -1081,9 +1081,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 전동면 운주산로 316 (전동면)",
+   "tel": "044-864-3955",
+   "telRaw": "0448643955",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1103,8 +1103,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%84%B8%EC%A2%85%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%84%B8%EC%A2%85%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%84%B8%EC%A2%85%ED%96%89%EB%B3%B5%EC%9A%94%EC%96%91%EC%9B%90%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "14473000004",
@@ -1133,9 +1133,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 연동면 새말다복동길 65 (연동면)",
+   "tel": "044-865-0905",
+   "telRaw": "0448650905",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1155,8 +1155,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%ED%8F%89%EC%95%88%EC%9D%98%EC%A7%91%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%ED%8F%89%EC%95%88%EC%9D%98%EC%A7%91%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%ED%8F%89%EC%95%88%EC%9D%98%EC%A7%91%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "14473000005",
@@ -1185,9 +1185,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 전의면 삼성당1길 52-32 (전의면)",
+   "tel": "044-862-8268",
+   "telRaw": "0448628268",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1207,8 +1207,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%A0%84%EC%9D%98%EC%9A%94%EC%85%89%EC%9D%98%EC%A7%91%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%A0%84%EC%9D%98%EC%9A%94%EC%85%89%EC%9D%98%EC%A7%91%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%A0%84%EC%9D%98%EC%9A%94%EC%85%89%EC%9D%98%EC%A7%91%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   },
   {
    "id": "14473000006",
@@ -1237,9 +1237,9 @@
    "dementia": false,
    "mealMonth": null,
    "reason": "",
-   "addr": "",
-   "tel": "",
-   "telRaw": "",
+   "addr": "세종특별자치시 연서면 효교동길 123-2 (연서면)",
+   "tel": "044-867-2080",
+   "telRaw": "0448672080",
    "telNote": "",
    "transit": "",
    "rooms": "",
@@ -1259,8 +1259,8 @@
    "googleUrl": "https://www.google.com/maps/search/?api=1&query=%EC%82%AC%EB%9E%91%EC%9D%98%EB%A7%88%EC%9D%84%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "naverUrl": "https://map.naver.com/p/search/%EC%82%AC%EB%9E%91%EC%9D%98%EB%A7%88%EC%9D%84%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
    "kakaoUrl": "https://map.kakao.com/?q=%EC%82%AC%EB%9E%91%EC%9D%98%EB%A7%88%EC%9D%84%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C%20%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C",
-   "ownerType": "check",
-   "ownerLabel": "상세 확인"
+   "ownerType": "corp",
+   "ownerLabel": "법인"
   }
  ]
 }
