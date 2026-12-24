@@ -8,10 +8,117 @@
  "source": "국민건강보험공단 장기요양기관 검색 서비스(15059029) · 시설별 상세조회 서비스(15058856)",
  "totalCount": 4951,
  "detail": {
-  "status": "pending_approval",
+  "status": "approved_not_merged",
   "detailedCount": 16,
   "totalCount": 4951,
-  "note": "시설별 상세조회 서비스(15058856) 승인 반영 대기 중 · 승인 후 재실행 시 자동 병합"
+  "note": "시설별 상세조회 서비스(15058856) 승인 확인(2026-12-24) · 전국 상세 보강 전(현재 16곳)"
+ },
+ "ownerCounts": {
+  "basis": "시설명 표기 기준 자동 분류(공단 목록에 설립구분 없음 · 15058856 상세 연동 전)",
+  "total": {
+   "count": 4951,
+   "public": 66,
+   "corp": 54,
+   "check": 4831
+  },
+  "bySido": {
+   "서울특별시": {
+    "count": 259,
+    "public": 24,
+    "corp": 2,
+    "check": 233
+   },
+   "부산광역시": {
+    "count": 110,
+    "public": 0,
+    "corp": 2,
+    "check": 108
+   },
+   "충청북도": {
+    "count": 246,
+    "public": 6,
+    "corp": 3,
+    "check": 237
+   },
+   "충청남도": {
+    "count": 268,
+    "public": 4,
+    "corp": 3,
+    "check": 261
+   },
+   "대구광역시": {
+    "count": 175,
+    "public": 0,
+    "corp": 3,
+    "check": 172
+   },
+   "대전광역시": {
+    "count": 120,
+    "public": 1,
+    "corp": 2,
+    "check": 117
+   },
+   "강원특별자치도": {
+    "count": 249,
+    "public": 5,
+    "corp": 2,
+    "check": 242
+   },
+   "경상북도": {
+    "count": 345,
+    "public": 2,
+    "corp": 5,
+    "check": 338
+   },
+   "경기도": {
+    "count": 1786,
+    "public": 9,
+    "corp": 22,
+    "check": 1755
+   },
+   "경상남도": {
+    "count": 247,
+    "public": 3,
+    "corp": 4,
+    "check": 240
+   },
+   "인천광역시": {
+    "count": 437,
+    "public": 3,
+    "corp": 3,
+    "check": 431
+   },
+   "제주특별자치도": {
+    "count": 60,
+    "public": 2,
+    "corp": 0,
+    "check": 58
+   },
+   "전북특별자치도": {
+    "count": 200,
+    "public": 2,
+    "corp": 0,
+    "check": 198
+   },
+   "전남광주통합특별시": {
+    "count": 368,
+    "public": 3,
+    "corp": 3,
+    "check": 362
+   },
+   "세종특별자치시": {
+    "count": 24,
+    "public": 1,
+    "corp": 0,
+    "check": 23
+   },
+   "울산광역시": {
+    "count": 57,
+    "public": 1,
+    "corp": 0,
+    "check": 56
+   }
+  }
  },
  "regions": {
   "서울특별시": {
