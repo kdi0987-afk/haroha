@@ -21,16 +21,16 @@
   "aceptncSource": "국민건강보험공단 장기요양기관 시설별 상세조회 서비스(15058856) getAceptncNmprDetailInfoItem02",
   "metrics": {
    "basis": "공단 입소인원 상세(15058856) getAceptncNmprDetailInfoItem02 · 2026-12-25 전국 수집(4,951/4,951 응답)",
-   "capKnown": 4950,
+   "capKnown": 4940,
    "curKnown": 4883,
-   "vacKnown": 4883,
+   "vacKnown": 4875,
    "vacPositive": 3747,
-   "vacZero": 1136,
-   "vacNull": 68,
+   "vacZero": 1128,
+   "vacNull": 76,
    "waitKnown": 3148,
    "waitNull": 1803,
    "waitLe5": 2646,
-   "note": "정원(totPer)·현원 남/여(maNowPer/fmNowPer)·대기 남/여(maRsvPer/fmRsvPer)만 API 제공. 공란은 null(공단 미신고)로 두며 0으로 채우지 않았다. 기준일·치매전담실 정원/현원 필드는 API에 없음. 큐레이션 16곳의 기존 정원·현원·대기 값은 유지."
+   "note": "정원(totPer)·현원 남/여(maNowPer/fmNowPer)·대기 남/여(maRsvPer/fmRsvPer)만 API 제공. 공란은 null(공단 미신고)로 두며 0으로 채우지 않았다. 정원(totPer)이 0으로 오는 10곳도 정원 미신고(null)로 둠. 기준일·치매전담실 정원/현원 필드는 API에 없음. 큐레이션 16곳의 기존 정원·현원·대기 값은 유지."
   }
  },
  "ownerCounts": {
