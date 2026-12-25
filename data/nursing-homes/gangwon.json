@@ -826,7 +826,7 @@
    "detail": false,
    "grade": "",
    "gradeText": "",
-   "cap": 0,
+   "cap": null,
    "cur": null,
    "vac": null,
    "wait": 0,
