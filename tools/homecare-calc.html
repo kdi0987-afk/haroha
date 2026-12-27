@@ -1,0 +1,1238 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-adsense-account" content="ca-pub-1852052389156098">
+<meta name="google-site-verification" content="lYgCGZfiaIOv0V4HuaJ-5FvDCjOPNpDJMG3eLB77DM0" />
+<meta name="naver-site-verification" content="badabd0d2382ff455877fc1efe81e4b629bf1829" />
+<title>재가돌봄 월부담·시간 비교기 — 2026 장기요양 방문요양·주야간보호 비용 | 하루툴</title>
+<meta name="description" content="장기요양 등급과 방문요양·주야간보호 이용 계획을 넣으면 2026년 공단 고시 수가로 월 급여비용, 재가급여 월 한도액 초과분, 예상 본인부담(15%·9%·6%·0%), 비급여, 월 돌봄시간을 한눈에 나눠 보여 드려요.">
+<meta name="keywords" content="하루툴, harutool, 재가돌봄 계산기, 장기요양 비용 계산기, 방문요양 비용, 주야간보호 비용, 재가급여 월 한도액, 2026 장기요양 수가, 2026 장기요양 본인부담, 감경 9%, 감경 6%, 기초생활수급자 0%, 치매전담실 수가, 방문요양 180분, 주야간보호 8시간, 돌봄시간 계산">
+<meta name="ht-tool" content="homecare-calc">
+<meta name="theme-color" content="#FBFAF6">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://harutool.kr/tools/homecare-calc.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="하루툴">
+<meta property="og:title" content="재가돌봄 월부담·시간 비교기 — 2026 장기요양 비용 | 하루툴">
+<meta property="og:description" content="방문요양·주야간보호를 넣으면 2026.1.1 공단 고시 기준으로 월 급여비용·한도 초과분·본인부담·비급여·돌봄시간을 나눠서 보여 드려요.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://harutool.kr/tools/homecare-calc.html">
+<meta property="og:image" content="https://harutool.kr/assets/og-harutool.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="하루툴 — 설치 없이 바로 쓰는 무료 생활 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://harutool.kr/assets/og-harutool.png">
+<link rel="icon" href="../assets/favicon.ico?v=4.21.0" sizes="any">
+<link rel="icon" href="../assets/favicon.svg?v=4.21.0" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png?v=4.21.0" type="image/png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&family=Nanum+Pen+Script&display=swap">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/site.css?v=4.21.0">
+<link rel="manifest" href="../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png?v=4.21.0" sizes="180x180">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="하루툴">
+<script src="../assets/pwa.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "url": "https://harutool.kr/tools/homecare-calc.html",
+  "name": "재가돌봄 월부담·시간 비교기",
+  "applicationCategory": "FinanceApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "ko-KR",
+  "description": "2026년 1월 1일 공단 고시 기준 장기요양 재가급여 월 한도액과 방문요양·주야간보호 수가로 월 급여비용, 한도 초과분, 예상 본인부담, 비급여, 월 돌봄시간을 계산하는 무료 도구",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<style>
+/* 재가돌봄 월부담·시간 비교기 전용 */
+:root{--hc-hdr:76px}
+@media (max-width:720px){:root{--hc-hdr:64px}}
+
+/* 상단 기준일 고정 띠 */
+.hc-pin{position:sticky;top:var(--hc-hdr,76px);z-index:35;background:#FFF7EC;border-bottom:1px solid #F1DFC6}
+.hc-pin-in{max-width:960px;margin:0 auto;padding:7px 28px;display:flex;align-items:center;justify-content:center;gap:2px 10px;flex-wrap:wrap;line-height:1.45}
+.hc-pin-badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:#96561A;letter-spacing:-0.01em;white-space:nowrap;line-height:1.45}
+.hc-pin-badge::before{content:"";width:7px;height:7px;border-radius:50%;background:#D98A3A;flex:0 0 auto}
+.hc-pin-note{font-size:12.5px;font-weight:600;color:#8A6A43;letter-spacing:-0.01em;line-height:1.45}
+.hc-pin-note::before{content:"·";margin-right:6px;color:#C9A676}
+@media (max-width:720px){
+  .hc-pin-in{padding:5px 16px;gap:0 6px}
+  .hc-pin-badge{font-size:11.5px}
+  .hc-pin-note{font-size:11.5px}
+  .hc-pin-note::before{display:none}
+}
+
+/* 입력 블록 */
+.hc-panel .panel-head{margin-bottom:16px}
+.hc-block{border:1.5px solid var(--line);border-radius:18px;padding:18px 18px 16px;background:#FFFEFB}
+.hc-block + .hc-block{margin-top:12px}
+.hc-block-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.hc-step{width:22px;height:22px;border-radius:8px;background:var(--theme-soft);color:var(--theme-deep);font-size:12px;font-weight:800;display:grid;place-items:center;flex:0 0 auto}
+.hc-block-head h3{font-size:15px;font-weight:800;color:var(--ink);letter-spacing:-0.02em}
+.hc-block-head .hint{margin-left:auto;font-size:12.5px;color:var(--mut-2);font-weight:500}
+.hc-block .fields{gap:14px}
+.hc-panel .fld .help{font-size:12.5px;line-height:1.65}
+.hc-chips{margin-top:0;gap:7px}
+.hc-chips .chip{padding:10px 15px;font-size:13.5px}
+.hc-limit-line{margin-top:10px;background:var(--theme-bg);border:1px solid var(--theme-line);border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:600;color:var(--ink-2);line-height:1.55}
+.hc-limit-line b{font-family:var(--font-num);font-size:16px;font-weight:800;color:var(--theme-deep)}
+.hc-limit-line span{font-size:12px;color:var(--mut);font-weight:500}
+.hc-calc-line{margin-top:12px;display:flex;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;align-items:baseline;background:#FBF8F1;border:1px dashed var(--line-2);border-radius:12px;padding:10px 12px;font-size:13px;color:var(--ink-2);line-height:1.55}
+.hc-calc-line b{font-family:var(--font-num);font-weight:800;color:var(--ink)}
+.hc-calc-line .tm{color:var(--mut);font-size:12.5px;white-space:nowrap}
+.hc-calc-line .tm b{color:var(--theme-deep)}
+.hc-warn{margin-top:8px;background:#FFF1EC;border-radius:12px;padding:10px 12px;font-size:13px;color:#A3361E;line-height:1.6;font-weight:600}
+.hc-warn[hidden]{display:none}
+.hc-check{position:relative;display:flex;align-items:center;gap:10px;margin-top:12px;padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:#FBFAF6;cursor:pointer;user-select:none}
+.hc-check input{position:absolute;opacity:0;width:1px;height:1px;margin:0}
+.hc-check .box{width:22px;height:22px;border-radius:7px;border:1.5px solid var(--line-2);background:#fff;display:grid;place-items:center;flex:0 0 auto;transition:background .12s ease,border-color .12s ease}
+.hc-check .box svg{width:13px;height:13px;opacity:0;stroke:#fff;stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.hc-check input:checked + .box{background:var(--theme-deep);border-color:var(--theme-deep)}
+.hc-check input:checked + .box svg{opacity:1}
+.hc-check input:focus-visible + .box{outline:3px solid rgba(196,99,47,.3);outline-offset:2px}
+.hc-check .tx{font-size:13.5px;font-weight:700;color:var(--ink-2);line-height:1.45}
+.hc-check .tx small{display:block;font-size:12px;font-weight:500;color:var(--mut);margin-top:1px}
+.hc-check.is-disabled{opacity:.6;cursor:not-allowed;background:#F6F3EC}
+
+/* 결과 */
+.hc-result .kv .row small{display:block;font-size:11.5px;font-weight:500;color:var(--mut);letter-spacing:-0.01em;line-height:1.4;margin-top:1px}
+.hc-result .kv .row span{min-width:0}
+.hc-result .kv .row.is-over b{color:#C2335A}
+.hc-result .stat.lead .big{white-space:nowrap}
+.hc-gauge-card{margin-top:14px;background:#fff;border:1.5px solid var(--theme-line);border-radius:16px;padding:14px 16px}
+.hc-gauge-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.hc-gauge-title{font-size:13px;font-weight:800;color:var(--ink-2)}
+.hc-gauge-pct{font-family:var(--font-num);font-size:19px;font-weight:800;color:var(--theme-deep);line-height:1.2}
+.hc-gauge-track{height:12px;border-radius:999px;background:var(--paper-2);overflow:hidden;margin-top:8px;border:1px solid var(--line)}
+.hc-gauge-fill{display:block;height:100%;width:0;border-radius:999px;background:var(--theme-deep);transition:width .2s ease}
+.hc-gauge-card.over{border-color:#F3C7D2;background:#FFF8FA}
+.hc-gauge-card.over .hc-gauge-fill{background:#E2577B}
+.hc-gauge-card.over .hc-gauge-pct{color:#C2335A}
+.hc-gauge-msg{margin-top:8px;font-size:13.5px;font-weight:700;color:var(--ink-2);line-height:1.55}
+.hc-gauge-msg b{font-family:var(--font-num);font-weight:800;color:var(--ink)}
+.hc-gauge-card.over .hc-gauge-msg b{color:#C2335A}
+.hc-gauge-sub{margin-top:2px;font-size:12px;color:var(--mut);line-height:1.55}
+.hc-addon{margin-top:10px;background:#F1F8FF;border:1px solid #CFE1F4;border-radius:14px;padding:11px 14px;font-size:13px;color:#2B5D8F;line-height:1.65}
+.hc-addon b{font-family:var(--font-num);font-weight:800;color:#1F4C78}
+.hc-addon[hidden]{display:none}
+.hc-result .pill-note{font-size:13px}
+.hc-svc{display:grid;gap:8px}
+.hc-svc-row{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px}
+.hc-svc-main{min-width:0}
+.hc-svc-name{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:800;color:var(--ink);line-height:1.35}
+.hc-svc-name .tag{font-size:10.5px;font-weight:700;color:var(--theme-deep);background:var(--theme-soft);border-radius:999px;padding:2px 7px;white-space:nowrap}
+.hc-svc-calc{display:block;margin-top:2px;font-size:12.5px;color:var(--mut);line-height:1.5}
+.hc-svc-num{flex:0 0 auto;text-align:right}
+.hc-svc-num b{display:block;font-family:var(--font-num);font-size:15px;font-weight:800;color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.hc-svc-num span{display:block;margin-top:2px;font-size:12px;font-weight:700;color:var(--theme-deep);white-space:nowrap}
+.hc-svc-row.is-zero{background:#FBF8F1;border-style:dashed}
+.hc-svc-row.is-zero .hc-svc-num b,
+.hc-svc-row.is-zero .hc-svc-num span{color:var(--mut-2)}
+.ded-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;margin:20px 0 8px}
+.ded-head h3{font-size:15px;font-weight:800;color:var(--ink);letter-spacing:-0.02em}
+.ded-head .sum{font-size:12.5px;color:var(--mut);font-weight:700}
+.ded-head .sum b{font-family:var(--font-num);color:var(--theme-deep);font-size:16.5px;font-weight:800;margin-left:3px}
+.hc-time-note{margin-top:8px;font-size:12px;color:var(--mut);line-height:1.6}
+
+/* 주의 박스 */
+.hc-caution{margin-top:16px;background:#FFFBF3;border:1.5px solid #F1E2C4;border-radius:16px;padding:14px 16px}
+.hc-caution > b{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:#7A5717}
+.hc-caution ul{display:grid;gap:7px;margin-top:8px}
+.hc-caution li{position:relative;padding-left:12px;font-size:12.5px;color:#6B5A3A;line-height:1.65}
+.hc-caution li::before{content:"";position:absolute;left:1px;top:.68em;width:4px;height:4px;border-radius:50%;background:#D9B77A}
+.hc-caution li b{color:#5A431F;font-weight:800}
+
+/* 표·근거 */
+.hc-scroll-hint{display:none;margin:-4px 0 6px;font-size:12px;color:var(--mut-2)}
+.hc-wide{min-width:640px}
+table.tbl.hc-wide{min-width:640px}
+table.tbl.hc-rate-tbl{min-width:0;width:100%}
+details.hc-more{margin-top:12px;background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:0 16px}
+details.hc-more summary{cursor:pointer;padding:13px 0;font-size:13.5px;font-weight:700;color:var(--ink-2);list-style:none;display:flex;justify-content:space-between;gap:10px;align-items:center}
+details.hc-more summary::-webkit-details-marker{display:none}
+details.hc-more summary::after{content:"+";font-size:18px;color:var(--theme-deep);font-weight:500;flex:0 0 auto}
+details.hc-more[open] summary::after{content:"–"}
+details.hc-more .tw{margin:0 0 14px}
+.hc-src{display:grid;gap:8px;margin:12px 0 4px}
+.hc-src a{display:flex;justify-content:space-between;gap:10px;align-items:center;background:#fff;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;text-decoration:none;transition:border-color .12s ease}
+.hc-src a:hover{border-color:var(--theme-line);text-decoration:none}
+.hc-src .t{font-size:13.5px;font-weight:800;color:var(--ink);line-height:1.45}
+.hc-src .d{display:block;font-size:11.5px;font-weight:500;color:var(--mut);margin-top:2px}
+.hc-src .go{flex:0 0 auto;font-size:12px;font-weight:700;color:var(--theme-deep);white-space:nowrap}
+.hc-mini-cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0 4px}
+.hc-mini-cmp .c{background:#fff;border:1.5px solid var(--line);border-radius:16px;padding:13px 14px}
+.hc-mini-cmp .k{font-size:12px;font-weight:700;color:var(--mut)}
+.hc-mini-cmp .v{font-family:var(--font-num);font-size:17px;font-weight:800;color:var(--ink);margin-top:2px}
+.hc-mini-cmp .s{font-size:12px;color:var(--mut);margin-top:2px;line-height:1.5}
+
+@media (max-width:720px){
+  .hc-block{padding:15px 14px 14px;border-radius:16px}
+  .hc-chips .chip{padding:9px 12px;font-size:13px}
+  .hc-calc-line{font-size:12.5px;padding:9px 11px}
+  .hc-limit-line{font-size:13px;padding:9px 11px}
+  .hc-limit-line b{font-size:15px}
+  .hc-result .kv .row{font-size:13px}
+  .hc-svc-row{padding:11px 12px}
+  .hc-svc-name{font-size:13.5px}
+  .hc-svc-num b{font-size:14px}
+  .hc-gauge-pct{font-size:17px}
+  .hc-block-head .hint{font-size:12px}
+  .hc-caution{padding:13px 14px}
+  .hc-caution li{font-size:12.5px}
+  .hc-scroll-hint{display:block}
+  .hc-src .d{display:none}
+  .hc-mini-cmp{grid-template-columns:1fr}
+  .hc-panel .fld .help{font-size:13px}
+}
+@media (max-width:520px){
+  .hc-result .acts{gap:8px}
+  .hc-result .acts .btn.full{flex:1 1 100%}
+  .hc-result .acts .btn.ghost{flex:1 1 0;padding:13px 14px}
+}
+</style>
+<!-- structured-data:breadcrumb+faq -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "하루툴", "item": "https://harutool.kr/" },
+        { "@type": "ListItem", "position": 2, "name": "생활·계산", "item": "https://harutool.kr/index.html?cat=life" },
+        { "@type": "ListItem", "position": 3, "name": "재가돌봄 월부담·시간 비교기" }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "방문요양과 주야간보호를 같이 이용하면 월 한도가 각각 따로인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아니요. 방문요양·방문목욕·방문간호·주야간보호·단기보호의 급여비용을 모두 합쳐 재가급여(복지용구 제외) 월 한도액 하나로 계산해요. 2026년 3등급 기준 1,528,200원이에요. 복지용구만 재가급여 월 한도와 별개로 연 160만원 한도를 따로 써요." }
+        },
+        {
+          "@type": "Question",
+          "name": "월 한도액을 넘으면 초과분도 15%만 내면 되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아니요. 한도를 넘은 급여비용은 전액(100%) 수급자 본인 부담이에요. 감경 대상자나 기초생활(의료급여) 수급자도 한도 초과분은 부담해요. 이 계산기에서는 ‘월 한도 초과분’으로 따로 보여 드려요." }
+        },
+        {
+          "@type": "Question",
+          "name": "3등급이 방문요양 180분을 20회, 주야간보호 8~10시간을 10일 쓰면 얼마인가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "2026.1.1 기준 급여비용은 방문요양 57,020원 × 20회 = 1,140,400원, 주야간보호 59,640원 × 10일 = 596,400원으로 합계 1,736,800원이에요. 3등급 월 한도 1,528,200원을 208,600원 넘어요. 일반(15%) 기준으로 한도 안 본인부담 229,230원 + 초과분 208,600원 = 월 437,830원이고, 식비 같은 비급여는 따로예요." }
+        },
+        {
+          "@type": "Question",
+          "name": "본인부담 9%·6% 감경은 누가 받나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "건강보험료 순위 25% 이하(직장가입자는 재산 기준도 충족)면 60% 감경으로 6%, 25% 초과~50% 이하면 40% 감경으로 9%가 돼요. 기초생활보장(의료급여) 수급자는 0%예요. 감경 여부는 공단이 확인해 통보하며, 확인이 안 되는 경우 감경 신청이 필요할 수 있어요." }
+        },
+        {
+          "@type": "Question",
+          "name": "주야간보호 식비·간식비도 급여에 포함되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아니요. 식사재료비·간식비, 이미용비, 상급침실(1~2인실) 이용료 등은 비급여로 전액 본인이 부담해요. 기관마다 금액이 달라서 위 ‘비급여 식비·간식비 등’ 칸에 월 예상액을 넣어 주세요." }
+        },
+        {
+          "@type": "Question",
+          "name": "야간이나 일요일·공휴일에 이용하면 더 비싼가요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "네. 야간 시간이나 일요일·공휴일 이용에는 가산이 붙어 본인부담이 늘어날 수 있어요. 이 계산기는 기본 수가만 반영하므로 실제 청구액이 더 나올 수 있어요." }
+        },
+        {
+          "@type": "Question",
+          "name": "방문요양 210분·240분은 아무나 쓸 수 있나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아니요. 210분(가-7)·240분(가-8) 수가는 1·2등급만 1일 1회 산정할 수 있고, 같은 날 30~180분 방문요양과 함께 쓸 수 없어요. 5등급은 인지활동형 방문요양(1회 120~180분)이 원칙이고, 주야간보호를 1일 8시간 이상 이용한 날(또는 천재지변·입원 등으로 8시간 미만 이용한 날) 전후에만 1일 2회·회당 2시간까지 일반 방문요양이 가능해요." }
+        },
+        {
+          "@type": "Question",
+          "name": "입력한 금액이 저장되거나 전송되나요?",
+          "acceptedAnswer": { "@type": "Answer", "text": "아니요. 계산은 지금 보고 있는 브라우저 안에서만 이루어지고 입력값을 서버로 보내지 않아요. 페이지를 새로 고치면 입력값도 사라져요." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- GA4 방문 통계 (G-05GE6FMRL2) -->
+<script>if(navigator.webdriver===true||/HeadlessChrome/i.test(navigator.userAgent))window['ga-disable-G-05GE6FMRL2']=true;</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-05GE6FMRL2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-05GE6FMRL2',{send_page_view:true,page_location:location.href,page_title:document.title});</script>
+<script src="/assets/analytics.js"></script>
+</head>
+<body data-theme="peach">
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="../index.html" aria-label="하루툴 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+          <rect width="28" height="28" rx="7.5" fill="#0F766E"/>
+          <rect x="5.63" y="5.63" width="7.66" height="7.66" rx="1.6" fill="#FFFFFF"/>
+          <circle cx="18.52" cy="9.45" r="3.83" fill="#F3C14E"/>
+          <rect x="5.63" y="14.74" width="7.66" height="7.66" rx="1.6" fill="#FFFFFF"/>
+          <rect x="14.74" y="14.74" width="7.66" height="7.66" rx="1.6" fill="#FFFFFF"/>
+        </svg>
+      </span>
+      <span class="brand-name">하루툴</span>
+      <span class="brand-sub">매일을 더 쉽게</span>
+    </a>
+    <nav class="hdr-nav" aria-label="주요 메뉴">
+      <a href="../index.html#tools">툴 모아보기</a>
+      <a href="../ai-team.html">AI 친구들</a>
+      <a href="../about.html">소개</a>
+      <a class="hdr-pick" href="../links/">추천템</a>
+      <a class="hdr-cta" href="../index.html#tools">무료로 쓰기</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hc-pin" role="note" aria-label="기준일 안내">
+  <div class="hc-pin-in">
+    <span class="hc-pin-badge">2026.1.1 공단 고시 기준 (확인일: 2026-12-27)</span>
+    <span class="hc-pin-note">정확한 청구액·입소/이용 가능성 보장 아님</span>
+  </div>
+</div>
+
+<main id="main">
+  <div class="wrap narrow">
+    <div class="page-head">
+      <div class="tool-banner">
+        <span class="tool-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M12 18s-3.3-2-3.3-4.2A2.1 2.1 0 0 1 12 12.3a2.1 2.1 0 0 1 3.3 1.5C15.3 16 12 18 12 18z"/></svg></span>
+        <nav class="crumb" aria-label="위치">
+          <a href="../index.html">홈</a><span class="sep" aria-hidden="true">/</span>
+          <a href="../index.html?cat=life">생활·계산</a><span class="sep" aria-hidden="true">/</span>
+          <span class="here">재가돌봄 월부담·시간 비교기</span>
+        </nav>
+        <h1 class="page-title">재가돌봄 월부담·시간 비교기</h1>
+        <p class="page-lead">장기요양 등급과 방문요양·주야간보호 이용 계획만 넣으면 <b>2026년 공단 고시 수가</b>로 한 달 급여비용, <b>월 한도 초과분</b>, 예상 본인부담, 비급여, 돌봄시간을 한눈에 나눠 보여 드려요. 방문요양과 주야간보호는 <b>재가급여 월 한도액 하나</b>를 함께 써요.</p>
+        <div class="page-meta">
+          <span class="ok">2026.1.1 공단 고시 기준</span>
+          <span>확인일 2026-12-27</span>
+          <span>무료 · 로그인 없음</span>
+          <span>입력값 저장 안 함</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="panel hc-panel" aria-labelledby="hcTitle">
+      <div class="panel-head">
+        <h2 id="hcTitle">우리 어르신 이용 계획 넣기</h2>
+        <span class="hint">값을 바꾸면 결과가 바로 바뀌어요</span>
+      </div>
+
+      <!-- 1. 등급·본인부담 -->
+      <div class="hc-block">
+        <div class="hc-block-head">
+          <span class="hc-step" aria-hidden="true">1</span>
+          <h3>장기요양 등급과 본인부담 유형</h3>
+        </div>
+        <div class="fields">
+          <div class="fld wide">
+            <label id="lblGrade">장기요양 등급</label>
+            <div class="chipset hc-chips" role="group" aria-labelledby="lblGrade" id="gradeChips">
+              <button type="button" class="chip" data-grade="1" aria-pressed="false">1등급</button>
+              <button type="button" class="chip" data-grade="2" aria-pressed="false">2등급</button>
+              <button type="button" class="chip" data-grade="3" aria-pressed="true">3등급</button>
+              <button type="button" class="chip" data-grade="4" aria-pressed="false">4등급</button>
+              <button type="button" class="chip" data-grade="5" aria-pressed="false">5등급</button>
+              <button type="button" class="chip" data-grade="cog" aria-pressed="false">인지지원</button>
+            </div>
+            <p class="hc-limit-line" id="limitLine">3등급 재가급여 월 한도액 <b>1,528,200원</b> <span>(복지용구 제외 · 매월 1일~말일)</span></p>
+          </div>
+          <div class="fld wide">
+            <label id="lblCopay">본인부담 유형 <span class="opt">공단 확인 기준</span></label>
+            <div class="chipset hc-chips" role="group" aria-labelledby="lblCopay" id="copayChips">
+              <button type="button" class="chip" data-copay="15" aria-pressed="true">일반 15%</button>
+              <button type="button" class="chip" data-copay="9" aria-pressed="false">감경 9%</button>
+              <button type="button" class="chip" data-copay="6" aria-pressed="false">감경 6%</button>
+              <button type="button" class="chip" data-copay="0" aria-pressed="false">기초수급 0%</button>
+            </div>
+            <p class="help" id="copayHelp">일반 대상자는 재가급여 급여비용의 15%를 본인이 부담해요.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. 방문요양 -->
+      <div class="hc-block">
+        <div class="hc-block-head">
+          <span class="hc-step" aria-hidden="true">2</span>
+          <h3>방문요양</h3>
+          <span class="hint">요양보호사가 집으로 방문</span>
+        </div>
+        <div class="fields">
+          <div class="fld">
+            <label for="visitTime">회당 이용 시간</label>
+            <select id="visitTime" class="sel">
+              <option value="v30">30분 이상 · 17,450원</option>
+              <option value="v60">60분 이상 · 25,320원</option>
+              <option value="v90">90분 이상 · 34,120원</option>
+              <option value="v120">120분 이상 · 43,430원</option>
+              <option value="v150">150분 이상 · 50,640원</option>
+              <option value="v180" selected>180분 이상 · 57,020원</option>
+              <option value="v210">210분 이상 · 63,530원</option>
+              <option value="v240">240분 이상 · 70,080원</option>
+            </select>
+          </div>
+          <div class="fld">
+            <label for="visitCount">월 이용 횟수 <span class="opt">0이면 미이용</span></label>
+            <div class="ibox"><input id="visitCount" type="text" inputmode="numeric" value="20" autocomplete="off" placeholder="0"><span class="unit">회/월</span></div>
+          </div>
+        </div>
+        <div class="hc-calc-line" id="visitLine"><span>값을 넣으면 여기에 계산이 표시돼요.</span></div>
+        <p class="hc-warn" id="visitWarn" hidden></p>
+      </div>
+
+      <!-- 3. 주야간보호 -->
+      <div class="hc-block">
+        <div class="hc-block-head">
+          <span class="hc-step" aria-hidden="true">3</span>
+          <h3>주야간보호</h3>
+          <span class="hint">낮 동안 기관에서 보호</span>
+        </div>
+        <div class="fields">
+          <div class="fld">
+            <label for="dayTime">1일 이용 시간</label>
+            <select id="dayTime" class="sel">
+              <option value="s3">3시간 이상 ~ 6시간 미만</option>
+              <option value="s6">6시간 이상 ~ 8시간 미만</option>
+              <option value="s8" selected>8시간 이상 ~ 10시간 미만</option>
+              <option value="s10">10시간 이상 ~ 13시간 이하</option>
+              <option value="s13">13시간 초과</option>
+            </select>
+          </div>
+          <div class="fld">
+            <label for="dayCount">월 이용 일수 <span class="opt">0이면 미이용</span></label>
+            <div class="ibox"><input id="dayCount" type="text" inputmode="numeric" value="10" autocomplete="off" placeholder="0"><span class="unit">일/월</span></div>
+          </div>
+        </div>
+        <label class="hc-check" id="dementiaWrap" for="dementiaChk">
+          <input type="checkbox" id="dementiaChk">
+          <span class="box" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3.2L13 4.8"/></svg></span>
+          <span class="tx">치매전담실 이용<small id="demHelp">2등급~인지지원등급만 치매전담실 수가가 있어요. (1등급은 선택 불가)</small></span>
+        </label>
+        <div class="hc-calc-line" id="dayLine"><span>값을 넣으면 여기에 계산이 표시돼요.</span></div>
+      </div>
+
+      <!-- 4. 기타 재가급여·비급여 -->
+      <div class="hc-block">
+        <div class="hc-block-head">
+          <span class="hc-step" aria-hidden="true">4</span>
+          <h3>기타 재가급여와 비급여</h3>
+          <span class="hint">없으면 비워 두세요</span>
+        </div>
+        <div class="fields">
+          <div class="fld">
+            <label for="otherBenefit">다른 재가급여 사용액 <span class="opt">월 급여비용</span></label>
+            <div class="ibox"><input id="otherBenefit" type="text" inputmode="numeric" value="" autocomplete="off" placeholder="0"><span class="unit">원/월</span></div>
+            <p class="help">방문목욕·방문간호·단기보호 등의 <b>급여비용 합계</b>예요(본인부담금이 아님). <b>복지용구는 넣지 마세요</b> — 연 160만원 별도 한도예요.</p>
+          </div>
+          <div class="fld">
+            <label for="nonBenefit">비급여 식비·간식비 등 <span class="opt">월 예상</span></label>
+            <div class="ibox"><input id="nonBenefit" type="text" inputmode="numeric" value="" autocomplete="off" placeholder="0"><span class="unit">원/월</span></div>
+            <p class="help">주야간보호 식사재료비·간식비 등 <b>100% 본인부담</b> 항목이에요. 식사 제공 여부와 기관에 따라 달라요.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 결과 -->
+      <div class="result hc-result" id="hcResult" aria-live="polite" data-cp-result="7">
+        <div class="result-grid">
+          <div class="stat lead">
+            <span class="lbl">예상 월 총 본인부담</span>
+            <p class="big" id="rTotal">437,830<span class="cur">원</span></p>
+            <p class="sub" id="rTotalSub">한도 안 본인부담 + 한도 초과 + 비급여</p>
+          </div>
+          <div class="kv">
+            <div class="row"><span>급여 총액<small>방문요양 + 주야간보호 + 기타 재가</small></span><b id="rBenefit">1,736,800원</b></div>
+            <div class="row"><span>재가급여 월 한도액<small id="rLimitGrade">3등급 · 복지용구 제외</small></span><b id="rLimit">1,528,200원</b></div>
+            <div class="row"><span>한도 안 본인부담<small id="rRate">15%</small></span><b id="rCopayIn">229,230원</b></div>
+            <div class="row" id="rowOver"><span>월 한도 초과분<small>전액 100% 부담</small></span><b id="rOver">208,600원</b></div>
+            <div class="row"><span>비급여 별도<small>식비·간식비 등</small></span><b id="rNon">0원</b></div>
+            <div class="row total"><span>예상 월 총 본인부담</span><b id="rTotal2">437,830원</b></div>
+          </div>
+        </div>
+
+        <div class="hc-gauge-card" id="gaugeCard">
+          <div class="hc-gauge-head">
+            <span class="hc-gauge-title">재가급여 월 한도 사용률</span>
+            <span class="hc-gauge-pct" id="gaugePct">113.7%</span>
+          </div>
+          <div class="hc-gauge-track" aria-hidden="true"><span class="hc-gauge-fill" id="gaugeFill" style="width:100%"></span></div>
+          <p class="hc-gauge-msg" id="gaugeMsg">한도를 208,600원 넘었어요.</p>
+          <p class="hc-gauge-sub" id="gaugeSub">재가급여(복지용구 제외) 월 한도 1,528,200원 기준</p>
+        </div>
+        <p class="hc-addon" id="addonNote" hidden></p>
+
+        <div class="pill-note" id="hcNote">
+          <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 7.6v.2"/></svg></span>
+          <span id="hcNoteText">방문요양과 주야간보호는 같은 재가급여 한도를 함께 써요.</span>
+        </div>
+
+        <div class="ded-head">
+          <h3>서비스별 급여비용·돌봄시간</h3>
+          <span class="sum">월 총 돌봄시간 <b id="rTimeTotal">140~160시간</b></span>
+        </div>
+        <div class="hc-svc" id="svcList"></div>
+        <p class="hc-time-note">주야간보호 시간대는 수가 구간 기준이라 돌봄시간은 구간의 최소~최대(13시간 초과는 최소 이상)로 표시했어요.</p>
+
+        <div class="hc-caution" role="note">
+          <b>이 계산에 포함되지 않은 것</b>
+          <ul>
+            <li><b>야간·휴일 가산</b> — 야간 시간이나 일요일·공휴일에 이용하면 가산이 붙어 본인부담이 늘어날 수 있어요. 이 계산기는 기본 수가만 반영해요.</li>
+            <li><b>주야간보호 식비·간식비 등 비급여</b> — 식사재료비·간식비, 이미용비, 상급침실(1~2인실) 이용료 등은 전액 본인부담이에요. 위 ‘비급여’ 칸에 넣은 금액만 더했어요.</li>
+            <li><b>기관별 개별 계약 차이</b> — 이동서비스비, 목욕서비스 가산, 원거리 교통비처럼 월 한도액 밖에서 따로 산정되는 항목과 기관별 계약 차이는 빠져 있어요.</li>
+            <li><b>복지용구는 별도</b> — 재가급여 월 한도액이 아니라 연 160만원 한도로 따로 계산해요(본인부담률은 재가급여와 같아요).</li>
+          </ul>
+        </div>
+
+        <div class="acts">
+          <button type="button" class="btn full" id="copyBtn">결과 복사</button>
+          <button type="button" class="btn ghost" id="shareBtn">공유</button>
+          <button type="button" class="btn ghost" id="resetBtn">초기화</button>
+        </div>
+      </div>
+    </section>
+
+    <aside class="tip-box">
+      <span class="ti" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>
+      <div>
+        <span class="tt">한 줄 팁</span>
+        <p>같은 하루 비용이라도 주야간보호가 돌봄시간은 훨씬 길어요.</p>
+      </div>
+    </aside>
+
+    <aside class="ad-wrap" aria-label="광고" hidden>
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+
+    <div class="prose">
+      <h2><span class="n">WHY</span>재가급여 한도는 하나예요</h2>
+      <p>재가돌봄을 할 때 가장 헷갈리는 건 “방문요양과 주야간보호를 같이 쓰면 한도가 각각 따로일까?”예요. 답은 <b>하나의 월 한도액</b>이에요. 복지용구를 뺀 재가급여(방문요양·방문목욕·방문간호·주야간보호·단기보호)의 급여비용을 <b>모두 합쳐</b> 등급별 월 한도액과 비교해요.</p>
+      <ul class="bul">
+        <li><b>방문요양</b>은 요양보호사가 집으로 와서 식사·세면·청소 등을 돕는 서비스예요. 1회 방문 시간(30분~240분)에 따라 수가가 달라져요.</li>
+        <li><b>주야간보호</b>는 낮 동안 기관에서 보호하고 활동을 돕는 서비스예요. 등급과 1일 이용 시간(3시간~13시간 초과)에 따라 1일 수가가 달라져요.</li>
+        <li>두 서비스의 급여비용은 <b>같은 재가급여 월 한도액</b>에 합산돼요. 한도를 넘은 금액은 <b>100% 본인이 부담</b>하고, 식비 같은 비급여도 한도와 상관없이 따로 내요.</li>
+      </ul>
+
+      <h2><span class="n">COMPARE</span>같은 하루 비용, 돌봄시간은 다릅니다</h2>
+      <p>2026년 3등급 기준으로 방문요양 180분은 1회 <b>57,020원</b>, 주야간보호 8~10시간은 1일 <b>59,640원</b>이에요. 하루 비용은 비슷하지만 돌봄시간은 크게 달라요.</p>
+      <div class="hc-mini-cmp">
+        <div class="c">
+          <div class="k">방문요양 180분</div>
+          <div class="v">3시간 돌봄 · 57,020원</div>
+          <div class="s">돌봄시간당 약 19,007원 · 집에서 1:1로 도움</div>
+        </div>
+        <div class="c">
+          <div class="k">주야간보호 8~10시간 (3등급)</div>
+          <div class="v">8~10시간 돌봄 · 59,640원</div>
+          <div class="s">돌봄시간당 약 5,964~7,455원 · 낮 동안 기관에서 보호</div>
+        </div>
+      </div>
+      <div class="tip"><b>한도가 남아 있을 때:</b> 3등급(월 한도 1,528,200원)으로 방문요양 180분을 20회 쓰면 1,140,400원, 같은 조건에서 주야간보호 8~10시간을 10일 쓰면 596,400원이에요. 두 가지를 합치면 1,736,800원으로 한도를 208,600원 넘어서, 넘은 금액은 전액 본인이 부담해요. 한도 안에서 조합을 바꿔 보려면 위 계산기에 횟수·일수를 바꿔 넣어 보세요.</div>
+
+      <h2><span class="n">TABLE</span>2026.1.1 공단 고시 기준표</h2>
+      <p>아래 수치는 국민건강보험공단이 <b>2026.1.1 기준</b>으로 안내한 「월 한도액 및 급여비용」과 보건복지부 고시(제2025-247호, 2026.1.1 시행)를 대조해 옮겼어요. 2027년 발표 수치는 섞지 않았어요.</p>
+
+      <h3>재가급여(복지용구 제외) 월 한도액</h3>
+      <div class="tw">
+        <table class="tbl hc-rate-tbl">
+          <thead><tr><th>등급</th><th>재가급여 월 한도액</th></tr></thead>
+          <tbody>
+            <tr><td>1등급</td><td><b>2,512,900원</b></td></tr>
+            <tr><td>2등급</td><td><b>2,331,200원</b></td></tr>
+            <tr><td>3등급</td><td><b>1,528,200원</b></td></tr>
+            <tr><td>4등급</td><td><b>1,409,700원</b></td></tr>
+            <tr><td>5등급</td><td><b>1,208,900원</b></td></tr>
+            <tr><td>인지지원등급</td><td><b>676,320원</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>방문요양 급여비용 (방문당)</h3>
+      <div class="tw">
+        <table class="tbl hc-rate-tbl">
+          <thead><tr><th>이용 시간</th><th>급여비용</th></tr></thead>
+          <tbody>
+            <tr><td>30분 이상</td><td><b>17,450원</b></td></tr>
+            <tr><td>60분 이상</td><td><b>25,320원</b></td></tr>
+            <tr><td>90분 이상</td><td><b>34,120원</b></td></tr>
+            <tr><td>120분 이상</td><td><b>43,430원</b></td></tr>
+            <tr><td>150분 이상</td><td><b>50,640원</b></td></tr>
+            <tr><td>180분 이상</td><td><b>57,020원</b></td></tr>
+            <tr><td>210분 이상</td><td><b>63,530원</b></td></tr>
+            <tr><td>240분 이상</td><td><b>70,080원</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>주야간보호 급여비용 (1일당)</h3>
+      <p class="hc-scroll-hint">휴대폰에서는 표를 좌우로 밀어서 보세요.</p>
+      <div class="tw">
+        <table class="tbl hc-wide">
+          <thead><tr><th>이용 시간</th><th>1등급</th><th>2등급</th><th>3등급</th><th>4등급</th><th>5등급</th><th>인지지원</th></tr></thead>
+          <tbody>
+            <tr><td>3시간 이상~6시간 미만</td><td>41,820</td><td>38,720</td><td>35,740</td><td>34,120</td><td>32,490</td><td>32,490</td></tr>
+            <tr><td>6시간 이상~8시간 미만</td><td>56,060</td><td>51,930</td><td>47,940</td><td>46,300</td><td>44,650</td><td>44,650</td></tr>
+            <tr><td>8시간 이상~10시간 미만</td><td><b>69,730</b></td><td>64,590</td><td><b>59,640</b></td><td>58,010</td><td>56,360</td><td>56,360</td></tr>
+            <tr><td>10시간 이상~13시간 이하</td><td>76,820</td><td>71,160</td><td>65,750</td><td>64,090</td><td>62,460</td><td>56,360</td></tr>
+            <tr><td>13시간 초과</td><td>82,370</td><td>76,310</td><td>70,500</td><td>68,860</td><td>67,240</td><td>56,360</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="font-size:12.5px;color:var(--mut)">단위: 원 · 출처: 국민건강보험공단 「월 한도액 및 급여비용(2026.1.1. 기준)」. 인지지원등급은 10시간 이상 이용 시에도 56,360원이 적용돼요.</p>
+
+      <details class="hc-more">
+        <summary>주야간보호 치매전담실 급여비용 보기 (1일당 · 2등급~인지지원등급)</summary>
+        <p class="hc-scroll-hint">휴대폰에서는 표를 좌우로 밀어서 보세요.</p>
+        <div class="tw">
+          <table class="tbl hc-wide">
+            <thead><tr><th>이용 시간</th><th>2등급</th><th>3등급</th><th>4등급</th><th>5등급</th><th>인지지원</th></tr></thead>
+            <tbody>
+              <tr><td>3시간 이상~6시간 미만</td><td>48,700</td><td>44,960</td><td>42,910</td><td>40,850</td><td>40,850</td></tr>
+              <tr><td>6시간 이상~8시간 미만</td><td>65,320</td><td>60,290</td><td>58,260</td><td>56,170</td><td>56,170</td></tr>
+              <tr><td>8시간 이상~10시간 미만</td><td>81,270</td><td>75,010</td><td>72,980</td><td>70,890</td><td>70,890</td></tr>
+              <tr><td>10시간 이상~13시간 이하</td><td>89,530</td><td>82,700</td><td>80,600</td><td>78,550</td><td>70,890</td></tr>
+              <tr><td>13시간 초과</td><td>95,980</td><td>88,700</td><td>86,620</td><td>84,570</td><td>70,890</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:12.5px;color:var(--mut);margin:0 0 14px">단위: 원 · 1등급은 치매전담실 수가가 따로 없어요.</p>
+      </details>
+
+      <h2><span class="n">HOW</span>계산은 이렇게 해요</h2>
+      <ul class="bul">
+        <li><b>1. 급여 총액</b> = 방문요양(회당 수가 × 월 횟수) + 주야간보호(1일 수가 × 월 이용일) + 다른 재가급여 사용액</li>
+        <li><b>2. 한도 안 급여비용</b> = 급여 총액 중 등급별 재가급여 월 한도액 안에 들어가는 금액. 여기에 본인부담률(15%·9%·6%·0%)을 곱해 <b>한도 안 본인부담</b>을 구해요.</li>
+        <li><b>3. 월 한도 초과분</b> = 급여 총액이 한도를 넘은 만큼. 등급·감경과 상관없이 <b>전액 100% 본인이 부담</b>해요.</li>
+        <li><b>4. 예상 월 총 본인부담</b> = 한도 안 본인부담 + 월 한도 초과분 + 비급여 별도. 원 단위는 반올림했어요.</li>
+        <li><b>5. 돌봄시간</b> = 방문요양은 회당 시간 × 횟수, 주야간보호는 이용 시간 구간 × 일수로 계산해요.</li>
+      </ul>
+      <div class="tip"><b>주야간보호 추가 한도:</b> 주야간보호를 월 15일(1일 8시간 이상) 이상 이용하면 등급별 월 한도액의 일부를 더 받을 수 있어요(1·2등급 10%, 3~5등급 20% 범위 · 가족 요양보호사의 방문요양을 받은 달은 제외). 치매전담실은 2~5등급 월 15일 이상 시 50% 범위, 인지지원등급은 월 9일 이상 시 30% 범위예요. <b>추가 한도는 공단 확인이 필요해 이 계산기에는 반영하지 않았고</b>, 조건에 맞으면 결과 위에 따로 알려 드려요.</div>
+
+      <h2><span class="n">FAQ</span>자주 묻는 질문</h2>
+      <div class="faq">
+        <details>
+          <summary>방문요양과 주야간보호를 같이 이용하면 월 한도가 각각 따로인가요?</summary>
+          <div class="a">아니요. 방문요양·방문목욕·방문간호·주야간보호·단기보호의 급여비용을 모두 합쳐 <b>재가급여(복지용구 제외) 월 한도액 하나</b>로 계산해요. 2026년 3등급 기준 1,528,200원이에요. 복지용구만 재가급여 월 한도와 별개로 연 160만원 한도를 따로 써요.</div>
+        </details>
+        <details>
+          <summary>월 한도액을 넘으면 초과분도 15%만 내면 되나요?</summary>
+          <div class="a">아니요. 한도를 넘은 급여비용은 <b>전액(100%) 수급자 본인 부담</b>이에요. 감경 대상자나 기초생활(의료급여) 수급자도 한도 초과분은 부담해요. 이 계산기에서는 ‘월 한도 초과분’으로 따로 보여 드려요.</div>
+        </details>
+        <details>
+          <summary>3등급이 방문요양 180분을 20회, 주야간보호 8~10시간을 10일 쓰면 얼마인가요?</summary>
+          <div class="a">2026.1.1 기준 급여비용은 방문요양 57,020원 × 20회 = 1,140,400원, 주야간보호 59,640원 × 10일 = 596,400원으로 합계 1,736,800원이에요. 3등급 월 한도 1,528,200원을 208,600원 넘어요. 일반(15%) 기준으로 한도 안 본인부담 229,230원 + 초과분 208,600원 = <b>월 437,830원</b>이고, 식비 같은 비급여는 따로예요.</div>
+        </details>
+        <details>
+          <summary>본인부담 9%·6% 감경은 누가 받나요?</summary>
+          <div class="a">건강보험료 순위 25% 이하(직장가입자는 재산 기준도 충족)면 60% 감경으로 6%, 25% 초과~50% 이하면 40% 감경으로 9%가 돼요. 기초생활보장(의료급여) 수급자는 0%예요. 감경 여부는 공단이 확인해 통보하며, 확인이 안 되는 경우 감경 신청이 필요할 수 있어요.</div>
+        </details>
+        <details>
+          <summary>주야간보호 식비·간식비도 급여에 포함되나요?</summary>
+          <div class="a">아니요. 식사재료비·간식비, 이미용비, 상급침실(1~2인실) 이용료 등은 <b>비급여로 전액 본인이 부담</b>해요. 기관마다 금액이 달라서 위 ‘비급여 식비·간식비 등’ 칸에 월 예상액을 넣어 주세요.</div>
+        </details>
+        <details>
+          <summary>야간이나 일요일·공휴일에 이용하면 더 비싼가요?</summary>
+          <div class="a">네. 야간 시간이나 일요일·공휴일 이용에는 가산이 붙어 본인부담이 늘어날 수 있어요. 이 계산기는 기본 수가만 반영하므로 실제 청구액이 더 나올 수 있어요.</div>
+        </details>
+        <details>
+          <summary>방문요양 210분·240분은 아무나 쓸 수 있나요?</summary>
+          <div class="a">아니요. 210분(가-7)·240분(가-8) 수가는 <b>1·2등급만 1일 1회</b> 산정할 수 있고, 같은 날 30~180분 방문요양과 함께 쓸 수 없어요. 5등급은 인지활동형 방문요양(1회 120~180분)이 원칙이고, 주야간보호를 1일 8시간 이상 이용한 날(또는 천재지변·입원 등으로 8시간 미만 이용한 날) 전후에만 1일 2회·회당 2시간까지 일반 방문요양이 가능해요.</div>
+        </details>
+        <details>
+          <summary>입력한 금액이 저장되거나 전송되나요?</summary>
+          <div class="a">아니요. 계산은 지금 보고 있는 브라우저 안에서만 이루어지고 입력값을 서버로 보내지 않아요. 페이지를 새로 고치면 입력값도 사라져요.</div>
+        </details>
+      </div>
+
+      <h2><span class="n">SOURCE</span>공식 근거</h2>
+      <p>아래 공단 공식 페이지에서 2026.1.1 기준 월 한도액·수가·계산 유의사항을 확인했어요(확인일 2026-12-27). 실제 개인별 적용 금액은 공단 또는 이용 기관에 확인하세요.</p>
+      <div class="hc-src">
+        <a href="https://www.longtermcare.or.kr/npbs/e/b/502/npeb502m01.web?menuId=npe0000002742&amp;prevPath=%2Fnpbs%2Fr%2Fa%2F201%2FselectLtcoSrch.web" target="_blank" rel="noopener">
+          <span><span class="t">공단 — 월 한도액 및 급여비용(2026.1.1. 기준)</span><span class="d">재가급여 월 한도액·방문요양·주야간보호·치매전담실 수가 원문</span></span>
+          <span class="go">공식 페이지 →</span>
+        </a>
+        <a href="https://www.longtermcare.or.kr/npbs/e/b/504/openPopApprvPaymtCalcu" target="_blank" rel="noopener">
+          <span><span class="t">공단 — 재가급여 간편 계산</span><span class="d">재가급여 합산 한도·야간·휴일 가산·비급여 유의사항 안내</span></span>
+          <span class="go">공식 계산기 →</span>
+        </a>
+      </div>
+
+      <div class="disc">
+        <b>※ 안내</b><br>
+        이 계산기는 2026년 1월 1일 시행 보건복지부 고시 「장기요양급여 제공기준 및 급여비용 산정방법 등에 관한 고시」(보건복지부고시 제2025-247호)와 국민건강보험공단이 2026.1.1 기준으로 안내한 월 한도액·급여비용을 바탕으로 한 <b>참고용 추정치</b>예요. 본인부담률은 「노인장기요양보험법 시행령」 제15조의8(재가급여 15%)과 「장기요양 본인부담금 감경에 관한 고시」(감경 9%·6%, 기초생활 의료급여 0%)를 따랐어요. 실제 청구액은 월 중 등급 변경·이용 일수, 1일 횟수 제한, 야간·휴일 가산, 기관별 계약·비급여, 감경 여부에 따라 달라질 수 있고, 본인부담금은 원 단위 반올림으로 계산해 실제 고지서와 몇 원 차이가 날 수 있어요. 정확한 금액은 국민건강보험공단(1577-1000) 또는 이용 기관에 확인하세요. 이 도구는 정확한 청구액·입소/이용 가능성을 보장하지 않아요.
+      </div>
+      <p class="updated">2026-12-27에 다시 확인했어요 · 하루툴</p>
+    </div>
+
+    <nav class="related" aria-label="관련 계산기">
+      <h3>이것도 같이 보면 좋아요</h3>
+      <ul>
+        <li><a href="nursing-home.html">전국 요양원 찾기</a><span>시설급여 비용·빈자리·대기 한눈에</span></li>
+        <li><a href="split-bill.html">모임·회식 N빵 정산기</a><span>형제끼리 돌봄비 나눌 때</span></li>
+        <li><a href="salary-calc.html">연봉 실수령액 계산기</a><span>매달 가계에 남는 돈 확인</span></li>
+      </ul>
+    </nav>
+
+    <div class="nextup">
+      <div>
+        <h3>재가돌봄이 계속 가능할지 고민된다면</h3>
+        <p>전국 노인요양시설 4,951곳의 빈자리·대기·평가등급과 2026년 시설급여 비용을 한 번에 확인하세요.</p>
+      </div>
+      <a href="nursing-home.html">전국 요양원 찾기 열기 →</a>
+    </div>
+
+    <section class="cp-banner-wrap" aria-label="쿠팡 파트너스 광고">
+      <div class="cp-banner-head">
+        <h2>오늘의 추천 상품</h2>
+        <span class="cp-badge">광고</span>
+      </div>
+      <p class="cp-banner-note">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <div class="cp-banner">
+        <script src="https://ads-partners.coupang.com/g.js" onerror="window.__cpBannerError=1"></script>
+        <script src="../assets/coupang.js"></script>
+      </div>
+      <div class="cp-fallback">
+        <p class="cp-fb-lead"><i aria-hidden="true"></i><span>함께 보면 좋은 것들을 골라봤어요.</span></p>
+        <ul class="cp-fb-list">
+        <li>
+          <a class="cp-fb-item" href="https://link.coupang.com/a/jrAJiYF9m9" target="_blank" rel="sponsored nofollow noopener">
+            <span class="cp-fb-thumb"><span class="cp-fb-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H10a2 2 0 0 1 2 2 2 2 0 0 1 2-2h4.5A1.5 1.5 0 0 1 20 5.5v12A1.5 1.5 0 0 1 18.5 19H14a2 2 0 0 0-2 2 2 2 0 0 0-2-2H5.5A1.5 1.5 0 0 1 4 17.5z"/><path d="M12 6v15"/></svg></span></span>
+            <span class="cp-fb-txt">
+              <b>연말정산 절세 도서</b>
+              <span class="cp-fb-sub">공제 항목, 책 한 권으로 정리</span>
+              <span class="cp-fb-cta">쿠팡에서 보기 <i aria-hidden="true">&#8594;</i></span>
+            </span>
+          </a>
+        </li>
+        <li>
+          <a class="cp-fb-item" href="https://link.coupang.com/a/jrAPYX8ngO" target="_blank" rel="sponsored nofollow noopener">
+            <span class="cp-fb-thumb"><span class="cp-fb-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8.5h6M9 12.5h6"/></svg></span></span>
+            <span class="cp-fb-txt">
+              <b>새해 가계부</b>
+              <span class="cp-fb-sub">쓴 돈 모아 연말 공제 준비</span>
+              <span class="cp-fb-cta">쿠팡에서 보기 <i aria-hidden="true">&#8594;</i></span>
+            </span>
+          </a>
+        </li>
+        </ul>
+      </div>
+      <script src="../assets/recommend-card.js" defer></script>
+    </section>
+
+    <aside class="ad-wrap" aria-label="광고" hidden>
+      <div class="ad-slot" data-ad-client="ca-pub-1852052389156098" data-ad-slot="" data-ad-format="auto" data-full-width-responsive="true" role="complementary" aria-label="애드센스 광고 영역">
+        <span class="ad-tag">AD</span>
+        <span class="ad-note">광고 영역</span>
+        <span class="ad-sub">애드센스 승인 후 자동으로 표시됩니다</span>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-brand">
+      <a class="brand" href="../index.html" aria-label="하루툴 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="28" height="28" role="presentation">
+            <rect width="28" height="28" rx="7.5" fill="#0F766E"/>
+            <rect x="5.63" y="5.63" width="7.66" height="7.66" rx="1.6" fill="#FFFFFF"/>
+            <circle cx="18.52" cy="9.45" r="3.83" fill="#F3C14E"/>
+            <rect x="5.63" y="14.74" width="7.66" height="7.66" rx="1.6" fill="#FFFFFF"/>
+            <rect x="14.74" y="14.74" width="7.66" height="7.66" rx="1.6" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="brand-name">하루툴</span>
+        <span class="brand-sub">매일을 더 쉽게</span>
+      </a>
+      <p class="ftr-about">매일 쓰는 계산기와 변환기를 한곳에 모았습니다. 설치 없이 브라우저에서 바로 쓰고, 입력한 값은 어디에도 남지 않습니다. 광고 수익으로 운영됩니다.</p>
+    </div>
+    <nav aria-label="툴 목록">
+      <h4>Tools</h4>
+      <ul>
+        <li><a href="nursing-home.html">전국 요양원 찾기</a></li>
+        <li><a href="homecare-calc.html">재가돌봄 월부담·시간 비교기</a></li>
+        <li><a href="contract-scanner.html">AI 계약서 독소조항 스캐너</a></li>
+        <li><a href="salary-2027.html">2027 월급 변화 계산기</a></li>
+        <li><a href="yearend-simulator.html">연말정산 통합 환급액</a></li>
+        <li><a href="salary-calc.html">연봉 실수령액 계산기</a></li>
+        <li><a href="parttime-calc.html">주휴수당·알바 급여 계산기</a></li>
+        <li><a href="heating-calc.html">겨울 난방비 계산기</a></li>
+        <li><a href="split-bill.html">모임·회식 N빵 정산기</a></li>
+        <li><a href="pyeong-calc.html">평수·단위 변환기</a></li>
+        <li><a href="ai-plan.html">AI 요금제 추천기</a></li>
+        <li><a href="yearend-checklist.html">연말 마감 혜택 체크리스트</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="안내">
+      <h4>Info</h4>
+      <ul>
+        <li><a href="../ai-team.html">AI 친구들 소개</a></li>
+        <li><a href="../about.html">서비스 소개</a></li>
+        <li><a href="../privacy.html">개인정보처리방침</a></li>
+        <li><a href="../about.html#contact">문의·제안</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="ftr-base">
+    <span>© 2026 하루툴. 모든 계산 결과는 참고용입니다.</span>
+    <span>입력값은 서버로 전송되지 않습니다.</span>
+  </div>
+</footer>
+
+<script src="../assets/tools.js"></script>
+<script src="../assets/share.js"></script>
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var n = MT.n, fmt = MT.fmt, won = MT.won;
+
+  /* ==== CORE:START ==== */
+  /* 2026.1.1 공단 고시 기준 (확인일 2026-12-27) — 2027 수치 섞지 않음 */
+  var LIMITS = {
+    '1':   { label: '1등급', amount: 2512900 },
+    '2':   { label: '2등급', amount: 2331200 },
+    '3':   { label: '3등급', amount: 1528200 },
+    '4':   { label: '4등급', amount: 1409700 },
+    '5':   { label: '5등급', amount: 1208900 },
+    'cog': { label: '인지지원등급', amount: 676320 }
+  };
+  var VISITS = [
+    { key: 'v30',  label: '30분 이상',  short: '30분',  minutes: 30,  amount: 17450 },
+    { key: 'v60',  label: '60분 이상',  short: '60분',  minutes: 60,  amount: 25320 },
+    { key: 'v90',  label: '90분 이상',  short: '90분',  minutes: 90,  amount: 34120 },
+    { key: 'v120', label: '120분 이상', short: '120분', minutes: 120, amount: 43430 },
+    { key: 'v150', label: '150분 이상', short: '150분', minutes: 150, amount: 50640 },
+    { key: 'v180', label: '180분 이상', short: '180분', minutes: 180, amount: 57020 },
+    { key: 'v210', label: '210분 이상', short: '210분', minutes: 210, amount: 63530 },
+    { key: 'v240', label: '240분 이상', short: '240분', minutes: 240, amount: 70080 }
+  ];
+  var DAYS = {
+    s3:  { key: 's3',  label: '3시간 이상~6시간 미만',   shortTxt: '3~6시간',    minH: 3,  maxH: 6,
+           rates: { '1': 41820, '2': 38720, '3': 35740, '4': 34120, '5': 32490, cog: 32490 } },
+    s6:  { key: 's6',  label: '6시간 이상~8시간 미만',   shortTxt: '6~8시간',    minH: 6,  maxH: 8,
+           rates: { '1': 56060, '2': 51930, '3': 47940, '4': 46300, '5': 44650, cog: 44650 } },
+    s8:  { key: 's8',  label: '8시간 이상~10시간 미만',  shortTxt: '8~10시간',   minH: 8,  maxH: 10,
+           rates: { '1': 69730, '2': 64590, '3': 59640, '4': 58010, '5': 56360, cog: 56360 } },
+    s10: { key: 's10', label: '10시간 이상~13시간 이하', shortTxt: '10~13시간',  minH: 10, maxH: 13,
+           rates: { '1': 76820, '2': 71160, '3': 65750, '4': 64090, '5': 62460, cog: 56360 } },
+    s13: { key: 's13', label: '13시간 초과',             shortTxt: '13시간 초과', minH: 13, maxH: null,
+           rates: { '1': 82370, '2': 76310, '3': 70500, '4': 68860, '5': 67240, cog: 56360 } }
+  };
+  /* 주야간보호 내 치매전담실 (1일당) — 2등급~인지지원등급만 수가 있음 */
+  var DAY_DEMENTIA = {
+    s3:  { '2': 48700, '3': 44960, '4': 42910, '5': 40850, cog: 40850 },
+    s6:  { '2': 65320, '3': 60290, '4': 58260, '5': 56170, cog: 56170 },
+    s8:  { '2': 81270, '3': 75010, '4': 72980, '5': 70890, cog: 70890 },
+    s10: { '2': 89530, '3': 82700, '4': 80600, '5': 78550, cog: 70890 },
+    s13: { '2': 95980, '3': 88700, '4': 86620, '5': 84570, cog: 70890 }
+  };
+  /* 재가급여 본인부담률: 일반 15%, 40% 감경 9%, 60% 감경 6%, 기초생활(의료급여) 0% */
+  var COPAY = {
+    '15': { pct: 15, rate: 0.15, label: '일반 15%',    help: '일반 대상자는 재가급여 급여비용의 15%를 본인이 부담해요.' },
+    '9':  { pct: 9,  rate: 0.09, label: '감경 9%',     help: '본인부담금 40% 감경 대상자예요(15% → 9%). 건강보험료 순위 등 공단 기준으로 확인해요.' },
+    '6':  { pct: 6,  rate: 0.06, label: '감경 6%',     help: '본인부담금 60% 감경 대상자예요(15% → 6%). 건강보험료 순위 등 공단 기준으로 확인해요.' },
+    '0':  { pct: 0,  rate: 0,    label: '기초수급 0%', help: '기초생활보장(의료급여) 수급자는 한도 안 본인부담이 0%예요. 한도 초과분·비급여는 본인이 부담해요.' }
+  };
+
+  function clampInt(v, min, max) {
+    var x = Math.round(Number(v) || 0);
+    if (x < min) x = min;
+    if (x > max) x = max;
+    return x;
+  }
+  function visitByKey(k) {
+    for (var i = 0; i < VISITS.length; i++) if (VISITS[i].key === k) return VISITS[i];
+    return VISITS[5]; /* 180분 */
+  }
+  function dayByKey(k) { return DAYS[k] || DAYS.s8; }
+  function fmtDur(mins) {
+    mins = Math.round(mins);
+    if (mins <= 0) return '0시간';
+    var h = Math.floor(mins / 60), m = mins % 60;
+    if (!h) return m + '분';
+    return m ? h + '시간 ' + m + '분' : h + '시간';
+  }
+  function fmtDurRange(lowMins, highMins) {
+    lowMins = Math.round(lowMins);
+    if (lowMins <= 0 && (highMins == null || Math.round(highMins) <= 0)) return '0시간';
+    if (highMins == null) return fmtDur(lowMins) + ' 이상';
+    highMins = Math.round(highMins);
+    if (highMins <= lowMins) return fmtDur(lowMins);
+    if (lowMins % 60 === 0 && highMins % 60 === 0) return (lowMins / 60) + '~' + (highMins / 60) + '시간';
+    return fmtDur(lowMins) + '~' + fmtDur(highMins);
+  }
+
+  function addonFor(grade, limit, dayCat, dayCount, dem) {
+    var eightPlus = dayCat.minH >= 8;
+    if (grade === 'cog') {
+      if (dem && dayCount >= 9 && eightPlus) {
+        return { ok: true, amount: Math.floor(limit * 0.30),
+                 reason: '인지지원등급 치매전담실 월 9일 이상(1일 8시간 이상) 이용 · 한도 30% 범위' };
+      }
+      return { ok: false, amount: 0, reason: '' };
+    }
+    if (dem) {
+      if (dayCount >= 15 && eightPlus) {
+        return { ok: true, amount: Math.floor(limit * 0.50),
+                 reason: '치매전담실 월 15일 이상(1일 8시간 이상) 이용 · 한도 50% 범위' };
+      }
+      return { ok: false, amount: 0, reason: '' };
+    }
+    var pct = (grade === '1' || grade === '2') ? 0.10 : 0.20;
+    if (dayCount >= 15 && eightPlus) {
+      return { ok: true, amount: Math.floor(limit * pct),
+               reason: '주야간보호 월 15일 이상(1일 8시간 이상) 이용 · ' + LIMITS[grade].label + ' 한도 ' + Math.round(pct * 100) + '% 범위 (가족 요양보호사 방문요양을 받은 달은 제외)' };
+    }
+    return { ok: false, amount: 0, reason: '' };
+  }
+
+  function coreCalc(inp) {
+    var g = LIMITS[inp.grade] ? inp.grade : '3';
+    var limit = LIMITS[g].amount;
+    var cp = COPAY[String(inp.copay)] || COPAY['15'];
+    var rate = cp.rate;
+
+    var visit = visitByKey(inp.visitKey);
+    var vCount = clampInt(inp.visitCount, 0, 99);
+    var vCost = visit.amount * vCount;
+    var vMins = visit.minutes * vCount;
+
+    var dayCat = dayByKey(inp.dayKey);
+    var dCount = clampInt(inp.dayCount, 0, 31);
+    var dem = !!inp.dementia && g !== '1';
+    var dRate = dem ? (DAY_DEMENTIA[dayCat.key][g] || 0) : (dayCat.rates[g] || 0);
+    var dCost = dRate * dCount;
+    var dMinMins = dCount > 0 ? dayCat.minH * 60 * dCount : 0;
+    var dMaxMins = dCount > 0 ? (dayCat.maxH == null ? null : dayCat.maxH * 60 * dCount) : 0;
+
+    var other = Math.max(0, Math.round(Number(inp.other) || 0));
+    var non = Math.max(0, Math.round(Number(inp.non) || 0));
+
+    var benefitTotal = vCost + dCost + other;
+    var within = Math.min(benefitTotal, limit);
+    var over = Math.max(0, benefitTotal - limit);
+    var copayIn = Math.round(within * rate);
+    var publicPay = within - copayIn;
+    var totalSelf = copayIn + over + non;
+
+    var totalLowMins = vMins + dMinMins;
+    var totalHighMins;
+    if (dMaxMins == null) totalHighMins = (dCount > 0) ? null : vMins;
+    else totalHighMins = vMins + dMaxMins;
+    if (totalLowMins <= 0 && totalHighMins === 0) totalHighMins = 0;
+
+    var addon = addonFor(g, limit, dayCat, dCount, dem);
+
+    var warns = [];
+    if (vCount > 0 && (visit.key === 'v210' || visit.key === 'v240') && !(g === '1' || g === '2')) {
+      warns.push('210분·240분(가-7·가-8) 수가는 1·2등급만 1일 1회 산정할 수 있어요. 선택한 등급에서는 이 시간대로 청구되지 않을 수 있습니다.');
+    }
+    if (vCount > 0 && g === '5') {
+      warns.push('5등급은 인지활동형 방문요양(1회 120~180분)이 원칙이에요. 주야간보호를 1일 8시간 이상 이용한 날(천재지변·입원 등으로 8시간 미만 이용한 날 포함) 전후에는 1일 2회·회당 2시간까지 일반 방문요양이 가능해요.');
+    }
+
+    return {
+      grade: g, gradeLabel: LIMITS[g].label, copay: String(inp.copay), rate: rate, ratePct: cp.pct,
+      limit: limit,
+      visit: visit, visitCount: vCount, visitCost: vCost, visitMins: vMins,
+      dayCat: dayCat, dayCount: dCount, dementia: dem, dayRate: dRate, dayCost: dCost,
+      dayMinMins: dMinMins, dayMaxMins: dMaxMins,
+      other: other, non: non,
+      benefitTotal: benefitTotal, within: within, over: over,
+      copayIn: copayIn, publicPay: publicPay, totalSelf: totalSelf,
+      totalLowMins: totalLowMins, totalHighMins: totalHighMins,
+      addon: addon, warns: warns
+    };
+  }
+  /* ==== CORE:END ==== */
+
+  var ui = { grade: '3', copay: '15' };
+  var elVisitTime = $('visitTime'), elVisitCount = $('visitCount');
+  var elDayTime = $('dayTime'), elDayCount = $('dayCount'), elDementia = $('dementiaChk');
+  var elOther = $('otherBenefit'), elNon = $('nonBenefit');
+
+  function readInput() {
+    return {
+      grade: ui.grade, copay: ui.copay,
+      visitKey: elVisitTime.value, visitCount: n(elVisitCount.value),
+      dayKey: elDayTime.value, dayCount: n(elDayCount.value), dementia: elDementia.checked,
+      other: n(elOther.value), non: n(elNon.value)
+    };
+  }
+
+  function syncChips(sel, attr, val) {
+    Array.prototype.forEach.call(document.querySelectorAll(sel + ' .chip'), function (c) {
+      c.setAttribute('aria-pressed', c.getAttribute(attr) === String(val) ? 'true' : 'false');
+    });
+  }
+
+  function svcRow(name, tag, calc, cost, time, zero) {
+    return '<div class="hc-svc-row' + (zero ? ' is-zero' : '') + '">' +
+      '<div class="hc-svc-main"><span class="hc-svc-name">' + name + (tag ? '<span class="tag">' + tag + '</span>' : '') + '</span>' +
+      '<span class="hc-svc-calc">' + calc + '</span></div>' +
+      '<div class="hc-svc-num"><b>' + cost + '</b><span>' + time + '</span></div></div>';
+  }
+
+  function render() {
+    if (window.HT) HT.toolCalc('homecare-calc');
+    var inp = readInput();
+    var r = coreCalc(inp);
+
+    /* 등급·한도 안내 */
+    $('limitLine').innerHTML = r.gradeLabel + ' 재가급여 월 한도액 <b>' + won(r.limit) + '</b> <span>(복지용구 제외 · 매월 1일~말일)</span>';
+    $('copayHelp').textContent = (COPAY[r.copay] || COPAY['15']).help;
+
+    /* 치매전담실 선택 가능 여부 */
+    var isGrade1 = (r.grade === '1');
+    elDementia.disabled = isGrade1;
+    $('dementiaWrap').classList.toggle('is-disabled', isGrade1);
+    $('demHelp').textContent = isGrade1
+      ? '1등급은 치매전담실 수가가 없어 일반 주야간보호로 계산해요.'
+      : '2등급~인지지원등급만 치매전담실 수가가 있어요. (1등급은 선택 불가)';
+
+    /* 방문요양 */
+    if (r.visitCount > 0) {
+      $('visitLine').innerHTML = '<span>1회 <b>' + fmt(r.visit.amount) + '원</b> × ' + r.visitCount + '회 = 월 <b>' + won(r.visitCost) + '</b></span>' +
+        '<span class="tm">돌봄시간 <b>' + fmtDur(r.visitMins) + '</b></span>';
+    } else {
+      $('visitLine').innerHTML = '<span>방문요양을 이용하지 않아요.</span><span class="tm">0시간</span>';
+    }
+    if (r.warns.length) {
+      $('visitWarn').hidden = false;
+      $('visitWarn').textContent = r.warns.join(' ');
+    } else {
+      $('visitWarn').hidden = true;
+      $('visitWarn').textContent = '';
+    }
+
+    /* 주야간보호 */
+    var dayTimeTxt = fmtDurRange(r.dayMinMins, r.dayMaxMins);
+    if (r.dayCount > 0) {
+      $('dayLine').innerHTML = '<span>' + (r.dementia ? '치매전담실 ' : '') + '1일 <b>' + fmt(r.dayRate) + '원</b> × ' + r.dayCount + '일 = 월 <b>' + won(r.dayCost) + '</b></span>' +
+        '<span class="tm">돌봄시간 <b>' + dayTimeTxt + '</b></span>';
+    } else {
+      $('dayLine').innerHTML = '<span>주야간보호를 이용하지 않아요.</span><span class="tm">0시간</span>';
+    }
+
+    /* 결과 숫자 */
+    $('rTotal').innerHTML = fmt(r.totalSelf) + '<span class="cur">원</span>';
+    $('rTotalSub').textContent = r.totalSelf > 0
+      ? '한도 안 ' + won(r.copayIn) + ' + 한도 초과 ' + won(r.over) + ' + 비급여 ' + won(r.non)
+      : '등급과 이용 계획을 넣으면 바로 계산돼요.';
+    $('rBenefit').textContent = won(r.benefitTotal);
+    $('rLimitGrade').textContent = r.gradeLabel + ' · 복지용구 제외';
+    $('rLimit').textContent = won(r.limit);
+    $('rRate').textContent = r.ratePct + '%';
+    $('rCopayIn').textContent = won(r.copayIn);
+    $('rOver').textContent = won(r.over);
+    $('rowOver').classList.toggle('is-over', r.over > 0);
+    $('rNon').textContent = won(r.non);
+    $('rTotal2').textContent = won(r.totalSelf);
+
+    /* 한도 사용률 */
+    var pct = r.limit > 0 ? (r.benefitTotal / r.limit * 100) : 0;
+    var pctTxt = Math.round(pct * 10) / 10;
+    $('gaugePct').textContent = pctTxt + '%';
+    $('gaugeFill').style.width = Math.min(100, Math.max(0, pct)) + '%';
+    $('gaugeCard').classList.toggle('over', r.over > 0);
+    if (r.benefitTotal <= 0) {
+      $('gaugeMsg').textContent = '아직 이용 계획이 없어요. 방문요양 횟수나 주야간보호 일수를 넣어 보세요.';
+    } else if (r.over > 0) {
+      $('gaugeMsg').innerHTML = '한도를 <b>' + won(r.over) + '</b> 넘었어요. 넘은 금액은 <b>100% 본인 부담</b>이에요.';
+    } else {
+      $('gaugeMsg').innerHTML = '한도까지 <b>' + won(r.limit - r.benefitTotal) + '</b> 남았어요.';
+    }
+    $('gaugeSub').textContent = '재가급여(복지용구 제외) 월 한도 ' + won(r.limit) + ' 기준 · 한도 안 공단부담 참고 ' + won(r.publicPay);
+
+    /* 추가 한도 가능 안내 (계산에는 미반영) */
+    if (r.addon.ok) {
+      $('addonNote').hidden = false;
+      $('addonNote').innerHTML = '<b>추가 한도 가능</b> · ' + r.addon.reason + ' → 이달 한도를 최대 <b>+' + fmt(r.addon.amount) + '원</b>까지 더 받을 수 있어요. 위 계산에는 반영하지 않았으니 공단·기관에 확인하세요.';
+    } else {
+      $('addonNote').hidden = true;
+      $('addonNote').textContent = '';
+    }
+
+    /* 핵심 안내 문장 */
+    var note = $('hcNote'), noteTx = $('hcNoteText');
+    if (r.benefitTotal <= 0) {
+      note.className = 'pill-note';
+      noteTx.textContent = '이용 횟수·일수를 넣으면 한도와 본인부담을 바로 계산해요.';
+    } else if (r.over > 0) {
+      note.className = 'pill-note';
+      noteTx.innerHTML = '한도를 <b>' + won(r.over) + '</b> 넘었어요. 방문요양과 주야간보호는 같은 재가급여 한도(' + won(r.limit) + ')를 함께 써요. 넘은 금액은 등급·감경과 상관없이 <b>100% 본인이 부담</b>해요.' +
+        (r.ratePct === 0 ? ' 기초생활(의료급여) 수급자는 한도 안 본인부담이 0%예요.' : '');
+    } else {
+      note.className = 'pill-note ok';
+      noteTx.innerHTML = '한도까지 <b>' + won(r.limit - r.benefitTotal) + '</b> 남았어요. 방문요양·주야간보호 급여비용을 합쳐 ' + won(r.limit) + ' 한도 안에서 써요.' +
+        (r.ratePct === 0 ? ' 기초생활(의료급여) 수급자는 한도 안 본인부담이 0%예요.' : '');
+    }
+
+    /* 서비스별 급여비용·돌봄시간 */
+    var rows = [];
+    rows.push(svcRow('방문요양', '',
+      r.visitCount > 0 ? '1회 ' + fmt(r.visit.amount) + '원 × ' + r.visitCount + '회 · 회당 ' + r.visit.label : '이용 안 함',
+      won(r.visitCost),
+      r.visitCount > 0 ? fmtDur(r.visitMins) : '—',
+      r.visitCount === 0));
+    rows.push(svcRow('주야간보호', r.dementia ? '치매전담실' : '',
+      r.dayCount > 0 ? '1일 ' + fmt(r.dayRate) + '원 × ' + r.dayCount + '일 · 1일 ' + r.dayCat.shortTxt : '이용 안 함',
+      won(r.dayCost),
+      r.dayCount > 0 ? dayTimeTxt : '—',
+      r.dayCount === 0));
+    rows.push(svcRow('다른 재가급여', '',
+      r.other > 0 ? '방문목욕·방문간호·단기보호 등 입력값' : '이용 안 함',
+      won(r.other), '—', r.other === 0));
+    $('svcList').innerHTML = rows.join('');
+    $('rTimeTotal').textContent = fmtDurRange(r.totalLowMins, r.totalHighMins);
+
+    sendDone(r);
+    return r;
+  }
+
+  var interacted = false, doneSent = false;
+  function markInteract() { interacted = true; }
+  function sendDone(r) {
+    if (!interacted || doneSent) return;
+    doneSent = true;
+    if (window.HT && typeof HT.event === 'function') {
+      /* 개인정보·금액은 보내지 않고 이용 여부만 구분 */
+      HT.event('homecare_calc_done', {
+        tool: 'homecare-calc',
+        over_limit: r.over > 0 ? 'y' : 'n',
+        visit: r.visitCount > 0 ? 'y' : 'n',
+        daycare: r.dayCount > 0 ? 'y' : 'n'
+      });
+    }
+  }
+
+  function summaryLines(r) {
+    var lines = [];
+    lines.push('[재가돌봄 월부담·시간 비교 — 2026.1.1 공단 고시 기준]');
+    lines.push(r.gradeLabel + ' · ' + (COPAY[r.copay] || COPAY['15']).label + ' · 재가급여 월 한도 ' + won(r.limit) + '(복지용구 제외)');
+    lines.push('');
+    lines.push('· 급여 총액: ' + won(r.benefitTotal));
+    lines.push('  - 방문요양 ' + r.visit.label + ' × ' + r.visitCount + '회: ' + won(r.visitCost) + ' (' + fmtDur(r.visitMins) + ')');
+    lines.push('  - 주야간보호 ' + r.dayCat.shortTxt + ' × ' + r.dayCount + '일' + (r.dementia ? ' (치매전담실)' : '') + ': ' + won(r.dayCost) + ' (' + fmtDurRange(r.dayMinMins, r.dayMaxMins) + ')');
+    lines.push('  - 다른 재가급여: ' + won(r.other));
+    lines.push('· 한도 안 본인부담(' + r.ratePct + '%): ' + won(r.copayIn));
+    lines.push('· 월 한도 초과분(전액 부담): ' + won(r.over));
+    lines.push('· 비급여 별도: ' + won(r.non));
+    lines.push('▶ 예상 월 총 본인부담: ' + won(r.totalSelf));
+    lines.push('· 월 총 돌봄시간: ' + fmtDurRange(r.totalLowMins, r.totalHighMins));
+    lines.push('');
+    lines.push('※ 야간·휴일 가산, 주야간보호 식비 등 비급여, 기관별 계약 차이는 별도입니다.');
+    lines.push('※ 정확한 청구액·입소/이용 가능성 보장 아님 · 2026.1.1 공단 고시 기준(확인 2026-12-27)');
+    return lines;
+  }
+
+  /* 등급 칩 */
+  Array.prototype.forEach.call(document.querySelectorAll('#gradeChips .chip'), function (chip) {
+    chip.addEventListener('click', function () {
+      ui.grade = chip.getAttribute('data-grade');
+      if (ui.grade === '1') elDementia.checked = false;
+      syncChips('#gradeChips', 'data-grade', ui.grade);
+      markInteract();
+      render();
+    });
+  });
+
+  /* 본인부담 유형 칩 */
+  Array.prototype.forEach.call(document.querySelectorAll('#copayChips .chip'), function (chip) {
+    chip.addEventListener('click', function () {
+      ui.copay = chip.getAttribute('data-copay');
+      syncChips('#copayChips', 'data-copay', ui.copay);
+      markInteract();
+      render();
+    });
+  });
+
+  elVisitTime.addEventListener('change', function () { markInteract(); render(); });
+  elDayTime.addEventListener('change', function () { markInteract(); render(); });
+  elDementia.addEventListener('change', function () { markInteract(); render(); });
+
+  function bindCount(el, max) {
+    el.addEventListener('input', function () {
+      var d = el.value.replace(/[^0-9]/g, '').replace(/^0+(?=\d)/, '');
+      if (d.length > 3) d = d.slice(0, 3);
+      if (d !== '' && Number(d) > max) d = String(max);
+      if (el.value !== d) el.value = d;
+      markInteract();
+      render();
+    });
+    el.addEventListener('blur', function () {
+      if (el.value === '') el.value = '0';
+      render();
+    });
+  }
+  bindCount(elVisitCount, 99);
+  bindCount(elDayCount, 31);
+
+  MT.bindComma(elOther, function () { markInteract(); render(); });
+  MT.bindComma(elNon, function () { markInteract(); render(); });
+
+  $('copyBtn').addEventListener('click', function () {
+    var r = render();
+    if (r.benefitTotal <= 0 && r.non <= 0) { MT.toast('이용 횟수·일수를 먼저 넣어 주세요.'); elVisitCount.focus(); return; }
+    var lines = summaryLines(r);
+    lines.push('계산: 하루툴 https://harutool.kr/tools/homecare-calc.html');
+    MT.copy(lines.join('\n'));
+  });
+
+  $('shareBtn').addEventListener('click', function () {
+    var r = render();
+    if (r.benefitTotal <= 0 && r.non <= 0) { MT.toast('이용 횟수·일수를 먼저 넣어 주세요.'); elVisitCount.focus(); return; }
+    if (!window.HTShare) return;
+    HTShare.share({
+      tool: 'homecare-calc',
+      title: '재가돌봄 월부담·시간 비교 — 하루툴',
+      text: summaryLines(r).join('\n'),
+      url: 'https://harutool.kr/tools/homecare-calc.html'
+    });
+  });
+
+  $('resetBtn').addEventListener('click', function () {
+    ui.grade = '3';
+    ui.copay = '15';
+    syncChips('#gradeChips', 'data-grade', '3');
+    syncChips('#copayChips', 'data-copay', '15');
+    elVisitTime.value = 'v180';
+    elVisitCount.value = '20';
+    elDayTime.value = 's8';
+    elDayCount.value = '10';
+    elDementia.checked = false;
+    elOther.value = '';
+    elNon.value = '';
+    render();
+    MT.toast('처음 예시 값으로 되돌렸어요.');
+  });
+
+  /* 상단 고정 띠가 헤더 높이에 딱 맞게 붙도록 */
+  function syncHeaderOffset() {
+    var hdr = document.querySelector('.hdr');
+    if (hdr) document.documentElement.style.setProperty('--hc-hdr', hdr.offsetHeight + 'px');
+  }
+  window.addEventListener('resize', syncHeaderOffset);
+  syncHeaderOffset();
+
+  render();
+})();
+</script>
+</body>
+</html>
