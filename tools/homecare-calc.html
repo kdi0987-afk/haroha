@@ -1106,15 +1106,21 @@ details.hc-more .tw{margin:0 0 14px}
     return r;
   }
 
-  var interacted = false, doneSent = false;
-  function markInteract() { interacted = true; }
+  /* v4.27.0: homecare_calc_done 점검·보완
+     · 초기 로드(예시 값)만 보고 나가는 방문은 interacted=false 라 발화하지 않는다(의도).
+     · 입력·칩 선택 외에 ‘복사·공유(결과를 실제로 쓰는 행동)’도 완료로 보고 interacted 를 세운다.
+     · 결과가 비어 있을 때(이용 0회·비급여 0원)는 완료로 보지 않는다. */
+  var interacted = false, doneSent = false, interactSrc = 'input';
+  function markInteract(src) { interacted = true; interactSrc = src || 'input'; }
   function sendDone(r) {
     if (!interacted || doneSent) return;
+    if (!(r.benefitTotal > 0 || r.non > 0)) return;
     doneSent = true;
     if (window.HT && typeof HT.event === 'function') {
       /* 개인정보·금액은 보내지 않고 이용 여부만 구분 */
       HT.event('homecare_calc_done', {
         tool: 'homecare-calc',
+        trigger: interactSrc,
         over_limit: r.over > 0 ? 'y' : 'n',
         visit: r.visitCount > 0 ? 'y' : 'n',
         daycare: r.dayCount > 0 ? 'y' : 'n'
@@ -1188,6 +1194,7 @@ details.hc-more .tw{margin:0 0 14px}
   MT.bindComma(elNon, function () { markInteract(); render(); });
 
   $('copyBtn').addEventListener('click', function () {
+    markInteract('copy');
     var r = render();
     if (r.benefitTotal <= 0 && r.non <= 0) { MT.toast('이용 횟수·일수를 먼저 넣어 주세요.'); elVisitCount.focus(); return; }
     var lines = summaryLines(r);
@@ -1196,6 +1203,7 @@ details.hc-more .tw{margin:0 0 14px}
   });
 
   $('shareBtn').addEventListener('click', function () {
+    markInteract('share');
     var r = render();
     if (r.benefitTotal <= 0 && r.non <= 0) { MT.toast('이용 횟수·일수를 먼저 넣어 주세요.'); elVisitCount.focus(); return; }
     if (!window.HTShare) return;
