@@ -667,18 +667,18 @@ table.tbl td.mid{color:var(--brand-ink);font-weight:600}
       ? (Math.round(pyeong * 10) / 10) + '평 = <b>' + (Math.round(r.sqm * 10) / 10).toLocaleString('ko-KR') + '㎡</b> · 1평 = 3.3058㎡'
       : '1평 = 3.3058㎡ · ㎡로 입력하려면 단위를 바꾸세요.';
 
-    $('monthly').innerHTML = fmt(r.monthly) + '<span class="cur">원</span>';
+    $('monthly').innerHTML = r.valid ? fmt(r.monthly) + '<span class="cur">원</span>' : '—';
     $('monthlySub').textContent = r.valid
       ? '면적 ' + (Math.round(r.sqm * 10) / 10) + '㎡ · ' + r.type + ' · 단열 ' + r.insul
-      : '면적을 입력해 주세요.';
+      : '전용면적을 입력하면 난방비가 계산됩니다.';
 
-    $('kArea').textContent = (Math.round(r.pyeong * 10) / 10) + '평 / ' + Math.round(r.sqm) + '㎡';
+    $('kArea').textContent = r.valid ? (Math.round(r.pyeong * 10) / 10) + '평 / ' + Math.round(r.sqm) + '㎡' : '—';
     $('kType').textContent = r.type;
     $('kInsul').textContent = r.insul + ' ×' + r.insulFactor.toFixed(2);
     $('kPrice').textContent = won(r.unit) + '/㎡' + (r.fee > 0 ? ' + ' + fmt(r.fee) + '원' : '');
     $('kMonths').textContent = r.months;
-    $('kSeason').textContent = won(r.season);
-    $('baseForSave').textContent = won(r.monthly);
+    $('kSeason').textContent = r.valid ? won(r.season) : '—';
+    $('baseForSave').textContent = r.valid ? won(r.monthly) : '—';
 
     if (!r.valid) {
       $('itemBody').innerHTML = '<tr><td colspan="5" style="text-align:center;color:var(--mut)">면적을 넣으면 여기에 채워져요.</td></tr>';

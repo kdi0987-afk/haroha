@@ -25,7 +25,7 @@
     + 'background:linear-gradient(180deg,#FFFCF6,#F3FBF7);box-sizing:border-box;clear:both}'
     + '#cpbw .cpbw-head{display:flex;align-items:center;gap:8px;margin:0 0 8px}'
     + '#cpbw .cpbw-head h2{margin:0;padding:0;border:0;font-size:17px;font-weight:700;line-height:1.3;color:#1F2A2A;letter-spacing:-0.02em}'
-    + '#cpbw .cpbw-badge{font-size:10px;font-weight:700;letter-spacing:.08em;color:#5C6B68;background:#fff;'
+    + '#cpbw .cpbw-badge{font-size:11px;font-weight:700;letter-spacing:.08em;color:#5C6B68;background:#fff;'
     + 'border:1px solid #D8E4E0;border-radius:6px;padding:2px 7px}'
     + '#cpbw .cpbw-note{margin:0 0 14px;padding:0;font-size:14px;line-height:1.55;font-weight:700;color:#1f2a2a;letter-spacing:-0.01em}'
     + '#cpbw .cpbw-host{display:flex;justify-content:center;max-width:100%;overflow:hidden}'

@@ -633,7 +633,9 @@
   /* 할인: forward = 할인율로 할인가, reverse = 할인가로 할인율 */
   function discountCalc(mode, price, rate, sale) {
     var p = Math.max(0, Number(price) || 0);
-    var pct = Math.max(0, Math.min(100, Number(rate) || 0));
+    var rawRate = Number(rate) || 0;
+    var over = rawRate < 0 || rawRate > 100;   /* 할인율 100% 초과·음수는 계산하지 않고 안내 */
+    var pct = Math.max(0, Math.min(100, rawRate));
     var s = Math.max(0, Number(sale) || 0);
     if (mode === 'reverse') {
       var saved = Math.max(0, p - s);
@@ -644,6 +646,9 @@
         rate: p > 0 ? (saved / p) * 100 : 0,
         saved: roundWon(saved)
       };
+    }
+    if (over) {
+      return { valid: false, over: true, price: p, sale: 0, rate: rawRate, saved: 0 };
     }
     var salePrice = roundWon(p * (1 - pct / 100));
     return { valid: p > 0, price: p, sale: salePrice, rate: pct, saved: roundWon(p - salePrice) };
@@ -725,10 +730,10 @@
         : '할인가가 정가보다 커야 계산할 수 있어요.';
     } else {
       $('dLbl').textContent = '할인가';
-      $('dOut').innerHTML = fmt(d.sale) + '<span class="cur">원</span>';
+      $('dOut').innerHTML = d.valid ? fmt(d.sale) + '<span class="cur">원</span>' : '—';
       $('dSub').textContent = d.valid
         ? '정가 ' + won(d.price) + '에서 ' + won(d.saved) + '을 아꼈어요.'
-        : '정가를 넣으면 할인가가 바로 나옵니다.';
+        : (d.over ? '할인율은 0~100% 사이로 넣어 주세요. 100%를 넘으면 계산할 수 없어요.' : '정가를 넣으면 할인가가 바로 나옵니다.');
     }
     $('dPriceOut').textContent = won(d.price);
     $('dRateOut').textContent = d.valid ? pctText(d.rate) : '—';

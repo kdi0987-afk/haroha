@@ -772,11 +772,22 @@ function ycCore(input){
 
   ['yc-gross','yc-credit','yc-debit','yc-market','yc-transit'].forEach(function(id){
     var e = el(id); if(!e) return;
+    function clampNeg(){
+      var v = Number(e.value);
+      if(e.value !== '' && isFinite(v) && v < 0){ e.value = '0'; return true; }
+      return false;
+    }
     e.addEventListener('input', function(){
+      var neg = clampNeg();
       if(id === 'yc-gross') updateRateHint();
       render();
+      if(neg) el('yc-thr-line').innerHTML = '금액은 0 이상만 넣을 수 있어요. 음수는 0으로 맞췄습니다.';
     });
-    e.addEventListener('change', render);
+    e.addEventListener('change', function(){
+      var neg = clampNeg();
+      render();
+      if(neg) el('yc-thr-line').innerHTML = '금액은 0 이상만 넣을 수 있어요. 음수는 0으로 맞췄습니다.';
+    });
   });
   if(rateEl){
     rateEl.addEventListener('change', function(){ AUTO_RATE = false; render(); });

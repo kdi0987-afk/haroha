@@ -220,7 +220,7 @@ button{font:inherit;color:inherit}
   letter-spacing:-0.01em;color:var(--ink);
 }
 .cp-banner-head .cp-badge{
-  font-size:10px;font-weight:700;letter-spacing:.08em;color:#5C6B68;
+  font-size:11px;font-weight:700;letter-spacing:.08em;color:#5C6B68;
   background:#fff;border:1px solid var(--line-2);border-radius:6px;padding:2px 7px;
 }
 .cp-banner-note{
@@ -389,7 +389,7 @@ button{font:inherit;color:inherit}
 .tool-fav:focus-visible{outline:3px solid rgba(226,87,123,.3)}
 .badge-new{
   position:absolute;left:18px;top:-10px;z-index:2;
-  background:var(--ink);color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.04em;
+  background:var(--ink);color:#fff;font-size:11px;font-weight:700;letter-spacing:.04em;
   padding:3px 10px;border-radius:999px;
 }
 .empty{
@@ -633,7 +633,7 @@ button{font:inherit;color:inherit}
   margin:34px 0 10px;display:flex;align-items:center;gap:9px;color:var(--ink);
 }
 .prose h2 .n{
-  font-family:var(--font);font-size:10.5px;font-weight:700;color:var(--mint-d);
+  font-family:var(--font);font-size:11px;font-weight:700;color:var(--mint-d);
   background:var(--mint-soft);border-radius:999px;padding:3px 9px;letter-spacing:.02em;
 }
 .prose h2:first-child{margin-top:0}
@@ -756,7 +756,7 @@ html.pwa-lock{overflow:hidden}
 .pwa-how{font-size:13px;color:var(--ink-2);line-height:1.6;letter-spacing:-0.02em}
 .pwa-how b{color:var(--mint-d);font-weight:700}
 .pwa-badge{
-  display:inline-block;margin-left:6px;font-size:10.5px;font-weight:700;color:#fff;
+  display:inline-block;margin-left:6px;font-size:11px;font-weight:700;color:#fff;
   background:var(--brand);border-radius:999px;padding:2px 7px;vertical-align:1px;letter-spacing:0;
 }
 .pwa-note{margin-top:14px;font-size:12px;color:var(--mut);line-height:1.65;letter-spacing:-0.01em}
@@ -822,7 +822,7 @@ html.pwa-lock{overflow:hidden}
   .tool-lb{padding:6px 11px;font-size:11.5px}
   .tool-fav{width:30px;height:30px;top:10px;right:10px}
   .tool-fav svg{width:16px;height:16px}
-  .badge-new{left:14px;font-size:10px}
+  .badge-new{left:14px;font-size:11px}
   .page-head{padding:22px 0 4px}
   .panel{padding:20px 16px;border-radius:20px}
   .result-grid{grid-template-columns:1fr}
@@ -1158,7 +1158,7 @@ body[data-theme] .py-tabs button[aria-selected="true"]{color:var(--theme-deep)}
 .ai-when li::before{
   content:counter(aiw);position:absolute;left:0;top:1px;
   width:17px;height:17px;border-radius:50%;background:var(--ac-soft);color:var(--ac);
-  font-size:10.5px;font-weight:700;display:grid;place-items:center;
+  font-size:11px;font-weight:700;display:grid;place-items:center;
 }
 .ai-ex{display:grid;gap:8px}
 .ai-ex-row{
