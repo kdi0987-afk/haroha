@@ -1,7 +1,7 @@
 /* 하루툴 Service Worker — 오프라인에서도 계산기가 열리도록 핵심 파일을 캐시합니다. */
 'use strict';
 
-var VERSION = 'harutool-v4.34.0';
+var VERSION = 'harutool-v4.35.0';
 var CACHE = VERSION;
 
 /* 설치 시 미리 받아 둘 핵심 파일 (사이트 루트 https://harutool.kr/ 기준 절대 경로) */
@@ -50,6 +50,12 @@ var CORE = [
   '/tools/homecare-calc.html',
   '/tools/money-leak.html',
   '/tools/nhis-dependent.html',
+  '/guides/',
+  '/guides/longterm-care-cost.html',
+  '/guides/nursing-home-checklist.html',
+  '/guides/unemployment-benefit-2026.html',
+  '/guides/fixed-cost-checklist.html',
+  '/guides/nhis-dependent.html',
   '/data/nursing-homes/index.json',
   '/data/nursing-homes/seoul-ne.json',
   '/assets/contract-scanner.js',
